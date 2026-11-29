@@ -1,0 +1,15 @@
+* text=auto
+
+*.xml text eol=lf
+*.DATA.xml text eol=lf
+*.md5 text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.xbt binary
+*.db binary
