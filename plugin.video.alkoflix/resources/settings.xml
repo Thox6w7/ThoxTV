@@ -1,0 +1,3422 @@
+<?xml version='1.0' encoding='utf-8'?>
+<settings version="1">
+    <section id="plugin.video.alkoflix">
+        <category id="presets" label="30000" help="30500">
+            <group id="restoration" label="30900">
+                <setting id="alkopastes.userdata_master_installation" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_secondary_installation_v2" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_choose_master" type="string" label="30101" help="30681">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_alkoflix_userdata_role&amp;role=master&amp;from_settings=true)</data>
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_choose_secondary" type="string" label="30103" help="30683">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_alkoflix_userdata_role&amp;role=secondary&amp;from_settings=true)</data>
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_backup_name" type="string" label="30902" help="30903">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <or>
+                                <condition setting="alkopastes.userdata_master_installation">true</condition>
+                                <condition setting="alkopastes.userdata_secondary_installation_v2">true</condition>
+                            </or>
+                        </dependency>
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>30902</heading>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_multi_backup_code" type="string" label="30105" help="30685">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <or>
+                                <condition setting="alkopastes.userdata_master_installation">true</condition>
+                                <condition setting="alkopastes.userdata_secondary_installation_v2">true</condition>
+                            </or>
+                        </dependency>
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>30105</heading>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_rename_master" type="action" label="30904" help="30905">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="alkopastes.userdata_master_installation">true</dependency>
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=rename_alkoflix_userdata_backup&amp;from_settings=true)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_backup_master" type="string" label="30901" help="30686">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="alkopastes.userdata_master_installation">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=backup_alkoflix_userdata&amp;from_settings=true)</data>
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_restore_master" type="string" label="30107" help="30687">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="alkopastes.userdata_master_installation">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=restore_alkoflix_userdata)</data>
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_auto_backup" type="boolean" label="30109">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_restore_secondary" type="string" label="30107" help="30690">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="alkopastes.userdata_secondary_installation_v2">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=restore_alkoflix_userdata)</data>
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="alkopastes.userdata_auto_restore" type="boolean" label="30111">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_backup_code" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_multi_device" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_secondary_installation" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.userdata_backup_mode" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_installation_role" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_auto_backup_interval" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_auto_backup_due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_auto_restore_due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_auto_restore_last_created" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_device_id" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.userdata_master_device_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="1" label="30001">
+                <setting id="preset.apply_1080p" type="boolean" label="30002" help="30501">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="preset.apply_4k" type="boolean" label="30003" help="30502">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="preset.autoplay" type="boolean" label="32026" help="30503">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="preset.certification.country_choice" type="integer" label="33202" help="30504">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="33205">0</option>
+                            <option label="33204">1</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="preset.autoplay_display" type="string">
+                    <level>4</level>
+                    <default>Désactivée</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="preset.certification.country" type="string">
+                    <level>4</level>
+                    <default>FR</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="preset.certification.country_display" type="string">
+                    <level>4</level>
+                    <default>France</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="preset.active_profile" type="string">
+                    <level>4</level>
+                    <default>none</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="2" label="30004">
+                <setting id="trakt_catalogue.alkopaste_only" type="boolean" label="30005" help="30505">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+        </category>
+        <category id="metadata" label="30006" help="30506">
+            <group id="1" label="30007">
+                <setting id="meta_language_display" type="string" label="30008" help="30507">
+                    <level>0</level>
+                    <default>Français (FR)</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=meta_language_choice)</data>
+                    </control>
+                </setting>
+                <setting id="meta_language" type="string" label="32357">
+                    <level>4</level>
+                    <default>fr-FR</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32357</heading>
+                    </control>
+                </setting>
+                <setting id="image_language_display" type="string" label="30009" help="30508">
+                    <level>0</level>
+                    <default>Français (FR)</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=image_language_choice)</data>
+                    </control>
+                </setting>
+                <setting id="image_language" type="string">
+                    <level>4</level>
+                    <default>fr-FR</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="certification.country_display" type="string" label="33202" help="30509">
+                    <level>0</level>
+                    <default>France</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=certification_country_choice)</data>
+                    </control>
+                </setting>
+                <setting id="certification.country" type="string">
+                    <level>4</level>
+                    <default>FR</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="2" label="33034">
+                <setting id="get_fanart_data" type="boolean" label="33035" help="30510">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="fanarttv.use_own_key" type="boolean" label="33039" help="30511" parent="get_fanart_data">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="get_fanart_data">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="fanart_client_key_user" type="string" label="32005" help="30512" parent="get_fanart_data">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="fanarttv.use_own_key">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>32005</heading>
+                    </control>
+                </setting>
+                <setting id="fanarttv.default" type="boolean" label="33036" help="30513" parent="get_fanart_data">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="fanarttv.use_own_key">true</condition>
+                                <condition setting="fanart_client_key_user" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="fanarttv.any_language" type="boolean" label="33041" help="33042" parent="fanarttv.default">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="get_fanart_data">true</condition>
+                                <condition setting="fanarttv.default">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="fanart_client_key" type="string" label="32005">
+                    <level>4</level>
+                    <default>30006d06f4d124007f5de4f568bd7bca</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32005</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+            </group>
+            <group id="3" label="32068">
+                <setting id="image_resolutions" type="integer" label="32316" help="30514">
+                    <level>0</level>
+                    <default>2</default>
+                    <constraints>
+                        <options>
+                            <option label="32201">0</option>
+                            <option label="32213">1</option>
+                            <option label="32155">2</option>
+                            <option label="32236">3</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="tmdb.use_own_key" type="boolean" label="33039" help="30515">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tmdb_api_user" type="string" label="32005" help="30516" parent="tmdb.use_own_key">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tmdb.use_own_key">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>32005</heading>
+                    </control>
+                </setting>
+                <setting id="tmdb_api" type="string" label="32005">
+                    <level>4</level>
+                    <default>14e469d80e2ff91a051f769dbd936757</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32005</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="tmdb_read_token" type="string" label="32354">
+                    <level>4</level>
+                    <default>eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIxNGU0NjlkODBlMmZmOTFhMDUxZjc2OWRiZDkzNjc1NyIsIm5iZiI6MTY4NTE1MjM4NC4yODQ5OTk4LCJzdWIiOiI2NDcxNjI4MGJlMmQ0OTAxMzNhM2FjOTQiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.u4g5ODeQzw5FpEtrGAugltAi1EOmSQDMBqpFqeSjnhM</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32354</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="trakt.client_id" type="string">
+                    <level>4</level>
+                    <default>ef89863206cc12f9ec031031112f7d2777cbd8d7edab2dbfefdf9bcbabd86734</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="trakt.client_secret" type="string">
+                    <level>4</level>
+                    <default>00d02b86a2a9ba320cd58fb0c9ee3d864ffde50cbb041f39d461a43cea03c2cf</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="4" label="30010">
+                <setting id="rpdb_api_key" type="string" label="30011" help="30517">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>30011</heading>
+                    </control>
+                </setting>
+                <setting id="get_rpdb_movies" type="boolean" label="32337" help="30518" parent="rpdb_api_key">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="rpdb_api_key" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="get_rpdb_series" type="boolean" label="32338" help="30519" parent="rpdb_api_key">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="rpdb_api_key" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+            </group>
+        </category>
+        <category id="navigation" label="30012" help="30520">
+            <group id="1" label="30013">
+                <setting id="widget_hide_watched" type="boolean" label="32151" help="30521">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="menu_hide_watched" type="boolean" label="33262" help="30522">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="hide_unreleased_movies" type="boolean" label="30014" help="30523">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="hide_unreleased_tvshows" type="boolean" label="30015" help="30524">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="media.click_action" type="boolean" label="30016" help="30525">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="info_extra.window" type="boolean" label="30017" help="30526">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="default_all_episodes" type="integer" label="32132" help="30527">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="32223">0</option>
+                            <option label="32163">1</option>
+                            <option label="32018">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="show_specials" type="boolean" label="32288" help="30528">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="show_unaired" type="boolean" label="32173" help="30529">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="2" label="30018">
+                <setting id="paginate.lists" type="boolean" label="32237" help="30530">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="page_limit" type="integer" label="32211" help="30531" parent="paginate.lists">
+                    <level>0</level>
+                    <default>20</default>
+                    <dependencies>
+                        <dependency type="visible" setting="paginate.lists">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32211</heading>
+                    </control>
+                </setting>
+                <setting id="default_sort.watchlist" type="integer" label="30019" help="30532">
+                    <level>0</level>
+                    <default>4</default>
+                    <constraints>
+                        <options>
+                            <option label="33266">0</option>
+                            <option label="33267">1</option>
+                            <option label="33268">2</option>
+                            <option label="33269">3</option>
+                            <option label="33270">4</option>
+                            <option label="33271">5</option>
+                            <option label="32504">6</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="default_sort.favorites" type="integer" label="30020" help="30533">
+                    <level>0</level>
+                    <default>4</default>
+                    <constraints>
+                        <options>
+                            <option label="33266">0</option>
+                            <option label="33267">1</option>
+                            <option label="33268">2</option>
+                            <option label="33269">3</option>
+                            <option label="33270">4</option>
+                            <option label="33271">5</option>
+                            <option label="32504">6</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="show_unaired_watchlist" type="boolean" label="32175" help="30534">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ignore_articles" type="boolean" label="32165" help="30535">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="3" label="30021">
+                <setting id="results.xml_style" type="string" label="32266" help="30536">
+                    <level>0</level>
+                    <default>Liste large</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=results_layout_choice)</data>
+                    </control>
+                </setting>
+                <setting id="results.priority_quality_display" type="string" label="30022" help="30537">
+                    <level>0</level>
+                    <default>4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=results_priority_quality_choice)</data>
+                    </control>
+                </setting>
+                <setting id="results.sort_priority_display" type="string" label="30023" help="30538">
+                    <level>0</level>
+                    <default>Langue</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=results_sort_priority_choice)</data>
+                    </control>
+                </setting>
+                <setting id="scraper_4k_highlight" type="string" label="30024" help="30539">
+                    <level>0</level>
+                    <default>magenta</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=scraper_quality_color_choice&amp;setting=scraper_4k_highlight)</data>
+                    </control>
+                </setting>
+                <setting id="scraper_1080p_highlight" type="string" label="30025" help="30540">
+                    <level>0</level>
+                    <default>cyan</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=scraper_quality_color_choice&amp;setting=scraper_1080p_highlight)</data>
+                    </control>
+                </setting>
+                <setting id="scraper_720p_highlight" type="string" label="30026" help="30541">
+                    <level>0</level>
+                    <default>mediumorchid</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=scraper_quality_color_choice&amp;setting=scraper_720p_highlight)</data>
+                    </control>
+                </setting>
+                <setting id="scraper_SD_highlight" type="string" label="30027" help="30542">
+                    <level>0</level>
+                    <default>dodgerblue</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=scraper_quality_color_choice&amp;setting=scraper_SD_highlight)</data>
+                    </control>
+                </setting>
+                <setting id="rli_fix" type="boolean" label="32093">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="datetime.offset" type="integer" label="32331">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <minimum>-15</minimum>
+                        <step>1</step>
+                        <maximum>15</maximum>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="database.maintenance.due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="thumbnails.auto_clean.due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="settings.cleanup.last_version" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkoflix.update_check.due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+        <category id="sources" label="32830" help="30543">
+            <group id="1" label="32118">
+                <setting id="action.speedTest" type="action" label="32321" help="30544">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=speedTest)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="2" label="30028">
+                <setting id="provider.alkopaste" type="boolean" label="30029" help="30545">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.comet" type="boolean" label="30030" help="30546">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.nyaa" type="boolean" label="30031" help="30547">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="3" label="30032">
+                <setting id="provider.c411" type="boolean" label="30033" help="30548">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="private.c411.api_key" type="string" label="30034" help="30549" parent="provider.c411">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.c411">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30034</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="provider.tr4ker" type="boolean" label="30035" help="30550">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="private.tr4ker.api_key" type="string" label="30036" help="30551" parent="provider.tr4ker">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.tr4ker">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30036</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="provider.v3x" type="boolean" label="30037" help="30552">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="private.v3x.api_key" type="string" label="30038" help="30553" parent="provider.v3x">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.v3x">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30038</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="provider.draupnirr" type="boolean" label="30039" help="30554">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="private.draupnirr.api_key" type="string" label="30040" help="30555" parent="provider.draupnirr">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.draupnirr">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30040</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="provider.yggreborn" type="boolean" label="30041" help="30556">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="private.yggreborn.api_key" type="string" label="30042" help="30557" parent="provider.yggreborn">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.yggreborn">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30042</heading>
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+            </group>
+            <group id="4" label="30043">
+                <setting id="catalogue.custom.manifest_url" type="string" label="33012" help="30558">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>33012</heading>
+                    </control>
+                </setting>
+                <setting id="action.catalogue.clear_custom_manifest" type="action" label="33217" help="30559">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="enable" setting="catalogue.custom.manifest_url" operator="!is" />
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=catalogue.clear_custom_manifest)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="provider.aiostreams" type="boolean" label="30044" help="30560">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="aiostreams_custom.manifest_url" type="string" label="33005" help="30561" parent="provider.aiostreams">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.aiostreams">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>33005</heading>
+                    </control>
+                </setting>
+                <setting id="action.clear_source_manifest.aiostreams" type="action" label="33248" help="30562" parent="provider.aiostreams">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.aiostreams">true</dependency>
+                        <dependency type="enable" setting="aiostreams_custom.manifest_url" operator="!is" />
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_source_manifest&amp;target=aiostreams)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="aiostreams_custom.prefer_debrid" type="boolean" label="33007" help="30563" parent="provider.aiostreams">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="aiostreams_custom.manifest_url" />
+                                <condition setting="provider.aiostreams">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.lumio" type="boolean" label="30045" help="30564">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="lumio.manifest_url" type="string" label="30046" help="30565" parent="provider.lumio">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.lumio">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>30046</heading>
+                    </control>
+                </setting>
+                <setting id="action.clear_source_manifest.lumio" type="action" label="33248" help="30566" parent="provider.lumio">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.lumio">true</dependency>
+                        <dependency type="enable" setting="lumio.manifest_url" operator="!is" />
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_source_manifest&amp;target=lumio)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="provider.custom_1" type="boolean" label="30047" help="30567">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="custom_1.name" type="string" label="33011" help="30568" parent="provider.custom_1">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_1">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>33011</heading>
+                    </control>
+                </setting>
+                <setting id="custom_1.manifest_url" type="string" label="33012" help="30569" parent="provider.custom_1">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_1">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>33012</heading>
+                    </control>
+                </setting>
+                <setting id="action.clear_source_manifest.custom_1" type="action" label="33248" help="30570" parent="provider.custom_1">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_1">true</dependency>
+                        <dependency type="enable" setting="custom_1.manifest_url" operator="!is" />
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_source_manifest&amp;target=custom_1)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="provider.custom_2" type="boolean" label="30048" help="30571">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="custom_2.name" type="string" label="33011" help="30572" parent="provider.custom_2">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_2">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>33011</heading>
+                    </control>
+                </setting>
+                <setting id="custom_2.manifest_url" type="string" label="33012" help="30573" parent="provider.custom_2">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_2">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <heading>33012</heading>
+                    </control>
+                </setting>
+                <setting id="action.clear_source_manifest.custom_2" type="action" label="33248" help="30574" parent="provider.custom_2">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="provider.custom_2">true</dependency>
+                        <dependency type="enable" setting="custom_2.manifest_url" operator="!is" />
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_source_manifest&amp;target=custom_2)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="results.apply_to_external_sources" type="boolean" label="30049" help="30575">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="5" label="33117">
+                <setting id="sources.alkoflix_mode" type="integer" label="33120" help="30576">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="33119">0</option>
+                            <option label="33118">1</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+            </group>
+            <group id="6" label="30050">
+                <setting id="search.enable.yearcheck" type="boolean" label="32051" help="30577">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="search.finish.early" type="boolean" label="32306" help="30578">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="scrapers.timeout.1" type="integer" label="32273" help="30579">
+                    <level>0</level>
+                    <default>10</default>
+                    <control type="edit" format="integer">
+                        <heading>32273</heading>
+                    </control>
+                </setting>
+                <setting id="torrent.display.uncached" type="boolean" label="32160" help="30580">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ignore_results_filter" type="boolean" label="32164" help="30581">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="7" label="30051">
+                <setting id="results.priority_quality" type="string">
+                    <level>4</level>
+                    <default>4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="results.sort_priority" type="string">
+                    <level>4</level>
+                    <default>language</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="results.only_fr_vostfr" type="boolean" label="30052" help="30582">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.exclude_vfq_only" type="boolean" label="30053" help="30583">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.exclude_vostfr_only" type="boolean" label="30054" help="30584">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.private_trackers_first" type="boolean" label="30055" help="30585">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="8" label="30056">
+                <setting id="results.alkopaste_fallback" type="boolean" label="30057" help="30586">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.alkopaste" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.comet_fallback" type="boolean" label="30058" help="30587">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.comet" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.nyaa_fallback" type="boolean" label="30059" help="30588">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.nyaa" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.c411_fallback" type="boolean" label="30060" help="30589">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.c411" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.tr4ker_fallback" type="boolean" label="30061" help="30590">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.tr4ker" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.v3x_fallback" type="boolean" label="30062" help="30591">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.v3x" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.draupnirr_fallback" type="boolean" label="30063" help="30592">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.draupnirr" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.yggreborn_fallback" type="boolean" label="30064" help="30593">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="provider.yggreborn" operator="!is">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.max_per_resolution" type="integer" label="30065" help="30594">
+                    <level>0</level>
+                    <default>5</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>50</maximum>
+                    </constraints>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="results.max_total" type="integer" label="30066" help="30595">
+                    <level>0</level>
+                    <default>10</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>200</maximum>
+                    </constraints>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="results.size_filter" type="integer" label="32128" help="30596">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32223">0</option>
+                            <option label="32080">1</option>
+                            <option label="32124">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.size.speed" type="integer" label="32178" help="30597" parent="results.size_filter">
+                    <level>0</level>
+                    <default>20</default>
+                    <dependencies>
+                        <dependency type="visible" setting="results.size_filter">1</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32178</heading>
+                    </control>
+                </setting>
+                <setting id="results.size.file" type="integer" label="32125" help="30598" parent="results.size_filter">
+                    <level>0</level>
+                    <default>10</default>
+                    <dependencies>
+                        <dependency type="visible" setting="results.size_filter">2</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32125</heading>
+                    </control>
+                </setting>
+                <setting id="results.include.unknown.size" type="boolean" label="32172" help="30599">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="include_prerelease_results" type="boolean" label="32171" help="30600">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.video_mode.3d" type="integer" label="32168" help="30601">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.imax" type="integer" label="30800" help="30801">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.remux" type="integer" label="33273" help="30602">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.bluray" type="integer" label="33274" help="30603">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.hevc" type="integer" label="32149" help="30604">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.hdr" type="integer" label="32148" help="30605">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.dv" type="integer" label="32079" help="30606">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="results.video_mode.av1" type="integer" label="32008" help="30607">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32188">0</option>
+                            <option label="32189">1</option>
+                            <option label="32248">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="action.video_filter_order" type="action" label="30802" help="30803">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=video_filter_order_choice)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="results.video_top_formats" type="string">
+                    <level>4</level>
+                    <default>legacy</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <!-- Les anciens champs restent lisibles pendant la mise à jour et la restauration. -->
+                <setting id="include_3d_results" type="string">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_imax" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_remux" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_bluray" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_hevc" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_hdr" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_dv" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="filter_av1" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="results.video_filter_order" type="string">
+                    <level>4</level>
+                    <default>remux,bluray,hevc,hdr,dv,av1,3d,imax</default>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+        <category id="debrid" label="30067" help="30608">
+            <group id="1">
+                <setting id="ad.token" type="string" label="32349">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32349</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="2" label="30068">
+                <setting id="ad.enabled" type="boolean" label="30069" help="30609">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ad.account_id" type="string" label="32342" help="30610">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+                <setting id="ad.torrent.enabled" type="boolean" label="30070" help="30611">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ad.hoster.enabled" type="boolean" label="32336">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="3" label="30071">
+                <setting id="store_torrent.alldebrid" type="boolean" label="32009" help="30612">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.ad_cloud" type="boolean" label="32274" help="30613">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ad_cloud.title_filter" type="boolean" label="32127" help="30614" parent="provider.ad_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.ad_cloud">true</condition>
+                                <condition setting="ad.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="check.ad_cloud" type="boolean" label="32049" help="30615" parent="provider.ad_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.ad_cloud">true</condition>
+                                <condition setting="ad.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.sort_adcloud_first" type="boolean" label="32287" help="30616" parent="provider.ad_cloud">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.ad_cloud">true</condition>
+                                <condition setting="ad.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ad.priority" type="integer" label="32252" help="30617">
+                    <level>0</level>
+                    <default>9</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>10</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="ad.expires" type="integer" label="32249" help="30618">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>7</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="ad.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="rd.client_id" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="rd.secret" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="rd.refresh" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="rd.token" type="string" label="32362">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32362</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="4" label="30072">
+                <setting id="rd.enabled" type="boolean" label="30073" help="30619">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+                <setting id="rd.username" type="string" label="32342" help="30620">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+                <setting id="rd.torrent.enabled" type="boolean" label="30070" help="30621">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+                <setting id="rd.hoster.enabled" type="boolean" label="32336">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="5" label="30074">
+                <setting id="store_torrent.real-debrid" type="boolean" label="32009" help="30622">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.rd_cloud" type="boolean" label="32277" help="30623">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="rd_cloud.title_filter" type="boolean" label="32127" help="30624" parent="provider.rd_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.rd_cloud">true</condition>
+                                <condition setting="rd.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="check.rd_cloud" type="boolean" label="32049" help="30625" parent="provider.rd_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.rd_cloud">true</condition>
+                                <condition setting="rd.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.sort_rdcloud_first" type="boolean" label="32287" help="30626" parent="provider.rd_cloud">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.rd_cloud">true</condition>
+                                <condition setting="rd.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="rd.priority" type="integer" label="32252" help="30627">
+                    <level>0</level>
+                    <default>10</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>10</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="rd.expires" type="integer" label="32249" help="30628">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>7</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="rd.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="tb.token" type="string" label="32364">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32364</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="6" label="30075">
+                <setting id="tb.enabled" type="boolean" label="30076" help="30629">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tb.account_id" type="string" label="32066" help="30630">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32066</heading>
+                    </control>
+                </setting>
+                <setting id="tb.torrent.enabled" type="boolean" label="30070" help="30631">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="7" label="30077">
+                <setting id="store_torrent.torbox" type="boolean" label="32009" help="30632">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.torboxnews" type="boolean" label="32341" help="30633">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="store_usenet.torbox" type="boolean" label="32010" help="30634">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.torboxnews">true</condition>
+                                <condition setting="tb.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tb.user_engines_only" type="boolean" label="33020" help="30635">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.torboxnews">true</condition>
+                                <condition setting="tb.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="provider.tb_cloud" type="boolean" label="32278" help="30636">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tb_cloud.title_filter" type="boolean" label="32127" help="30637" parent="provider.tb_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.tb_cloud">true</condition>
+                                <condition setting="tb.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="check.tb_cloud" type="boolean" label="32049" help="30638" parent="provider.tb_cloud">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.tb_cloud">true</condition>
+                                <condition setting="tb.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="results.sort_tbcloud_first" type="boolean" label="32287" help="30639" parent="provider.tb_cloud">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="provider.tb_cloud">true</condition>
+                                <condition setting="tb.token" operator="!is" />
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tb.priority" type="integer" label="32252" help="30640">
+                    <level>0</level>
+                    <default>9</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>10</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="tb.expires" type="integer" label="32249" help="30641">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>7</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tb.token" operator="!is" />
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+            </group>
+        </category>
+        <category id="accounts" label="30078" help="30642">
+            <group id="1" label="32344">
+                <setting id="trakt_indicators_active" type="string" label="32369">
+                    <level>4</level>
+                    <default>false</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32369</heading>
+                    </control>
+                </setting>
+                <setting id="mdbl_indicators_active" type="string" label="32355">
+                    <level>4</level>
+                    <default>false</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32355</heading>
+                    </control>
+                </setting>
+                <setting id="watched_indicators" type="integer" label="32346" help="30643">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32036">0</option>
+                            <option label="32037">1</option>
+                            <option label="32204">2</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <or>
+                                <condition setting="trakt_indicators_active">true</condition>
+                                <condition setting="mdbl_indicators_active">true</condition>
+                            </or>
+                        </dependency>
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_multi_device" type="boolean" label="30079" help="30644">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="watched_indicators">0</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="amble.indicators" type="string" label="32025" help="30645">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="trakt_indicators_active">false</condition>
+                                <condition setting="mdbl_indicators_active">false</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32025</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="2" label="33130">
+                <setting id="ratings.provider_display" type="string" label="33131" help="30646">
+                    <level>0</level>
+                    <default>Aucun</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=ratings_provider_choice)</data>
+                    </control>
+                </setting>
+                <setting id="ratings.provider" type="string">
+                    <level>4</level>
+                    <default>3</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="ratings.after_movie" type="boolean" label="33278" help="30647">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="ratings.provider" operator="!is">3</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ratings.after_episode" type="boolean" label="33279" help="30648">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="ratings.provider" operator="!is">3</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="ratings.sync_existing" type="string" label="33142" help="30649">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_existing_ratings)</data>
+                    </control>
+                </setting>
+            </group>
+            <group id="3" label="33292">
+                <setting id="calendar.flatten_account" type="boolean" label="33293" help="30650">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="trakt.calendar_focus_today" type="boolean" label="32280" help="30651" parent="calendar.flatten_account">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="calendar.flatten_account">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="trakt.calendar_sort_order" type="integer" label="32067" help="30652" parent="calendar.flatten_account">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32225">0</option>
+                            <option label="32224">1</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="calendar.flatten_account">true</dependency>
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="trakt.calendar_previous_days" type="integer" label="32285" help="30653" parent="calendar.flatten_account">
+                    <level>0</level>
+                    <default>7</default>
+                    <dependencies>
+                        <dependency type="visible" setting="calendar.flatten_account">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32285</heading>
+                    </control>
+                </setting>
+                <setting id="trakt.calendar_future_days" type="integer" label="32282" help="30654" parent="calendar.flatten_account">
+                    <level>0</level>
+                    <default>7</default>
+                    <dependencies>
+                        <dependency type="visible" setting="calendar.flatten_account">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32282</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="4" label="32329">
+                <setting id="trakt.sync_interval" type="integer" label="32261" help="30655">
+                    <level>0</level>
+                    <default>30</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>480</maximum>
+                    </constraints>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+            </group>
+            <group id="5" label="32037">
+                <setting id="trakt.refresh" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="trakt.expires" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="trakt.token" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="trakt_user" type="string" label="32342" help="30656">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="6" label="32204">
+                <setting id="mdblist.auth_type" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="mdblist.access_token" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="mdblist.refresh_token" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="mdblist.expires" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="mdblist.client_id" type="string">
+                    <level>4</level>
+                    <default>EUk8hb6sCGab70Z08k9EKMv1kahOh311Xxk4fDrj</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="mdblist.token" type="string" label="32004">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string">
+                        <heading>32004</heading>
+                    </control>
+                </setting>
+                <setting id="mdblist_user" type="string" label="32342" help="30657">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="7" label="32314">
+                <setting id="tmdb.session_id" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="tmdb.session_account_id" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="tmdb.username" type="string" label="32342" help="30658">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+                <setting id="tmdb.token" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="tmdb.account_id" type="string" label="32065">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32065</heading>
+                    </control>
+                </setting>
+                <setting id="tmdblist.sort_name" type="integer" label="32300" help="30659">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32228">0</option>
+                            <option label="32230">1</option>
+                            <option label="32259">2</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tmdb.token" operator="!is" />
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="tmdblist.watchlist_sync" type="boolean" label="32256" help="30660">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="tmdb.token" operator="!is" />
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="8" label="33240">
+                <setting id="alkopastes_user" type="string" label="32342" help="30661">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>32342</heading>
+                    </control>
+                </setting>
+                <setting id="alkopastes.api_mode" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.api_key_user" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+            <group id="9" label="30080">
+                <setting id="action.sync_watched_status.trakt.to_local" type="action" label="30081" help="30662">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_watched_status&amp;provider=trakt&amp;direction=to_local)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.sync_watched_status.trakt.to_provider" type="action" label="30082" help="30663">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_watched_status&amp;provider=trakt&amp;direction=to_provider)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.sync_watched_status.mdblist.to_local" type="action" label="30083" help="30664">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_watched_status&amp;provider=mdblist&amp;direction=to_local)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.sync_watched_status.mdblist.to_provider" type="action" label="30084" help="30665">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_watched_status&amp;provider=mdblist&amp;direction=to_provider)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="alkopastes.watched_sync_enabled" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.watched_auto_restore_enabled" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.watched_auto_restore_interval" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_backup_code" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_sync_pending" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.watched_sync_pending_at" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_sync_retry_count" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_sync_retry_at" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_sync_last_local_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_auto_restore_due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_auto_restore_last_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_auto_restore_backoff_count" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_remote_revision_checkpoint" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.watched_api_legacy_until" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="watched.local_selected" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+            </group>
+        </category>
+        <category id="backups" label="30085" help="30666">
+            <group id="1">
+                <setting id="alkopastes.favourites_secondary_lock" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="2" label="30086">
+                <setting id="alkopastes.favourites_multi_device" type="boolean" label="30087" help="30667">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_enabled" type="boolean" label="30088" help="30668">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="alkopastes.favourites_multi_device">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="favourites.sync_local" type="string" label="30089" help="30669" parent="alkopastes.favourites_sync_enabled">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="alkopastes.favourites_sync_enabled">true</condition>
+                                <condition setting="alkopastes.favourites_multi_device">true</condition>
+                            </and>
+                        </dependency>
+                        <dependency type="enable" setting="alkopastes.favourites_multi_device">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_local_favourites)</data>
+                    </control>
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_enabled" type="boolean" label="30090" help="30670">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="enable" setting="alkopastes.favourites_multi_device">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_interval" type="integer" label="33256" help="30671">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="33257">0</option>
+                            <option label="33260">1</option>
+                            <option label="33259">2</option>
+                            <option label="33258">3</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="enable" setting="alkopastes.favourites_auto_restore_enabled">true</dependency>
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="favourites.restore_local" type="string" label="30091" help="30672">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="enable" setting="alkopastes.favourites_multi_device">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=restore_local_favourites)</data>
+                    </control>
+                </setting>
+                <setting id="alkopastes.favourites_single_device" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="3" label="33126">
+                <setting id="favourites.sync_trakt" type="boolean" label="30092" help="30673">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="favourites.import_trakt" type="string" label="30093" help="30674">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_existing_favourites&amp;provider=trakt)</data>
+                    </control>
+                </setting>
+                <setting id="favourites.export_trakt" type="string" label="30094" help="30675">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=export_local_favourites&amp;provider=trakt)</data>
+                    </control>
+                </setting>
+                <setting id="favourites.delete_trakt" type="string" label="30095" help="30676">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_external_favourites&amp;provider=trakt)</data>
+                    </control>
+                </setting>
+            </group>
+            <group id="4" label="33128">
+                <setting id="favourites.sync_tmdb" type="boolean" label="30096" help="30677">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="favourites.import_tmdb" type="string" label="30097" help="30678">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=sync_existing_favourites&amp;provider=tmdb)</data>
+                    </control>
+                </setting>
+                <setting id="favourites.export_tmdb" type="string" label="30098" help="30679">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=export_local_favourites&amp;provider=tmdb)</data>
+                    </control>
+                </setting>
+                <setting id="favourites.delete_tmdb" type="string" label="30099" help="30680">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_external_favourites&amp;provider=tmdb)</data>
+                    </control>
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_due" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_last_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_backoff_count" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_frequency_migrated" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.favourites_auto_restore_frequency_order_migrated" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_pending" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_pending_at" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_retry_count" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_retry_at" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_last_flush" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_sync_last_local_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_cleanup_last" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_backup_code" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="alkopastes.favourites_device_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="root.favourites.source" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="favourites.import_service" type="string">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="favourites.custom_folders" type="string">
+                    <level>4</level>
+                    <default>[]</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+        <category id="playback" label="32174" help="30691">
+            <group id="1" label="32028">
+                <setting id="auto_play_movie" type="boolean" label="32026" help="30692">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="autoplay_quality_movie" type="string" label="32190" help="30693">
+                    <level>0</level>
+                    <default>SD, 720p, 1080p, 4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auto_play_movie">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_quality_choice&amp;quality_setting=autoplay_quality_movie)</data>
+                    </control>
+                </setting>
+                <setting id="results_quality_movie" type="string" label="32191" help="30694">
+                    <level>0</level>
+                    <default>SD, 720p, 1080p, 4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auto_play_movie">false</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_quality_choice&amp;quality_setting=results_quality_movie)</data>
+                    </control>
+                </setting>
+                <setting id="upnext.saga_fallback_minutes" type="integer" label="30112" help="30695">
+                    <level>0</level>
+                    <default>5</default>
+                    <constraints>
+                        <minimum>4</minimum>
+                        <step>1</step>
+                        <maximum>15</maximum>
+                    </constraints>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="stingers.enable" type="boolean" label="32086" help="30696">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="stingers.threshold" type="integer" label="32229" help="30697" parent="stingers.enable">
+                    <level>0</level>
+                    <default>10</default>
+                    <constraints>
+                        <minimum>10</minimum>
+                        <step>10</step>
+                        <maximum>60</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="stingers.enable">true</dependency>
+                    </dependencies>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+            </group>
+            <group id="2" label="33121">
+                <setting id="autoplay_next_episode" type="boolean" label="32035" help="30698">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="auto_play_episode" type="boolean" label="32026" help="30699">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="autoplay_quality_episode" type="string" label="32190" help="30700">
+                    <level>0</level>
+                    <default>SD, 720p, 1080p, 4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auto_play_episode">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_quality_choice&amp;quality_setting=autoplay_quality_episode)</data>
+                    </control>
+                </setting>
+            </group>
+            <group id="3" label="32483">
+                <setting id="nextep.sort_type" type="integer" label="32301" help="30701">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32260">0</option>
+                            <option label="32013">1</option>
+                            <option label="32228">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="nextep.sort_order" type="integer" label="32067" help="30702">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32225">0</option>
+                            <option label="32224">1</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="nextep.sort_airing_today_to_top" type="boolean" label="32299" help="30703">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="nextep.include_unaired" type="boolean" label="32173" help="30704">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="autoplay_next_show_window" type="boolean" label="32283" parent="nextep.include_unaired">
+                    <level>4</level>
+                    <default>true</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="autoplay_next_window_timer_method" type="integer" label="32289" parent="nextep.include_unaired">
+                    <level>4</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32324">0</option>
+                            <option label="32239">1</option>
+                        </options>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="autoplay_next_window_time" type="integer" label="32284" parent="nextep.include_unaired">
+                    <level>4</level>
+                    <default>40</default>
+                    <constraints>
+                        <minimum>10</minimum>
+                        <step>10</step>
+                        <maximum>120</maximum>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="autoplay_next_window_percentage" type="integer" label="32290" parent="nextep.include_unaired">
+                    <level>4</level>
+                    <default>95</default>
+                    <constraints>
+                        <minimum>75</minimum>
+                        <step>1</step>
+                        <maximum>99</maximum>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="autoplay_next_check_threshold" type="integer" label="32100" parent="nextep.include_unaired">
+                    <level>4</level>
+                    <default>3</default>
+                    <constraints>
+                        <minimum>0</minimum>
+                        <step>1</step>
+                        <maximum>10</maximum>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="autoscrape_next_episode" type="boolean" label="32035">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="autoscrape_next_window_time" type="integer" label="32284" parent="autoscrape_next_episode">
+                    <level>4</level>
+                    <default>20</default>
+                    <constraints>
+                        <minimum>10</minimum>
+                        <step>10</step>
+                        <maximum>120</maximum>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="results_quality_episode" type="string" label="32191">
+                    <level>4</level>
+                    <default>SD, 720p, 1080p, 4K</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=set_quality_choice&amp;quality_setting=results_quality_episode)</data>
+                    </control>
+                </setting>
+            </group>
+            <group id="4" label="32174">
+                <setting id="volumecheck.enabled" type="boolean" label="32050" help="30705">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="volumecheck.percent" type="integer" label="32281" help="30706" parent="volumecheck.enabled">
+                    <level>0</level>
+                    <default>50</default>
+                    <dependencies>
+                        <dependency type="visible" setting="volumecheck.enabled">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="integer">
+                        <heading>32281</heading>
+                    </control>
+                </setting>
+            </group>
+            <group id="5" label="32246">
+                <setting id="subtitles.apikey" type="string" label="33106" help="30707">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string">
+                        <heading>33106</heading>
+                    </control>
+                </setting>
+                <setting id="subtitles.subs_action" type="integer" label="33110" help="30708" parent="subtitles.apikey">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="33114">0</option>
+                            <option label="33115">1</option>
+                            <option label="33116">2</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="subtitles.apikey" operator="!is" />
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+                <setting id="subtitles.language" type="integer" label="33112" help="30709" parent="subtitles.apikey">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32136">0</option>
+                            <option label="32095">1</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition setting="subtitles.apikey" operator="!is" />
+                                <condition setting="subtitles.subs_action" operator="!is">2</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="list" format="string">
+                        <heading>33112</heading>
+                    </control>
+                </setting>
+                <setting id="subtitles.auto_enable" type="boolean" label="32133">
+                    <level>4</level>
+                    <default>true</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="6" label="30113">
+                <setting id="tmdbh.players.enabled" type="boolean" label="30114" help="30710">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="tmdbh.players.install" type="string" label="30115" help="30711" parent="tmdbh.players.enabled">
+                    <level>0</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="tmdbh.players.enabled">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=install_tmdbh_players)</data>
+                    </control>
+                </setting>
+            </group>
+        </category>
+        <category id="parental" label="33219" help="30712">
+            <group id="1" label="33251">
+                <setting id="parental.certification_country_display" type="string" label="33202" help="30713">
+                    <level>0</level>
+                    <default>France</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <enable>false</enable>
+                    <control type="edit" format="string">
+                        <heading>33202</heading>
+                    </control>
+                </setting>
+                <setting id="parental.pin_hash" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="action.parental_pin_setup" type="action" label="33246" help="30714">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=parental_pin_setup)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="2" label="33252">
+                <setting id="action.parental_pin_unlock" type="action" label="33247" help="30715">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=parental_pin_unlock)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="parental.settings_unlocked" type="boolean">
+                    <level>4</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle" />
+                </setting>
+                <setting id="action.parental_pin_lock" type="action" label="33261" help="30716">
+                    <level>0</level>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=parental_pin_lock)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="parental.enabled" type="boolean" label="33220" help="30717">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.rating_display" type="string" label="33221" help="30718">
+                    <level>0</level>
+                    <default>12</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="button" format="action">
+                        <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=parental_rating_choice)</data>
+                    </control>
+                </setting>
+                <setting id="parental.rating" type="string">
+                    <level>4</level>
+                    <default>12</default>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting id="parental.allow_unrated" type="boolean" label="33228" help="30719">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_all" type="boolean" label="33222" help="30720">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_movies" type="boolean" label="33223" help="30721">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_tvshows" type="boolean" label="33224" help="30722">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_family" type="boolean" label="33225" help="30723">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_cartoons" type="boolean" label="33229" help="30724">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.hide_anime_menu" type="boolean" label="33226" help="30725">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.apply_lists" type="boolean" label="33227" help="30726">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="parental.settings_unlocked">true</dependency>
+                    </dependencies>
+                    <control type="toggle" />
+                </setting>
+                <setting id="parental.pin_backup_code" type="string">
+                    <level>4</level>
+                    <default />
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+        <category id="maintenance" label="30116" help="30727">
+            <group id="1" label="30117">
+                <setting id="action.clean_databases" type="action" label="30118" help="30728">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clean_databases)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_internal_cache" type="action" label="30119" help="30729">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_internal_cache)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_services_cache" type="action" label="30120" help="30730">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_services_cache)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="2" label="30121">
+                <setting id="action.update_alkopaste_database" type="action" label="30122" help="30731">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=update_alkopaste_database)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.update_alkopaste_catalogue_database" type="action" label="30123" help="30732">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=update_alkopaste_catalogue_database)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.catalogue.restore_all_hidden_menu_items" type="action" label="30124" help="30733">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=catalogue.restore_all_hidden_menu_items)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="3" label="30125">
+                <setting id="action.clear_cache.meta" type="action" label="30126" help="30734">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=meta)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.imdb" type="action" label="30127" help="30735">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=imdb)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.list" type="action" label="30128" help="30736">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=list)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.navigator" type="action" label="30129" help="30737">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=navigator)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.tmdb_negative" type="action" label="30130" help="30738">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=tmdb_negative)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.external_scrapers" type="action" label="30131" help="30739">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=external_scrapers)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="4" label="30132">
+                <setting id="action.clear_cache.trakt" type="action" label="30133" help="30740">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=trakt)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.mdblist" type="action" label="30134" help="30741">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=mdblist)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.tmdblist" type="action" label="30135" help="30742">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=tmdblist)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.wyzie" type="action" label="30136" help="30743">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=wyzie)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.ad_cloud" type="action" label="30137" help="30744">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=ad_cloud)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.rd_cloud" type="action" label="30138" help="30745">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=rd_cloud)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clear_cache.tb_cloud" type="action" label="30139" help="30746">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clear_cache&amp;cache=tb_cloud)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="5" label="30140">
+                <setting id="action.clean_thumbnails" type="action" label="30141" help="30747">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clean_thumbnails)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="thumbnails.auto_clean.enabled" type="boolean" label="30142" help="30748">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle" />
+                </setting>
+                <setting id="thumbnails.auto_clean.days" type="integer" label="30143" help="30749">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="30144">0</option>
+                            <option label="30145">1</option>
+                            <option label="30146">2</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="enable" setting="thumbnails.auto_clean.enabled">true</dependency>
+                    </dependencies>
+                    <control type="spinner" format="string" />
+                </setting>
+            </group>
+            <group id="6" label="30147">
+                <setting id="action.clean_settings" type="action" label="30148" help="30750">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clean_settings)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.clean_settings_window_properties" type="action" label="30149" help="30751">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=clean_settings_window_properties)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.delete_local_database.alkopaste_source" type="action" label="30150" help="30752">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_local_database&amp;database=alkopaste_source)</data>
+                    <control type="button" format="action" />
+                </setting>
+                <setting id="action.delete_local_database.alkopaste_catalogue" type="action" label="30151" help="30753">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_local_database&amp;database=alkopaste_catalogue)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="7" label="30152">
+                <setting id="action.delete_local_database.watched_status" type="action" label="30153" help="30754">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_local_database&amp;database=watched_status)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+            <group id="8" label="30154">
+                <setting id="alkoflix.max_threads" type="integer" label="30155" help="30755">
+                    <level>0</level>
+                    <default>80</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>100</maximum>
+                    </constraints>
+                    <control type="slider" format="integer">
+                        <popup>false</popup>
+                    </control>
+                </setting>
+                <setting id="debug.enabled" type="boolean" label="30156" help="30756">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle" />
+                </setting>
+            </group>
+            <group id="9" label="30909">
+                <setting id="action.delete_custom_artwork" type="action" label="30907" help="30908">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.alkoflix/?mode=delete_custom_artwork)</data>
+                    <control type="button" format="action" />
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>

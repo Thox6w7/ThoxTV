@@ -1,0 +1,403 @@
+{
+  "id": "community.french-stream-public",
+  "version": "1.5.3",
+  "name": "French Stream (Public)",
+  "description": "Version publique configurable avec recherche et nouvelles catégories.",
+  "logo": "https://french-stream.pink/templates/flavor/dleflavour/assets/images/x325_logo.png.pagespeed.ic.hpZlJOA7lE.webp",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt",
+    "tmdb:",
+    "fs:"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "fs-derniers-films",
+      "name": "FS - Derniers Films"
+    },
+    {
+      "type": "movie",
+      "id": "fs-films-action",
+      "name": "FS - Films Action"
+    },
+    {
+      "type": "series",
+      "id": "fs-dernieres-series",
+      "name": "FS - Dernières Séries"
+    },
+    {
+      "type": "series",
+      "id": "fs-series-netflix",
+      "name": "FS - Séries Netflix"
+    },
+    {
+      "type": "series",
+      "id": "fs-series-appletv",
+      "name": "FS - Séries Apple TV+"
+    },
+    {
+      "type": "series",
+      "id": "fs-series-prime",
+      "name": "FS - Séries Prime Video"
+    },
+    {
+      "type": "series",
+      "id": "fs-series-disneyplus",
+      "name": "FS - Séries Disney+"
+    },
+    {
+      "type": "movie",
+      "id": "fs-documentaires",
+      "name": "FS - Documentaires"
+    },
+    {
+      "type": "movie",
+      "id": "fs-horreur",
+      "name": "FS - Horreur"
+    },
+    {
+      "type": "movie",
+      "id": "fs-animations",
+      "name": "FS - Animations"
+    },
+    {
+      "type": "movie",
+      "id": "fs-aventures",
+      "name": "FS - Aventures"
+    },
+    {
+      "type": "movie",
+      "id": "fs-art-martiaux",
+      "name": "FS - Arts Martiaux"
+    },
+    {
+      "type": "movie",
+      "id": "fs-biopics",
+      "name": "FS - Biopics"
+    },
+    {
+      "type": "movie",
+      "id": "fs-comedies",
+      "name": "FS - Comédies"
+    },
+    {
+      "type": "movie",
+      "id": "fs-espionnages",
+      "name": "FS - Espionnages"
+    },
+    {
+      "type": "movie",
+      "id": "fs-familles",
+      "name": "FS - Familles"
+    },
+    {
+      "type": "movie",
+      "id": "fs-fantastiques",
+      "name": "FS - Fantastiques"
+    },
+    {
+      "type": "movie",
+      "id": "fs-policiers",
+      "name": "FS - Policiers"
+    },
+    {
+      "type": "movie",
+      "id": "fs-thrillers",
+      "name": "FS - Thrillers"
+    },
+    {
+      "type": "movie",
+      "id": "fs-westerns",
+      "name": "FS - Westerns"
+    },
+    {
+      "type": "movie",
+      "id": "fs-drames",
+      "name": "FS - Drames"
+    },
+    {
+      "type": "movie",
+      "id": "fs-historiques",
+      "name": "FS - Historiques"
+    },
+    {
+      "type": "movie",
+      "id": "fs-guerres",
+      "name": "FS - Guerres"
+    },
+    {
+      "type": "movie",
+      "id": "fs-romances",
+      "name": "FS - Romances"
+    },
+    {
+      "type": "movie",
+      "id": "fs-science-fictions",
+      "name": "FS - Science Fictions"
+    },
+    {
+      "type": "movie",
+      "id": "fs-spectacle",
+      "name": "FS - Spectacle"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-arabe",
+      "name": "FS - Pays Arabe"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-turc",
+      "name": "FS - Pays Turc"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-thai",
+      "name": "FS - Pays Thaï"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-suedois",
+      "name": "FS - Pays Suédois"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-hindi",
+      "name": "FS - Pays Hindi"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-polonais",
+      "name": "FS - Pays Polonais"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-danois",
+      "name": "FS - Pays Danois"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-portugais",
+      "name": "FS - Pays Portugais"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-norvegien",
+      "name": "FS - Pays Norvégien"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-neerlandais",
+      "name": "FS - Pays Néerlandais"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-russe",
+      "name": "FS - Pays Russe"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-chinois",
+      "name": "FS - Pays Chinois"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-coreen",
+      "name": "FS - Pays Coréen"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-italien",
+      "name": "FS - Pays Italien"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-allemand",
+      "name": "FS - Pays Allemand"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-japonais",
+      "name": "FS - Pays Japonais"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-espagnol",
+      "name": "FS - Pays Espagnol"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-francais",
+      "name": "FS - Pays Français"
+    },
+    {
+      "type": "movie",
+      "id": "fs-lang-anglais",
+      "name": "FS - Pays Anglais"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-alien",
+      "name": "FS - Aliens"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-ai",
+      "name": "FS - Intelligence Artificielle"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-autism",
+      "name": "FS - Autisme"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-true-story",
+      "name": "FS - Inspiré d’une histoire vraie"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-coming-of-age",
+      "name": "FS - Passage à l’âge adulte"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-drug-trafficking",
+      "name": "FS - Trafic de drogue"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-disaster",
+      "name": "FS - Catastrophe"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-dystopia",
+      "name": "FS - Dystopie"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-friendship",
+      "name": "FS - Amitié"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-heist",
+      "name": "FS - Braquage"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-lgbt",
+      "name": "FS - LGBT"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-martial-arts",
+      "name": "FS - Arts martiaux"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-haunted-house",
+      "name": "FS - Maison hantée"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-love",
+      "name": "FS - Romance"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-love-triangle",
+      "name": "FS - Triangle amoureux"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-religion",
+      "name": "FS - Religion"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-revenge",
+      "name": "FS - Vengeance"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-serial-killer",
+      "name": "FS - Tueur en série"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-slasher",
+      "name": "FS - Slasher"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-space-travel",
+      "name": "FS - Voyage spatial"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-superhero",
+      "name": "FS - Super-héros"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-survival",
+      "name": "FS - Survie"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-time-loop",
+      "name": "FS - Boucle temporelle"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-time-travel",
+      "name": "FS - Voyage temporel"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-vampire",
+      "name": "FS - Vampires"
+    },
+    {
+      "type": "movie",
+      "id": "fs-tag-zombie",
+      "name": "FS - Zombies"
+    },
+    {
+      "type": "movie",
+      "id": "fs-search",
+      "name": "Recherche French Stream - Films",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "fs-search",
+      "name": "Recherche French Stream - Séries",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        }
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": true,
+    "configurationRequired": false
+  }
+}

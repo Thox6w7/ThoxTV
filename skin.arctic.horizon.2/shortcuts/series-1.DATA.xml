@@ -1,0 +1,74 @@
+<shortcuts>
+	<shortcut>
+		<defaultID />
+		<label>Séries en diffusion</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ftelecommande.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=tmdb_order&amp;fav_type=tvshow&amp;name=S%C3%A9ries+en+diffusion&amp;catalogue_group1=__any__&amp;catalogue_group2=S%C3%A9ries+en+diffusion&amp;iconImage=telecommande.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Séries tendances cette semaine</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ftrending.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=tmdb_trending&amp;fav_type=tvshow&amp;name=S%C3%A9ries+tendances+cette+semaine&amp;catalogue_group1=Listes+TMDb&amp;catalogue_group2=S%C3%A9ries+tendances+cette+semaine&amp;iconImage=trending.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Les mieux notées</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fmost_voted.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=rated&amp;fav_type=tvshow&amp;name=Les+mieux+not%C3%A9es&amp;iconImage=most_voted.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>TOP Séries récentes</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fnew.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=date&amp;fav_type=tvshow&amp;name=TOP+S%C3%A9ries+r%C3%A9centes&amp;catalogue_group1=Listes+Trakt&amp;catalogue_group2=Listes+Trakt%3ATOP+-+S%C3%A9ries+r%C3%A9centes&amp;iconImage=new.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Animés populaires</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fpopular.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=anime_series&amp;catalogue_sort=popular&amp;fav_type=anime_tv&amp;name=Populaires&amp;iconImage=popular.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Populaires</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fpopular.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=popular&amp;fav_type=tvshow&amp;name=Populaires&amp;iconImage=popular.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Séries A-Z</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ftv.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=az&amp;fav_type=tvshow&amp;name=S%C3%A9ries+A-Z&amp;iconImage=tv.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Séries au hasard</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fshuffle.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;fav_type=tvshow&amp;name=S%C3%A9ries+au+hasard&amp;iconImage=shuffle.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Derniers ajouts</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2frecent.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=recent&amp;fav_type=tvshow&amp;name=Derniers+ajouts&amp;iconImage=recent.png",return)</action>
+		</shortcut>
+	</shortcuts>

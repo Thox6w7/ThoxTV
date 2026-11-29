@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">10</defaultcontrol>
+	<controls>
+		<!-- Fond sombre moderne -->
+		<control type="image">
+			<left>0</left><top>0</top><width>1920</width><height>1080</height>
+			<texture background="true">$INFO[Window.Property(alkoskins.person.fanart)]</texture>
+			<aspectratio>scale</aspectratio>
+			<animation type="WindowOpen" reversible="false"><effect type="fade" start="0" end="70" time="250" tween="sine" easing="in" /></animation>
+		</control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture>modern_scrim.png</texture></control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture colordiffuse="D8000000">black.png</texture></control>
+
+		<!-- Conteneur principal -->
+		<control type="group">
+			<animation type="WindowOpen" reversible="false"><effect type="zoom" start="96" end="100" time="180" center="auto" tween="quadratic" easing="out" /></animation>
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>1780</width>
+			<height>960</height>
+
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28">modern_info_panel_bg.png</texture></control>
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28" colordiffuse="A0465360">modern_info_panel_outline.png</texture></control>
+			<control type="image"><left>0</left><top>104</top><width>1780</width><height>2</height><texture colordiffuse="80465360">white.png</texture></control>
+
+			<!-- En-tête -->
+			<control type="image"><left>30</left><top>22</top><width>62</width><height>62</height><aspectratio>keep</aspectratio><texture>$INFO[Window.Property(alkoskins.icon)]</texture></control>
+			<control type="label"><left>112</left><top>20</top><width>1180</width><height>34</height><font>font13</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>[UPPERCASE][B]Info acteur[/B][/UPPERCASE]</label></control>
+			<control type="label"><left>112</left><top>55</top><width>1180</width><height>30</height><font>font11</font><textcolor>FFB8BBC2</textcolor><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.person.name)]</label></control>
+			<control type="label"><left>1410</left><top>28</top><width>300</width><height>46</height><font>font12</font><textcolor>FFB8BBC2</textcolor><align>right</align><aligny>center</aligny><label>TMDb #$INFO[Window.Property(alkoskins.person.id)]</label></control>
+
+			<!-- Colonne gauche : portrait + informations rapides -->
+			<control type="group">
+				<left>34</left><top>130</top><width>460</width><height>790</height>
+				<control type="image"><left>0</left><top>0</top><width>420</width><height>630</height><texture border="20">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>18</top><width>384</width><height>594</height><aspectratio>scale</aspectratio><texture background="true">$INFO[Window.Property(alkoskins.person.image)]</texture></control>
+
+				<control type="grouplist">
+					<top>650</top><left>0</left><width>420</width><height>130</height><orientation>vertical</orientation><itemgap>8</itemgap>
+					<control type="label"><width>420</width><height>28</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[Window.Property(alkoskins.person.gender_age)][/B]</label><visible>!String.IsEmpty(Window.Property(alkoskins.person.gender_age))</visible></control>
+					<control type="label"><width>420</width><height>28</height><font>font11</font><textcolor>FFB8BBC2</textcolor><align>center</align><aligny>center</aligny><label>Né(e) le $INFO[Window.Property(alkoskins.person.birthday)]</label><visible>!String.IsEmpty(Window.Property(alkoskins.person.birthday))</visible></control>
+					<control type="label"><width>420</width><height>28</height><font>font11</font><textcolor>FFB8BBC2</textcolor><align>center</align><aligny>center</aligny><label>Décès : $INFO[Window.Property(alkoskins.person.deathday)]</label><visible>!String.IsEmpty(Window.Property(alkoskins.person.deathday))</visible></control>
+					<control type="textbox"><width>420</width><height>54</height><font>font10</font><textcolor>FFB8BBC2</textcolor><align>center</align><aligny>top</aligny><label>$INFO[Window.Property(alkoskins.person.place_of_birth)]</label><visible>!String.IsEmpty(Window.Property(alkoskins.person.place_of_birth))</visible></control>
+				</control>
+			</control>
+
+			<!-- Zone centrale : filmographie -->
+			<control type="group">
+				<left>520</left><top>128</top><width>720</width><height>790</height>
+				<control type="image"><left>0</left><top>0</top><width>720</width><height>790</height><texture border="20">modern_info_card.png</texture></control>
+				<control type="label"><left>36</left><top>28</top><width>648</width><height>34</height><font>font13</font><textcolor>FFFFFFFF</textcolor><label>[B]$INFO[Window.Property(alkoskins.person.name)][/B]</label></control>
+				<!-- Sections centrales : positionnement adaptatif pour garder les rangées visuellement centrées -->
+				<control type="group">
+					<left>0</left><top>0</top><width>720</width><height>790</height>
+					<visible>Integer.IsGreater(Container(2050).NumItems,0)</visible>
+					<animation type="Conditional" condition="Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,210" time="1" /></animation>
+					<animation type="Conditional" condition="Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,86" time="1" /></animation>
+					<animation type="Conditional" condition="Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,86" time="1" /></animation>
+					<control type="label"><left>36</left><top>94</top><width>648</width><height>30</height><font>font12</font><textcolor>FFFFFFFF</textcolor><label>[B]Films[/B] $INFO[Window.Property(alkoskins.person.more_from_movie.number)]</label><visible>Integer.IsGreater(Container(2050).NumItems,0)</visible></control>
+					<control type="panel" id="2050">
+						<left>32</left><top>132</top><width>660</width><height>150</height><orientation>horizontal</orientation><scrolltime tween="sine">160</scrolltime>
+						<onup>50</onup><ondown condition="Integer.IsGreater(Container(2051).NumItems,0)">2051</ondown><ondown condition="!Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</ondown><ondown condition="!Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">2050</ondown><onleft>2050</onleft><onright>2050</onright>
+						<itemlayout width="112" height="146">
+							<control type="image"><left>6</left><top>0</top><width>94</width><height>124</height><texture border="12" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+							<control type="image"><left>10</left><top>4</top><width>86</width><height>116</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="label"><left>0</left><top>124</top><width>106</width><height>22</height><font>font10</font><textcolor>FFE8E8EA</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</itemlayout>
+						<focusedlayout width="112" height="146">
+							<control type="image"><left>0</left><top>0</top><width>104</width><height>134</height><texture border="12" colordiffuse="FF6EA8FE">modern_quality_badge_focus.png</texture></control>
+							<control type="image"><left>6</left><top>6</top><width>92</width><height>122</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>127</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>97</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="label"><left>0</left><top>128</top><width>104</width><height>18</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</focusedlayout>
+					</control>
+				</control>
+
+				<control type="group">
+					<left>0</left><top>0</top><width>720</width><height>790</height>
+					<visible>Integer.IsGreater(Container(2051).NumItems,0)</visible>
+					<animation type="Conditional" condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,-24" time="1" /></animation>
+					<animation type="Conditional" condition="Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,86" time="1" /></animation>
+					<animation type="Conditional" condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,-144" time="1" /></animation>
+					<control type="label"><left>36</left><top>324</top><width>648</width><height>30</height><font>font12</font><textcolor>FFFFFFFF</textcolor><label>[B]Séries[/B] $INFO[Window.Property(alkoskins.person.more_from_tvshow.number)]</label><visible>Integer.IsGreater(Container(2051).NumItems,0)</visible></control>
+					<control type="panel" id="2051">
+						<left>32</left><top>362</top><width>660</width><height>150</height><orientation>horizontal</orientation><scrolltime tween="sine">160</scrolltime>
+						<onup condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</onup><onup condition="!Integer.IsGreater(Container(2050).NumItems,0)">2051</onup><ondown condition="Integer.IsGreater(Container(2053).NumItems,0)">2053</ondown><ondown condition="!Integer.IsGreater(Container(2053).NumItems,0)">2051</ondown><onleft>2051</onleft><onright>2051</onright>
+						<itemlayout width="112" height="146">
+							<control type="image"><left>6</left><top>0</top><width>94</width><height>124</height><texture border="12" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+							<control type="image"><left>10</left><top>4</top><width>86</width><height>116</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="label"><left>0</left><top>124</top><width>106</width><height>22</height><font>font10</font><textcolor>FFE8E8EA</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</itemlayout>
+						<focusedlayout width="112" height="146">
+							<control type="image"><left>0</left><top>0</top><width>104</width><height>134</height><texture border="12" colordiffuse="FF6EA8FE">modern_quality_badge_focus.png</texture></control>
+							<control type="image"><left>6</left><top>6</top><width>92</width><height>122</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>127</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>97</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="label"><left>0</left><top>128</top><width>104</width><height>18</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</focusedlayout>
+					</control>
+				</control>
+
+				<control type="group">
+					<left>0</left><top>0</top><width>720</width><height>790</height>
+					<visible>Integer.IsGreater(Container(2053).NumItems,0)</visible>
+					<animation type="Conditional" condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,-254" time="1" /></animation>
+					<animation type="Conditional" condition="Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,-144" time="1" /></animation>
+					<animation type="Conditional" condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)"><effect type="slide" start="0,0" end="0,-144" time="1" /></animation>
+					<control type="label"><left>36</left><top>554</top><width>648</width><height>30</height><font>font12</font><textcolor>FFFFFFFF</textcolor><label>[B]Réalisations[/B] $INFO[Window.Property(alkoskins.person.more_from_director.number)]</label><visible>Integer.IsGreater(Container(2053).NumItems,0)</visible></control>
+					<control type="panel" id="2053">
+						<left>32</left><top>592</top><width>660</width><height>150</height><orientation>horizontal</orientation><scrolltime tween="sine">160</scrolltime>
+						<onup condition="Integer.IsGreater(Container(2051).NumItems,0)">2051</onup><onup condition="!Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2050).NumItems,0)">2050</onup><onup condition="!Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2050).NumItems,0)">2053</onup><ondown condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</ondown><ondown condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</ondown><ondown condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0)">2053</ondown><onleft>2053</onleft><onright>2053</onright>
+						<itemlayout width="112" height="146">
+							<control type="image"><left>6</left><top>0</top><width>94</width><height>124</height><texture border="12" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+							<control type="image"><left>10</left><top>4</top><width>86</width><height>116</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="label"><left>0</left><top>124</top><width>106</width><height>22</height><font>font10</font><textcolor>FFE8E8EA</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</itemlayout>
+						<focusedlayout width="112" height="146">
+							<control type="image"><left>0</left><top>0</top><width>104</width><height>134</height><texture border="12" colordiffuse="FF6EA8FE">modern_quality_badge_focus.png</texture></control>
+							<control type="image"><left>6</left><top>6</top><width>92</width><height>122</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>127</top><width>98</width><height>4</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>3</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>97</left><top>3</top><width>4</width><height>128</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="label"><left>0</left><top>128</top><width>104</width><height>18</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+						</focusedlayout>
+					</control>
+				</control>
+
+			</control>
+
+			<!-- Colonne droite : actions + vidéos -->
+			<control type="group">
+				<left>1270</left><top>128</top><width>474</width><height>790</height>
+				<control type="image"><left>0</left><top>0</top><width>474</width><height>790</height><texture border="20">modern_info_card.png</texture></control>
+				<control type="label"><left>24</left><top>22</top><width>426</width><height>32</height><font>font12</font><textcolor>FFFFFFFF</textcolor><label>[B]Actions[/B]</label></control>
+
+				<control type="button" id="20">
+					<left>20</left><top>66</top><width>434</width><height>78</height><onup>20</onup><ondown>10</ondown><onleft condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">20</onleft><onright>20</onright>
+					<label>Favoris</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+				</control>
+				<control type="button" id="10">
+					<left>20</left><top>154</top><width>434</width><height>78</height><onup>20</onup><ondown>50</ondown><onleft condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">10</onleft><onright>10</onright>
+					<label>Images</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+				</control>
+				
+				<control type="button" id="50">
+					<left>20</left><top>242</top><width>434</width><height>78</height><onup>10</onup><ondown>60</ondown><onleft condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">50</onleft><onright>50</onright>
+					<label>Lire la biographie</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+				</control>
+
+				<control type="button" id="60">
+					<left>20</left><top>330</top><width>434</width><height>78</height><onup>50</onup><ondown>61</ondown><onleft condition="Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">60</onleft><onright>60</onright>
+					<label>Films</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+				</control>
+				<control type="button" id="61">
+					<left>20</left><top>418</top><width>434</width><height>78</height><onup>60</onup><ondown>62</ondown><onleft condition="Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2050).NumItems,0) + Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2050).NumItems,0) + !Integer.IsGreater(Container(2053).NumItems,0)">61</onleft><onright>61</onright>
+					<label>Séries</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+				</control>
+				<control type="button" id="62">
+					<left>20</left><top>506</top><width>434</width><height>78</height><onup>61</onup><ondown>2052</ondown><onleft condition="Integer.IsGreater(Container(2053).NumItems,0)">2053</onleft><onleft condition="!Integer.IsGreater(Container(2053).NumItems,0) + Integer.IsGreater(Container(2051).NumItems,0)">2051</onleft><onleft condition="!Integer.IsGreater(Container(2053).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + Integer.IsGreater(Container(2050).NumItems,0)">2050</onleft><onleft condition="!Integer.IsGreater(Container(2053).NumItems,0) + !Integer.IsGreater(Container(2051).NumItems,0) + !Integer.IsGreater(Container(2050).NumItems,0)">62</onleft><onright>62</onright>
+					<label>Réalisations</label><font>font12</font><align>center</align><aligny>center</aligny><textcolor>FFD8D8DC</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+					<texturefocus border="18" colordiffuse="FF6EA8FE">modern_source_row_focus.png</texturefocus><texturenofocus border="18">modern_source_row.png</texturenofocus>
+					<visible>Integer.IsGreater(Container(2053).NumItems,0)</visible>
+				</control>
+
+				<control type="label"><left>24</left><top>616</top><width>426</width><height>32</height><font>font12</font><textcolor>FFFFFFFF</textcolor><label>[B]Vidéos[/B] $INFO[Window.Property(alkoskins.person.imdb_videos.number)]</label><visible>Integer.IsGreater(Container(2052).NumItems,0)</visible></control>
+				<control type="panel" id="2052">
+					<visible>Integer.IsGreater(Container(2052).NumItems,0)</visible>
+					<left>24</left><top>654</top><width>426</width><height>48</height><orientation>horizontal</orientation><scrolltime tween="sine">160</scrolltime>
+					<onup>62</onup><ondown>20</ondown><onleft>2050</onleft><onright>2052</onright>
+					<itemlayout width="136" height="178">
+						<control type="image"><left>6</left><top>0</top><width>116</width><height>154</height><texture border="12" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+						<control type="image"><left>10</left><top>4</top><width>108</width><height>146</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+						<control type="label"><left>0</left><top>154</top><width>128</width><height>22</height><font>font10</font><textcolor>FFE8E8EA</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+					</itemlayout>
+					<focusedlayout width="136" height="178">
+						<control type="image"><left>0</left><top>0</top><width>128</width><height>166</height><texture border="12" colordiffuse="FF6EA8FE">modern_quality_badge_focus.png</texture></control>
+						<control type="image"><left>7</left><top>7</top><width>114</width><height>152</height><aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Property(alkoskins.person.thumbnail)]</texture></control>
+						<control type="label"><left>0</left><top>160</top><width>128</width><height>18</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><label>$INFO[ListItem.Property(alkoskins.person.name)]</label></control>
+					</focusedlayout>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

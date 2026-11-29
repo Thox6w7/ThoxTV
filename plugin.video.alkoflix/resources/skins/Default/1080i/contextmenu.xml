@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<control type="image">
+			<width>1920</width>
+			<height>1080</height>
+			<texture>black.png</texture>
+			<animation type="WindowOpen" reversible="false">
+				<effect type="fade" start="0" end="82" time="180" tween="sine" easing="in" />
+			</animation>
+		</control>
+		<control type="image">
+			<width>1920</width>
+			<height>1080</height>
+			<texture>modern_scrim.png</texture>
+			<animation effect="fade" start="0" end="70" time="180">WindowOpen</animation>
+		</control>
+		<control type="group">
+			<animation type="WindowOpen" reversible="false">
+				<effect type="zoom" start="86" end="100" time="180" center="auto" tween="quadratic" easing="out" />
+				<effect type="fade" start="0" end="100" time="180" tween="sine" easing="in" />
+			</animation>
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>760</width>
+			<height max="720">auto</height>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>760</width>
+				<height max="720">auto</height>
+				<texture border="28">modern_info_panel_bg.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>760</width>
+				<height max="720">auto</height>
+				<texture border="28" colordiffuse="A0465360">modern_info_panel_outline.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>103</top>
+				<width>760</width>
+				<height>2</height>
+				<texture colordiffuse="A0465360">white.png</texture>
+			</control>
+			<control type="image">
+				<left>26</left>
+				<top>22</top>
+				<width>62</width>
+				<height>62</height>
+				<align>left</align>
+				<aligny>top</aligny>
+				<aspectratio aligny="top">keep</aspectratio>
+				<texture>$INFO[Window.Property(alkoskins.icon)]</texture>
+			</control>
+			<control type="label">
+				<left>108</left>
+				<top>22</top>
+				<width>580</width>
+				<height>62</height>
+				<font>font13</font>
+				<textcolor>FFFFFFFF</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<label>[B]OPTIONS DU LIEN[/B]</label>
+			</control>
+			<control type="list" id="2020">
+				<left>28</left>
+				<top>124</top>
+				<width>704</width>
+				<height max="560">auto</height>
+				<onup>2020</onup>
+				<ondown>2020</ondown>
+				<orientation>vertical</orientation>
+				<scrolltime tween="sine">250</scrolltime>
+				<itemlayout height="84" width="704">
+					<control type="image">
+						<left>0</left>
+						<top>5</top>
+						<width>704</width>
+						<height>74</height>
+						<texture>modern_source_row.png</texture>
+					</control>
+					<control type="image">
+						<left>25</left>
+						<top>25</top>
+						<width>34</width>
+						<height>34</height>
+						<aspectratio>keep</aspectratio>
+						<texture colordiffuse="FFFFFFFF">selector_tag.png</texture>
+					</control>
+					<control type="label">
+						<left>88</left>
+						<top>5</top>
+						<width>580</width>
+						<height>74</height>
+						<font>font12</font>
+						<textcolor>FFdce2ec</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>[UPPERCASE]$INFO[ListItem.Property(alkoskins.context.label)][/UPPERCASE]</label>
+					</control>
+				</itemlayout>
+				<focusedlayout height="84" width="704">
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>704</width>
+						<height>84</height>
+						<texture>modern_source_row_focus.png</texture>
+					</control>
+					<control type="image">
+						<left>25</left>
+						<top>25</top>
+						<width>34</width>
+						<height>34</height>
+						<aspectratio>keep</aspectratio>
+						<texture colordiffuse="FFFFFFFF">selector_tag.png</texture>
+					</control>
+					<control type="label">
+						<left>88</left>
+						<top>0</top>
+						<width>580</width>
+						<height>84</height>
+						<font>font12</font>
+						<textcolor>FFFFFFFF</textcolor>
+						<align>left</align>
+						<aligny>center</aligny>
+						<label>[UPPERCASE][B]$INFO[ListItem.Property(alkoskins.context.label)][/B][/UPPERCASE]</label>
+					</control>
+				</focusedlayout>
+			</control>
+		</control>
+	</controls>
+</window>

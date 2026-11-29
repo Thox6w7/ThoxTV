@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">10</defaultcontrol>
+	<controls>
+
+		<!-- Bouton technique invisible : donne un focus stable à Kodi. -->
+		<control type="button" id="10">
+			<left>-20</left><top>-20</top><width>1</width><height>1</height>
+			<label></label>
+			<font>font10</font>
+			<textcolor>00FFFFFF</textcolor>
+			<focusedcolor>00FFFFFF</focusedcolor>
+			<texturefocus colordiffuse="00FFFFFF">white.png</texturefocus>
+			<texturenofocus colordiffuse="00FFFFFF">white.png</texturenofocus>
+		</control>
+
+		<control type="image">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>black.png</texture>
+			<animation type="WindowOpen" reversible="false"><effect type="fade" start="0" end="82" time="200" tween="sine" easing="in" /></animation>
+		</control>
+		<control type="image">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>modern_scrim.png</texture>
+		</control>
+
+		<control type="group">
+			<animation type="WindowOpen" reversible="false"><effect type="zoom" start="94" end="100" time="180" center="auto" tween="quadratic" easing="out" /></animation>
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>960</width>
+			<height>900</height>
+
+			<control type="image"><left>0</left><top>0</top><width>960</width><height>900</height><texture border="28">modern_info_panel_bg.png</texture></control>
+			<control type="image"><left>0</left><top>0</top><width>960</width><height>900</height><texture border="28" colordiffuse="A0465360">modern_info_panel_outline.png</texture></control>
+			<control type="image"><left>0</left><top>104</top><width>960</width><height>2</height><texture colordiffuse="A0465360">white.png</texture></control>
+
+			<control type="image"><left>28</left><top>22</top><width>62</width><height>62</height><aspectratio>keep</aspectratio><texture>$INFO[Window.Property(alkoskins.icon)]</texture></control>
+			<control type="label"><left>112</left><top>20</top><width>760</width><height>66</height><font>font13</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>[UPPERCASE][B]Informations du lien[/B][/UPPERCASE]</label></control>
+
+			<control type="group">
+				<left>109</left>
+				<top>122</top>
+				<control type="image">
+					<width>742</width>
+					<height>320</height>
+					<aspectratio>scale</aspectratio>
+					<texture background="true">$INFO[Window.Property(alkoskins.results.info.fanart)]</texture>
+				</control>
+				<control type="image">
+					<width>742</width>
+					<height>320</height>
+					<texture>modern_info_fanart_corners.png</texture>
+				</control>
+				<control type="image">
+					<width>742</width>
+					<height>320</height>
+					<texture colordiffuse="A0465360">modern_info_fanart_frame.png</texture>
+				</control>
+				<control type="image">
+					<left>614</left>
+					<top>238</top>
+					<width>112</width>
+					<height>70</height>
+					<texture colordiffuse="$INFO[Window.Property(alkoskins.results.info.quality_highlight)]">modern_quality_badge_focus.png</texture>
+				</control>
+				<control type="label">
+					<left>622</left><top>244</top><width>96</width><height>32</height><font>font12</font>
+					<textcolor>$INFO[Window.Property(alkoskins.results.info.quality_highlight)]</textcolor><align>center</align><aligny>center</aligny>
+					<label>[B]$INFO[Window.Property(alkoskins.results.info.quality)][/B]</label>
+				</control>
+				<control type="label">
+					<left>622</left><top>275</top><width>96</width><height>24</height><font>font10</font>
+					<textcolor>$INFO[Window.Property(alkoskins.results.info.quality_highlight)]</textcolor><align>center</align><aligny>center</aligny>
+					<label>[B]$INFO[Window.Property(alkoskins.results.info.quality_sub)][/B]</label>
+				</control>
+			</control>
+
+			<control type="group">
+				<left>116</left>
+				<top>456</top>
+				<!-- Ligne 1 : site / hoster -->
+				<control type="image"><left>0</left><top>0</top><width>360</width><height>58</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>12</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_tag.png</texture></control>
+				<control type="label"><left>66</left><top>9</top><width>274</width><height>40</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.results.info.source_site)]</label></control>
+				<control type="image"><left>382</left><top>0</top><width>346</width><height>58</height><texture border="16">modern_info_card.png</texture></control>
+				<!-- Icône type source : contrôles statiques pour que colordiffuse s'applique correctement dans la fiche info. -->
+				<control type="image"><left>400</left><top>12</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">link.png</texture><visible>String.Contains(Window.Property(alkoskins.results.info.source_type_badge_icon),link.png)</visible></control>
+				<control type="image"><left>400</left><top>12</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">magnet.png</texture><visible>String.Contains(Window.Property(alkoskins.results.info.source_type_badge_icon),magnet.png)</visible></control>
+				<control type="image"><left>400</left><top>12</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_tag.png</texture><visible>!String.Contains(Window.Property(alkoskins.results.info.source_type_badge_icon),link.png) + !String.Contains(Window.Property(alkoskins.results.info.source_type_badge_icon),magnet.png)</visible></control>
+				<control type="label"><left>448</left><top>9</top><width>250</width><height>40</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.results.info.source_type)]</label></control>
+
+				<!-- Ligne 2 : taille / fournisseur -->
+				<control type="image"><left>0</left><top>70</top><width>360</width><height>58</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>82</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_download.png</texture></control>
+				<control type="label"><left>66</left><top>79</top><width>274</width><height>40</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.results.info.size_label)]</label></control>
+				<control type="image"><left>382</left><top>70</top><width>346</width><height>58</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>400</left><top>82</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_cloud.png</texture></control>
+				<control type="label"><left>448</left><top>79</top><width>250</width><height>40</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.results.info.provider)]</label></control>
+
+				<!-- Hash -->
+				<control type="image"><left>0</left><top>140</top><width>728</width><height>62</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>154</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">magnet.png</texture></control>
+				<control type="label"><left>66</left><top>151</top><width>638</width><height>38</height><font>font11</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.results.info.hash)]</label></control>
+
+				<!-- Extra info -->
+				<control type="image"><left>0</left><top>212</top><width>728</width><height>86</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>226</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_info.png</texture></control>
+				<control type="textbox"><left>66</left><top>222</top><width>640</width><height>64</height><font>font11</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>top</aligny><label>$INFO[Window.Property(alkoskins.results.info.extra_info)]</label></control>
+
+				<!-- Titre -->
+				<control type="image"><left>0</left><top>308</top><width>728</width><height>112</height><texture border="16">modern_info_card.png</texture></control>
+				<control type="image"><left>18</left><top>326</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_film.png</texture></control>
+				<control type="textbox"><left>66</left><top>320</top><width>640</width><height>88</height><font>font11</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>top</aligny><label>$INFO[Window.Property(alkoskins.results.info.name)]</label></control>
+			</control>
+		</control>
+	</controls>
+</window>

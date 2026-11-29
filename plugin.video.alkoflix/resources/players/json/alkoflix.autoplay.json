@@ -1,0 +1,14 @@
+{
+    "name": "alkoFlix - Play",
+    "plugin": "plugin.video.alkoflix",
+    "priority": 500,
+    "is_resolvable": "true",
+    "play_movie": "plugin://plugin.video.alkoflix/?mode=tmdbh_play&media_type=movie&query={name}&year={year}&poster={poster}&title={title}&tmdb_id={id}&autoplay=true",
+    "play_episode": [
+        "plugin://plugin.video.alkoflix/?mode=tmdbh_prepare_episode&media_type=episode&query={showname_url}&year={year}&season={season}&episode={episode}&ep_name={title_url}&tmdb_id={tmdb}&premiered={firstaired}&autoplay=true&ep_tmdb_id={eptmdb}&ep_imdb_id={epimdb}&ep_tvdb_id={eptvdb}&context_request={now}",
+        {
+            "position": "1",
+            "return": "true"
+        }
+    ]
+}

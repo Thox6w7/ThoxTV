@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<!-- Fond moderne harmonisé avec les fenêtres Info Extra -->
+		<control type="image">
+			<left>0</left><top>0</top><width>1920</width><height>1080</height>
+			<texture background="true">$INFO[Window.Property(alkoskins.slideshow.fanart)]</texture>
+			<aspectratio>scale</aspectratio>
+			<animation type="WindowOpen" reversible="false"><effect type="fade" start="0" end="70" time="250" tween="sine" easing="in" /></animation>
+		</control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture>modern_scrim.png</texture></control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture colordiffuse="D8000000">black.png</texture></control>
+
+		<!-- Conteneur principal -->
+		<control type="group">
+			<animation type="WindowOpen" reversible="false"><effect type="zoom" start="96" end="100" time="180" center="auto" tween="quadratic" easing="out" /></animation>
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>1780</width>
+			<height>960</height>
+
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28">modern_info_panel_bg.png</texture></control>
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28" colordiffuse="A0465360">modern_info_panel_outline.png</texture></control>
+			<control type="image"><left>0</left><top>104</top><width>1780</width><height>2</height><texture colordiffuse="80465360">white.png</texture></control>
+
+			<!-- En-tête -->
+			<control type="image"><left>30</left><top>22</top><width>62</width><height>62</height><aspectratio>keep</aspectratio><texture>$INFO[Window.Property(alkoskins.icon)]</texture></control>
+			<control type="label"><left>112</left><top>20</top><width>1180</width><height>34</height><font>font13</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>[UPPERCASE][B]Aperçu de l’image[/B][/UPPERCASE]</label></control>
+			<control type="label"><left>112</left><top>55</top><width>1180</width><height>30</height><font>font11</font><textcolor>FFB8BBC2</textcolor><aligny>center</aligny><label>$INFO[Container(5000).ListItem.Property(alkoskins.slideshow.title)]</label></control>
+			<control type="label"><left>1410</left><top>28</top><width>300</width><height>46</height><font>font12</font><textcolor>FFB8BBC2</textcolor><align>right</align><aligny>center</aligny><label>Images</label></control>
+
+			<!-- Cadre image -->
+			<control type="group">
+				<left>34</left><top>128</top><width>1712</width><height>790</height>
+				<control type="image"><left>0</left><top>0</top><width>1712</width><height>790</height><texture border="20">modern_info_card.png</texture></control>
+				<control type="image"><left>0</left><top>0</top><width>1712</width><height>790</height><texture border="20" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+
+				<control type="list" id="5000">
+					<left>36</left><top>28</top><width>1640</width><height>700</height>
+					<onleft>5000</onleft>
+					<onright>5000</onright>
+					<onup>5000</onup>
+					<ondown>5000</ondown>
+					<animation effect="fade" start="0" end="100" time="220" tween="sine">WindowOpen</animation>
+					<scrolltime tween="sine">280</scrolltime>
+					<orientation>horizontal</orientation>
+
+					<itemlayout height="700" width="1640">
+						<control type="image">
+							<left>0</left><top>0</top><width>1640</width><height>700</height>
+							<aspectratio>keep</aspectratio>
+							<fadetime>200</fadetime>
+							<texture background="true">$INFO[ListItem.Property(alkoskins.slideshow.image)]</texture>
+						</control>
+					</itemlayout>
+
+					<focusedlayout height="700" width="1640">
+						<control type="image">
+							<left>0</left><top>0</top><width>1640</width><height>700</height>
+							<aspectratio>keep</aspectratio>
+							<fadetime>200</fadetime>
+							<texture background="true">$INFO[ListItem.Property(alkoskins.slideshow.image)]</texture>
+						</control>
+					</focusedlayout>
+				</control>
+
+				<!-- Libellé inférieur -->
+				<control type="label">
+					<left>36</left><top>735</top><width>1540</width><height>34</height>
+					<font>font11</font><textcolor>FFB8BBC2</textcolor><aligny>center</aligny>
+					<label>$INFO[Container(5000).ListItem.Property(alkoskins.slideshow.title)]</label>
+				</control>
+			</control>
+		</control>
+
+		<!-- Spinner discret pendant le chargement -->
+		<control type="image">
+			<centerleft>50%</centerleft><centertop>50%</centertop><width>96</width><height>96</height>
+			<texture flipx="true" colordiffuse="CCFFFFFF">loading-spinner.png</texture>
+			<visible>!Container(5000).OnScrollPrevious + !Container(5000).OnScrollNext</visible>
+			<animation effect="fade" time="320" delay="300">Visible</animation>
+			<animation effect="rotate" end="360" center="auto" time="1200" loop="true" reversible="false" condition="true">Conditional</animation>
+			<animation effect="fade" start="50" time="1200" condition="true" pulse="true">Conditional</animation>
+		</control>
+	</controls>
+</window>

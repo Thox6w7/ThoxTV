@@ -1,0 +1,5364 @@
+# Kodi Media Center language file
+# Addon Name: alkoFlix
+# Addon id: plugin.video.alkoflix
+# Addon Provider: Les alKODIques
+# Translator English: Tiki
+
+msgid ""
+msgstr ""
+
+msgctxt "#32000"
+msgid "1080P Results Color"
+msgstr ""
+
+msgctxt "#32001"
+msgid "4K Results Color"
+msgstr ""
+
+msgctxt "#32002"
+msgid "720P Results Color"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Databases"
+msgstr ""
+
+msgctxt "#32004"
+msgid "API Key"
+msgstr ""
+
+msgctxt "#32005"
+msgid "API Key (optional)"
+msgstr ""
+
+msgctxt "#32006"
+msgid "Search with all sources"
+msgstr "Search with all sources"
+
+msgctxt "#32007"
+msgid "Download Pack"
+msgstr ""
+
+msgctxt "#32008"
+msgid "AV1 Files Filter"
+msgstr ""
+
+msgctxt "#32009"
+msgid "Add Resolved Torrents to Cloud"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Add Resolved Usenet to Cloud"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Addon Log"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Afrikaans"
+msgstr ""
+
+msgctxt "#32013"
+msgid "Airdate"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Rescrape & Select Source"
+msgstr ""
+
+msgctxt "#32015"
+msgid "Albanian"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Add to Cloud"
+msgstr ""
+
+msgctxt "#32017"
+msgid "All Debrid Color"
+msgstr ""
+
+msgctxt "#32018"
+msgid "Always"
+msgstr ""
+
+msgctxt "#32019"
+msgid "Arabic"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Armenian"
+msgstr ""
+
+msgctxt "#32021"
+msgid "Attempt to Refresh Widgets After Refresh"
+msgstr ""
+
+msgctxt "#32022"
+msgid "Page"
+msgstr ""
+
+msgctxt "#32023"
+msgid "Alphabet"
+msgstr ""
+
+msgctxt "#32024"
+msgid "Disable"
+msgstr ""
+
+msgctxt "#32025"
+msgid "Authorize Trakt or MDBList for More options"
+msgstr ""
+
+msgctxt "#32026"
+msgid "Auto Play"
+msgstr ""
+
+msgctxt "#32027"
+msgid "Off"
+msgstr ""
+
+msgctxt "#32028"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#32029"
+msgid "TV Shows"
+msgstr ""
+
+msgctxt "#32030"
+msgid "Auto Start alkoFlix when Kodi Starts"
+msgstr ""
+
+msgctxt "#32031"
+msgid "Choose Files to Download"
+msgstr ""
+
+msgctxt "#32032"
+msgid "Automatically Resume Playback"
+msgstr ""
+
+msgctxt "#32033"
+msgid "Autoplay Next Episode"
+msgstr "Auto-play next episode with Up Next"
+
+msgctxt "#32034"
+msgid "Autoplay Only"
+msgstr ""
+
+msgctxt "#32035"
+msgid "Autoscrape Next Episode (source select)"
+msgstr "Use Up Next"
+
+msgctxt "#32036"
+msgid "alkoFlix"
+msgstr ""
+
+msgctxt "#32037"
+msgid "Trakt"
+msgstr ""
+
+msgctxt "#32038"
+msgid "Background"
+msgstr ""
+
+msgctxt "#32039"
+msgid "Basque"
+msgstr ""
+
+msgctxt "#32040"
+msgid "Bengali"
+msgstr ""
+
+msgctxt "#32041"
+msgid "Blocks"
+msgstr ""
+
+msgctxt "#32042"
+msgid "Bosnian"
+msgstr ""
+
+msgctxt "#32043"
+msgid "Most Watched This Week"
+msgstr ""
+
+msgctxt "#32044"
+msgid "Both"
+msgstr ""
+
+msgctxt "#32045"
+msgid "Breton"
+msgstr ""
+
+msgctxt "#32046"
+msgid "Bulgarian"
+msgstr ""
+
+msgctxt "#32047"
+msgid "Burmese"
+msgstr ""
+
+msgctxt "#32048"
+msgid "Catalan"
+msgstr ""
+
+msgctxt "#32049"
+msgid "Check Before Full Search"
+msgstr ""
+
+msgctxt "#32050"
+msgid "Check Playback Volume Before Start of Playback"
+msgstr ""
+
+msgctxt "#32051"
+msgid "Check Year Before Search"
+msgstr ""
+
+msgctxt "#32052"
+msgid "Chinese"
+msgstr ""
+
+msgctxt "#32053"
+msgid "Choose Languages To Include"
+msgstr ""
+
+msgctxt "#32054"
+msgid "Real Debrid"
+msgstr ""
+
+msgctxt "#32055"
+msgid "Enable"
+msgstr ""
+
+msgctxt "#32056"
+msgid "Collection Sort Type"
+msgstr ""
+
+msgctxt "#32057"
+msgid "Content"
+msgstr ""
+
+msgctxt "#32058"
+msgid "Context Menu"
+msgstr ""
+
+msgctxt "#32059"
+msgid "Remove Authorization"
+msgstr ""
+
+msgctxt "#32060"
+msgid "Context Menu Sorting"
+msgstr ""
+
+msgctxt "#32061"
+msgid "Premiumize"
+msgstr ""
+
+msgctxt "#32062"
+msgid "Croatian"
+msgstr ""
+
+msgctxt "#32063"
+msgid "All Debrid"
+msgstr ""
+
+msgctxt "#32064"
+msgid "IMDb"
+msgstr ""
+
+msgctxt "#32065"
+msgid "User"
+msgstr ""
+
+msgctxt "#32066"
+msgid "Customer ID"
+msgstr ""
+
+msgctxt "#32067"
+msgid "Sort Order"
+msgstr ""
+
+msgctxt "#32068"
+msgid "TMDb"
+msgstr ""
+
+msgctxt "#32069"
+msgid "Furk"
+msgstr ""
+
+msgctxt "#32070"
+msgid "Easynews"
+msgstr ""
+
+msgctxt "#32071"
+msgid "Czech"
+msgstr ""
+
+msgctxt "#32072"
+msgid "Danish"
+msgstr ""
+
+msgctxt "#32073"
+msgid "Date Added"
+msgstr ""
+
+msgctxt "#32074"
+msgid "Day-Month-Year"
+msgstr ""
+
+msgctxt "#32075"
+msgid "Most Favorited This Week"
+msgstr ""
+
+msgctxt "#32076"
+msgid "Cloud Links Color"
+msgstr ""
+
+msgctxt "#32077"
+msgid "Default"
+msgstr ""
+
+msgctxt "#32078"
+msgid "Define User Undesirables"
+msgstr ""
+
+msgctxt "#32079"
+msgid "Dolby Vision Files Filter"
+msgstr ""
+
+msgctxt "#32080"
+msgid "Download Speed"
+msgstr ""
+
+msgctxt "#32081"
+msgid "Trakt Calendar"
+msgstr ""
+
+msgctxt "#32082"
+msgid "Download Subtitles Action"
+msgstr "Wyzie fallback mode"
+
+msgctxt "#32083"
+msgid "Dutch"
+msgstr ""
+
+msgctxt "#32084"
+msgid "Easynews Color"
+msgstr ""
+
+msgctxt "#32085"
+msgid "Enable Content for Extras Lists"
+msgstr ""
+
+msgctxt "#32086"
+msgid "Enable Credit Scene Notification (Movie Stingers)"
+msgstr ""
+
+msgctxt "#32087"
+msgid "Trakt Cache"
+msgstr ""
+
+msgctxt "#32088"
+msgid "Enable Source Debug"
+msgstr "Enable debug"
+
+msgctxt "#32089"
+msgid "Show"
+msgstr ""
+
+msgctxt "#32090"
+msgid "On"
+msgstr ""
+
+msgctxt "#32091"
+msgid "Enable Kodi Menu Caching"
+msgstr "Kodi menu disk cache removed"
+
+msgctxt "#32092"
+msgid "Keywords"
+msgstr ""
+
+msgctxt "#32093"
+msgid "Enable Reuse Language Invoker Fix"
+msgstr ""
+
+msgctxt "#32094"
+msgid "Enable Scrollbars for Extras Lists"
+msgstr ""
+
+msgctxt "#32095"
+msgid "English"
+msgstr ""
+
+msgctxt "#32096"
+msgid "Internal Sources"
+msgstr "Internal sources"
+
+msgctxt "#32097"
+msgid "PM Cloud"
+msgstr ""
+
+msgctxt "#32098"
+msgid "RD Cloud"
+msgstr ""
+
+msgctxt "#32099"
+msgid "AD Cloud"
+msgstr ""
+
+msgctxt "#32100"
+msgid "Episodes Watched Before Still Watching Check (0=Off)"
+msgstr ""
+
+msgctxt "#32101"
+msgid "Esperanto"
+msgstr ""
+
+msgctxt "#32102"
+msgid "Estonian"
+msgstr ""
+
+msgctxt "#32103"
+msgid "Exclude Adult Results"
+msgstr ""
+
+msgctxt "#32104"
+msgid "Exclude Non Acting Roles in Person Results"
+msgstr ""
+
+msgctxt "#32105"
+msgid "Exit List"
+msgstr ""
+
+msgctxt "#32106"
+msgid "Personal Sources Color"
+msgstr ""
+
+msgctxt "#32107"
+msgid "Downloads"
+msgstr ""
+
+msgctxt "#32108"
+msgid "Folders 1-5"
+msgstr ""
+
+msgctxt "#32109"
+msgid "Choose Folder Source"
+msgstr "Choose folder source"
+
+msgctxt "#32110"
+msgid "Folder 1"
+msgstr ""
+
+msgctxt "#32111"
+msgid "Folder 2"
+msgstr ""
+
+msgctxt "#32112"
+msgid "Folder 3"
+msgstr ""
+
+msgctxt "#32113"
+msgid "Folder 4"
+msgstr ""
+
+msgctxt "#32114"
+msgid "Folder 5"
+msgstr ""
+
+msgctxt "#32115"
+msgid "Display Name"
+msgstr ""
+
+msgctxt "#32116"
+msgid "Movies Directory"
+msgstr ""
+
+msgctxt "#32117"
+msgid "TV Shows Directory"
+msgstr ""
+
+msgctxt "#32118"
+msgid "Source Management"
+msgstr "Source Management"
+
+msgctxt "#32119"
+msgid "Extras"
+msgstr ""
+
+msgctxt "#32120"
+msgid "Extras.../Playback.../Browse..."
+msgstr ""
+
+msgctxt "#32121"
+msgid "Fanart Image"
+msgstr ""
+
+msgctxt "#32122"
+msgid "Favorites Manager"
+msgstr ""
+
+msgctxt "#32123"
+msgid "Features"
+msgstr ""
+
+msgctxt "#32124"
+msgid "File Size"
+msgstr ""
+
+msgctxt "#32125"
+msgid "File Size (MB)"
+msgstr ""
+
+msgctxt "#32126"
+msgid "Filter Languages"
+msgstr ""
+
+msgctxt "#32127"
+msgid "Filter Results by Name"
+msgstr ""
+
+msgctxt "#32128"
+msgid "Filter Results by Size"
+msgstr ""
+
+msgctxt "#32129"
+msgid "All"
+msgstr ""
+
+msgctxt "#32130"
+msgid "Filter User Usenet Services Only"
+msgstr ""
+
+msgctxt "#32131"
+msgid "Finnish"
+msgstr ""
+
+msgctxt "#32132"
+msgid "Flatten seasons"
+msgstr "Flatten seasons"
+
+msgctxt "#32133"
+msgid "Force Enable Local Subs"
+msgstr "Automatically apply the Wyzie result"
+
+msgctxt "#32134"
+msgid "Multi File Pack Download Started..."
+msgstr ""
+
+msgctxt "#32135"
+msgid "Search with custom values"
+msgstr "Search with custom values"
+
+msgctxt "#32136"
+msgid "French"
+msgstr ""
+
+msgctxt "#32137"
+msgid "Default Sources"
+msgstr "Default sources"
+
+msgctxt "#32138"
+msgid "Full-Screen"
+msgstr ""
+
+msgctxt "#32139"
+msgid "Results"
+msgstr ""
+
+msgctxt "#32140"
+msgid "Display"
+msgstr ""
+
+msgctxt "#32141"
+msgid "Galician"
+msgstr ""
+
+msgctxt "#32142"
+msgid "General"
+msgstr ""
+
+msgctxt "#32143"
+msgid "Georgian"
+msgstr ""
+
+msgctxt "#32144"
+msgid "German"
+msgstr ""
+
+msgctxt "#32145"
+msgid "Set Language"
+msgstr ""
+
+msgctxt "#32146"
+msgid "Goldy"
+msgstr ""
+
+msgctxt "#32147"
+msgid "Greek"
+msgstr ""
+
+msgctxt "#32148"
+msgid "HDR Files Filter"
+msgstr ""
+
+msgctxt "#32149"
+msgid "HEVC Files Filter"
+msgstr ""
+
+msgctxt "#32150"
+msgid "Hebrew"
+msgstr ""
+
+msgctxt "#32151"
+msgid "Hide Watched Items in Widgets"
+msgstr ""
+
+msgctxt "#32152"
+msgid "Filter Results"
+msgstr ""
+
+msgctxt "#32153"
+msgid "Clear Filter"
+msgstr ""
+
+msgctxt "#32154"
+msgid "Filter by Quality"
+msgstr ""
+
+msgctxt "#32155"
+msgid "High"
+msgstr ""
+
+msgctxt "#32156"
+msgid "Highlight Results Based On"
+msgstr ""
+
+msgctxt "#32157"
+msgid "Filter by Provider"
+msgstr ""
+
+msgctxt "#32158"
+msgid "Hindi"
+msgstr ""
+
+msgctxt "#32159"
+msgid "Hosters Color"
+msgstr ""
+
+msgctxt "#32160"
+msgid "Display Uncached Torrents"
+msgstr ""
+
+msgctxt "#32161"
+msgid "Hungarian"
+msgstr ""
+
+msgctxt "#32162"
+msgid "Icelandic"
+msgstr ""
+
+msgctxt "#32163"
+msgid "If Only One Season"
+msgstr ""
+
+msgctxt "#32164"
+msgid "Ignore All Filters When No Results Available"
+msgstr ""
+
+msgctxt "#32165"
+msgid "Ignore articles when sorting"
+msgstr "Ignore articles when sorting"
+
+msgctxt "#32166"
+msgid "Image Files Directory"
+msgstr ""
+
+msgctxt "#32167"
+msgid "In Progress Sort Type"
+msgstr ""
+
+msgctxt "#32168"
+msgid "3D Files Filter"
+msgstr ""
+
+msgctxt "#32169"
+msgid "Filter Extra Info"
+msgstr ""
+
+msgctxt "#32170"
+msgid "Include Airdate in Title"
+msgstr ""
+
+msgctxt "#32171"
+msgid "Include Pre-Release Results (CAM/SCR/TELE)"
+msgstr ""
+
+msgctxt "#32172"
+msgid "Include Results With Unknown Size"
+msgstr ""
+
+msgctxt "#32173"
+msgid "Include Unaired Episodes"
+msgstr ""
+
+msgctxt "#32174"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#32175"
+msgid "Include unaired items in watchlists"
+msgstr "Include unaired items in watchlists"
+
+msgctxt "#32176"
+msgid "Indonesian"
+msgstr ""
+
+msgctxt "#32177"
+msgid "alkoFlix Sources Color"
+msgstr ""
+
+msgctxt "#32178"
+msgid "Internet Speed (Mbit/s)"
+msgstr ""
+
+msgctxt "#32179"
+msgid "Italian"
+msgstr ""
+
+msgctxt "#32180"
+msgid "Japanese"
+msgstr ""
+
+msgctxt "#32181"
+msgid "Jump To... List Navigation"
+msgstr ""
+
+msgctxt "#32182"
+msgid "Kazakh"
+msgstr ""
+
+msgctxt "#32183"
+msgid "Khmer"
+msgstr ""
+
+msgctxt "#32184"
+msgid "Kodi Log"
+msgstr ""
+
+msgctxt "#32185"
+msgid "Korean"
+msgstr ""
+
+msgctxt "#32186"
+msgid "Kuu-lection"
+msgstr ""
+
+msgctxt "#32187"
+msgid "Latvian"
+msgstr ""
+
+msgctxt "#32188"
+msgid "Include"
+msgstr ""
+
+msgctxt "#32189"
+msgid "Exclude"
+msgstr ""
+
+msgctxt "#32190"
+msgid "Limit Auto Play Quality"
+msgstr ""
+
+msgctxt "#32191"
+msgid "Limit Quality"
+msgstr ""
+
+msgctxt "#32192"
+msgid "Auto"
+msgstr "Apply automatically"
+
+msgctxt "#32193"
+msgid "Select"
+msgstr "Show a choice list"
+
+msgctxt "#32194"
+msgid "Lithuanian"
+msgstr ""
+
+msgctxt "#32195"
+msgid "Loading Progress"
+msgstr ""
+
+msgctxt "#32196"
+msgid "Logging Location"
+msgstr ""
+
+msgctxt "#32197"
+msgid "Favorites Manager"
+msgstr ""
+
+msgctxt "#32198"
+msgid "Trakt Lists Manager"
+msgstr "Trakt Manager"
+
+msgctxt "#32199"
+msgid "Trakt List"
+msgstr ""
+
+msgctxt "#32200"
+msgid "MDBList Manager"
+msgstr "MDBList Manager"
+
+msgctxt "#32201"
+msgid "Low"
+msgstr ""
+
+msgctxt "#32202"
+msgid "Luxembourgish"
+msgstr ""
+
+msgctxt "#32203"
+msgid "EPISODE"
+msgstr ""
+
+msgctxt "#32204"
+msgid "MDBList"
+msgstr ""
+
+msgctxt "#32205"
+msgid "MDBList Manager"
+msgstr ""
+
+msgctxt "#32206"
+msgid "Macedonian"
+msgstr ""
+
+msgctxt "#32207"
+msgid "Malay"
+msgstr ""
+
+msgctxt "#32208"
+msgid "Malayalam"
+msgstr ""
+
+msgctxt "#32209"
+msgid "Manipuri"
+msgstr ""
+
+msgctxt "#32210"
+msgid "Mark Watched/Unwatched"
+msgstr ""
+
+msgctxt "#32211"
+msgid "Items per page"
+msgstr "Items per page"
+
+msgctxt "#32212"
+msgid "Maximum threads"
+msgstr ""
+
+msgctxt "#32213"
+msgid "Medium"
+msgstr ""
+
+msgctxt "#32214"
+msgid "Metadata"
+msgstr ""
+
+msgctxt "#32215"
+msgid "Midnightignite"
+msgstr ""
+
+msgctxt "#32216"
+msgid "Mongolian"
+msgstr ""
+
+msgctxt "#32217"
+msgid "Montenegrin"
+msgstr ""
+
+msgctxt "#32218"
+msgid "Popularity"
+msgstr ""
+
+msgctxt "#32219"
+msgid "Month-Day-Year"
+msgstr ""
+
+msgctxt "#32220"
+msgid "Munif"
+msgstr ""
+
+msgctxt "#32221"
+msgid "Release Date"
+msgstr ""
+
+msgctxt "#32222"
+msgid "Navigation"
+msgstr ""
+
+msgctxt "#32223"
+msgid "Never"
+msgstr ""
+
+msgctxt "#32224"
+msgid "Ascending"
+msgstr ""
+
+msgctxt "#32225"
+msgid "Descending"
+msgstr ""
+
+msgctxt "#32226"
+msgid "None"
+msgstr ""
+
+msgctxt "#32227"
+msgid "Norwegian"
+msgstr ""
+
+msgctxt "#32228"
+msgid "Title"
+msgstr ""
+
+msgctxt "#32229"
+msgid "Notification Threshold (Seconds After Start)"
+msgstr ""
+
+msgctxt "#32230"
+msgid "Number of Items"
+msgstr ""
+
+msgctxt "#32231"
+msgid "Occitan"
+msgstr ""
+
+msgctxt "#32232"
+msgid "Offcloud"
+msgstr ""
+
+msgctxt "#32233"
+msgid "Offcloud Color"
+msgstr ""
+
+msgctxt "#32234"
+msgid "Open alkoFlix Extras When Selecting..."
+msgstr ""
+
+msgctxt "#32235"
+msgid "Options..."
+msgstr ""
+
+msgctxt "#32236"
+msgid "Original"
+msgstr ""
+
+msgctxt "#32237"
+msgid "Paginate when possible"
+msgstr "Paginate when possible"
+
+msgctxt "#32238"
+msgid "Password"
+msgstr ""
+
+msgctxt "#32239"
+msgid "Percentage Played"
+msgstr ""
+
+msgctxt "#32240"
+msgid "Source Type"
+msgstr "Source type"
+
+msgctxt "#32241"
+msgid "Quality"
+msgstr ""
+
+msgctxt "#32242"
+msgid "Persian"
+msgstr ""
+
+msgctxt "#32243"
+msgid "Polish"
+msgstr ""
+
+msgctxt "#32244"
+msgid "Portuguese"
+msgstr ""
+
+msgctxt "#32245"
+msgid "Portuguese(Brazil)"
+msgstr ""
+
+msgctxt "#32246"
+msgid "Subtitles"
+msgstr ""
+
+msgctxt "#32247"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#32248"
+msgid "Prefer (Autoplay)"
+msgstr ""
+
+msgctxt "#32249"
+msgid "Premium Expires Notification (days)"
+msgstr ""
+
+msgctxt "#32250"
+msgid "Premium Files Directory"
+msgstr ""
+
+msgctxt "#32251"
+msgid "Premiumize Color"
+msgstr ""
+
+msgctxt "#32252"
+msgid "Priority (Lower Number Equals Higher Priority)"
+msgstr ""
+
+msgctxt "#32255"
+msgid "Progress Color Highlights"
+msgstr ""
+
+msgctxt "#32256"
+msgid "Purge Watchlist on Trakt Refresh"
+msgstr ""
+
+msgctxt "#32257"
+msgid "Rating Poster Database"
+msgstr ""
+
+msgctxt "#32258"
+msgid "Real Debrid Color"
+msgstr ""
+
+msgctxt "#32259"
+msgid "Recently Updated"
+msgstr ""
+
+msgctxt "#32260"
+msgid "Recently Watched"
+msgstr ""
+
+msgctxt "#32261"
+msgid "Refresh Data from Server every...(mins)"
+msgstr ""
+
+msgctxt "#32262"
+msgid "Remove Undesirables"
+msgstr ""
+
+msgctxt "#32263"
+msgid "Remove User Undesirables"
+msgstr ""
+
+msgctxt "#32264"
+msgid "Remove identified Foreign single audio sources"
+msgstr ""
+
+msgctxt "#32265"
+msgid "Results Color Highlights"
+msgstr ""
+
+msgctxt "#32266"
+msgid "Results Display"
+msgstr "Default selector"
+
+msgctxt "#32267"
+msgid "Results Sorting"
+msgstr ""
+
+msgctxt "#32268"
+msgid "Reverse Added/Released Sort Direction"
+msgstr ""
+
+msgctxt "#32269"
+msgid "Romanian"
+msgstr ""
+
+msgctxt "#32270"
+msgid "Rounded-Blocks"
+msgstr ""
+
+msgctxt "#32271"
+msgid "Russian"
+msgstr ""
+
+msgctxt "#32272"
+msgid "SD Results Color"
+msgstr ""
+
+msgctxt "#32273"
+msgid "Source Timeout"
+msgstr "Source timeout"
+
+msgctxt "#32274"
+msgid "Search AD Cloud"
+msgstr ""
+
+msgctxt "#32275"
+msgid "Search OC Cloud"
+msgstr ""
+
+msgctxt "#32276"
+msgid "Search PM Cloud"
+msgstr ""
+
+msgctxt "#32277"
+msgid "Search RD Cloud"
+msgstr ""
+
+msgctxt "#32278"
+msgid "Search TB Cloud"
+msgstr ""
+
+msgctxt "#32279"
+msgid "Serbian"
+msgstr ""
+
+msgctxt "#32280"
+msgid "Set Focus to Today's Date"
+msgstr ""
+
+msgctxt "#32281"
+msgid "Set Max. Percent Starting Volume (0-100)"
+msgstr ""
+
+msgctxt "#32282"
+msgid "Show Future Days"
+msgstr ""
+
+msgctxt "#32283"
+msgid "Show Next Episode Window"
+msgstr ""
+
+msgctxt "#32284"
+msgid "Show Notification Before End (secs)"
+msgstr "Show Up Next before the end (sec)"
+
+msgctxt "#32285"
+msgid "Show Previous Days"
+msgstr ""
+
+msgctxt "#32286"
+msgid "Show Release Year in Listings"
+msgstr ""
+
+msgctxt "#32287"
+msgid "Show Results at Top"
+msgstr ""
+
+msgctxt "#32288"
+msgid "Show specials"
+msgstr "Show specials"
+
+msgctxt "#32289"
+msgid "Show Window Based On"
+msgstr ""
+
+msgctxt "#32290"
+msgid "Show Window Before End (%)"
+msgstr ""
+
+msgctxt "#32291"
+msgid "Show Window Before End (secs)"
+msgstr ""
+
+msgctxt "#32292"
+msgid "Airdate format"
+msgstr "Airdate format"
+
+msgctxt "#32293"
+msgid "List title format"
+msgstr "List title format"
+
+msgctxt "#32294"
+msgid "Sinhalese"
+msgstr ""
+
+msgctxt "#32295"
+msgid "Size Sort Order"
+msgstr ""
+
+msgctxt "#32296"
+msgid "Slovak"
+msgstr ""
+
+msgctxt "#32297"
+msgid "Slovakian"
+msgstr ""
+
+msgctxt "#32298"
+msgid "Slovenian"
+msgstr ""
+
+msgctxt "#32299"
+msgid "Sort Episodes Airing Today to Top"
+msgstr ""
+
+msgctxt "#32300"
+msgid "Sort List Names Type"
+msgstr ""
+
+msgctxt "#32301"
+msgid "Sort Type"
+msgstr ""
+
+msgctxt "#32302"
+msgid "Sort to Top"
+msgstr ""
+
+msgctxt "#32303"
+msgid "Sorting"
+msgstr ""
+
+msgctxt "#32304"
+msgid "Sorting and Filtering"
+msgstr ""
+
+msgctxt "#32305"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "#32306"
+msgid "Stop Search Early if Most Sources Finished"
+msgstr ""
+
+msgctxt "#32307"
+msgid "Subtitle Language"
+msgstr "Preferred language for Wyzie"
+
+msgctxt "#32308"
+msgid "Subtitles (Wyzie Subs - https://sub.wyzie.io)"
+msgstr ""
+
+msgctxt "#32309"
+msgid "Swahili"
+msgstr ""
+
+msgctxt "#32310"
+msgid "Swedish"
+msgstr ""
+
+msgctxt "#32311"
+msgid "SxE - EPISODE"
+msgstr ""
+
+msgctxt "#32312"
+msgid "Syriac"
+msgstr ""
+
+msgctxt "#32313"
+msgid "TITLE: SxE - EPISODE"
+msgstr ""
+
+msgctxt "#32314"
+msgid "TMDB Lists"
+msgstr ""
+
+msgctxt "#32315"
+msgid "TMDB Lists Manager"
+msgstr ""
+
+msgctxt "#32316"
+msgid "TMDb Image Resolution"
+msgstr ""
+
+msgctxt "#32317"
+msgid "Tagalog"
+msgstr ""
+
+msgctxt "#32318"
+msgid "Taiwanese"
+msgstr ""
+
+msgctxt "#32319"
+msgid "Tamil"
+msgstr ""
+
+msgctxt "#32320"
+msgid "Telugu"
+msgstr ""
+
+msgctxt "#32321"
+msgid "Test All Sources"
+msgstr "Test all sources"
+
+msgctxt "#32322"
+msgid "Thai"
+msgstr ""
+
+msgctxt "#32323"
+msgid "Theme"
+msgstr ""
+
+msgctxt "#32324"
+msgid "Time Remaining"
+msgstr ""
+
+msgctxt "#32325"
+msgid "TorBox"
+msgstr ""
+
+msgctxt "#32326"
+msgid "TorBox Color"
+msgstr ""
+
+msgctxt "#32327"
+msgid "Magnets Color"
+msgstr ""
+
+msgctxt "#32328"
+msgid "Trakt Lists Manager"
+msgstr "Trakt Manager"
+
+msgctxt "#32329"
+msgid "Trakt/MDBList Cache"
+msgstr ""
+
+msgctxt "#32330"
+msgid "Turkish"
+msgstr ""
+
+msgctxt "#32331"
+msgid "UTC (+/-)"
+msgstr ""
+
+msgctxt "#32332"
+msgid "UTC Time Offset"
+msgstr ""
+
+msgctxt "#32333"
+msgid "Ukrainian"
+msgstr ""
+
+msgctxt "#32334"
+msgid "Urdu"
+msgstr ""
+
+msgctxt "#32335"
+msgid "Use episode thumbnails as background"
+msgstr "Use episode thumbnails as background"
+
+msgctxt "#32336"
+msgid "Use Hoster Services"
+msgstr ""
+
+msgctxt "#32337"
+msgid "Use Poster At Movie Level"
+msgstr ""
+
+msgctxt "#32338"
+msgid "Use Poster At TV Show Level"
+msgstr ""
+
+msgctxt "#32339"
+msgid "Use season titles when available"
+msgstr "Use season titles when available"
+
+msgctxt "#32340"
+msgid "Use Torrent Services"
+msgstr ""
+
+msgctxt "#32341"
+msgid "Use Usenet Services"
+msgstr ""
+
+msgctxt "#32342"
+msgid "Username"
+msgstr ""
+
+msgctxt "#32343"
+msgid "Vietnamese"
+msgstr ""
+
+msgctxt "#32344"
+msgid "Watched Indicators"
+msgstr ""
+
+msgctxt "#32345"
+msgid "Watched Sort Type"
+msgstr ""
+
+msgctxt "#32346"
+msgid "Watched Status Provider"
+msgstr ""
+
+msgctxt "#32347"
+msgid "Watchlist Sort Type"
+msgstr ""
+
+msgctxt "#32348"
+msgid "Year-Month-Day"
+msgstr ""
+
+msgctxt "#32349"
+msgid "ad token"
+msgstr ""
+
+msgctxt "#32350"
+msgid "bitmagnet"
+msgstr ""
+
+msgctxt "#32351"
+msgid "comet"
+msgstr ""
+
+msgctxt "#32352"
+msgid "comet instance"
+msgstr ""
+
+msgctxt "#32353"
+msgid "dmm"
+msgstr ""
+
+msgctxt "#32354"
+msgid "key"
+msgstr ""
+
+msgctxt "#32355"
+msgid "mdbl_indicators_active"
+msgstr ""
+
+
+msgctxt "#32357"
+msgid "meta_language"
+msgstr ""
+
+msgctxt "#32358"
+msgid "nyaa"
+msgstr ""
+
+msgctxt "#32359"
+msgid "oc token"
+msgstr ""
+
+
+msgctxt "#32361"
+msgid "pm token"
+msgstr ""
+
+msgctxt "#32362"
+msgid "rd token"
+msgstr ""
+
+msgctxt "#32363"
+msgid "stremthru torz"
+msgstr ""
+
+msgctxt "#32364"
+msgid "tb token"
+msgstr ""
+
+msgctxt "#32365"
+msgid "torrentdownload"
+msgstr ""
+
+msgctxt "#32366"
+msgid "torrentio"
+msgstr ""
+
+msgctxt "#32367"
+msgid "torrentsdb"
+msgstr ""
+
+msgctxt "#32368"
+msgid "torz instance"
+msgstr ""
+
+msgctxt "#32369"
+msgid "trakt_indicators_active"
+msgstr ""
+
+msgctxt "#32370"
+msgid "zilean"
+msgstr ""
+
+msgctxt "#32371"
+msgid "zilean instance"
+msgstr ""
+
+msgctxt "#32449"
+msgid "Trending Recent"
+msgstr ""
+
+msgctxt "#32450"
+msgid "Search"
+msgstr ""
+
+msgctxt "#32451"
+msgid "Discover"
+msgstr ""
+
+msgctxt "#32452"
+msgid "Popular People"
+msgstr ""
+
+msgctxt "#32453"
+msgid "Favorites"
+msgstr ""
+
+msgctxt "#32454"
+msgid "My Lists"
+msgstr ""
+
+msgctxt "#32455"
+msgid "My Services"
+msgstr ""
+
+msgctxt "#32456"
+msgid "Tools"
+msgstr ""
+
+msgctxt "#32457"
+msgid "Root"
+msgstr ""
+
+msgctxt "#32458"
+msgid "Trending"
+msgstr ""
+
+msgctxt "#32459"
+msgid "Popular"
+msgstr ""
+
+msgctxt "#32460"
+msgid "Premieres"
+msgstr ""
+
+msgctxt "#32461"
+msgid "Latest Releases"
+msgstr ""
+
+msgctxt "#32462"
+msgid "Top 10 Box Office"
+msgstr ""
+
+msgctxt "#32463"
+msgid "Blockbusters"
+msgstr ""
+
+msgctxt "#32464"
+msgid "In Theaters"
+msgstr ""
+
+msgctxt "#32466"
+msgid "Non-binary"
+msgstr ""
+
+msgctxt "#32468"
+msgid "Oscar Winners"
+msgstr ""
+
+msgctxt "#32469"
+msgid "Up Coming"
+msgstr ""
+
+msgctxt "#32470"
+msgid "Genres"
+msgstr ""
+
+msgctxt "#32471"
+msgid "Languages"
+msgstr ""
+
+msgctxt "#32472"
+msgid "Years"
+msgstr ""
+
+msgctxt "#32473"
+msgid "Certifications"
+msgstr ""
+
+msgctxt "#32474"
+msgid "Because You Watched..."
+msgstr ""
+
+msgctxt "#32475"
+msgid "Watched"
+msgstr ""
+
+msgctxt "#32476"
+msgid "In Progress"
+msgstr ""
+
+msgctxt "#32477"
+msgid "Search"
+msgstr ""
+
+msgctxt "#32478"
+msgid "Airing Today"
+msgstr ""
+
+msgctxt "#32479"
+msgid "On the Air"
+msgstr ""
+
+msgctxt "#32480"
+msgid "Networks"
+msgstr ""
+
+msgctxt "#32481"
+msgid "In Progress TV Shows"
+msgstr ""
+
+msgctxt "#32482"
+msgid "In Progress Episodes"
+msgstr ""
+
+msgctxt "#32483"
+msgid "Next Episodes"
+msgstr ""
+
+msgctxt "#32484"
+msgid "[B]%s: [/B]%s"
+msgstr ""
+
+msgctxt "#32485"
+msgid "Premium Files"
+msgstr ""
+
+msgctxt "#32486"
+msgid "History"
+msgstr ""
+
+msgctxt "#32487"
+msgid "Help"
+msgstr ""
+
+msgctxt "#32490"
+msgid "None Found"
+msgstr ""
+
+msgctxt "#32494"
+msgid "Account Info"
+msgstr ""
+
+msgctxt "#32496"
+msgid "Cloud Storage"
+msgstr ""
+
+msgctxt "#32497"
+msgid "Clear %s Cache"
+msgstr ""
+
+msgctxt "#32498"
+msgid "Recently Added"
+msgstr ""
+
+msgctxt "#32499"
+msgid "Collection"
+msgstr ""
+
+msgctxt "#32500"
+msgid "Watchlist"
+msgstr ""
+
+msgctxt "#32501"
+msgid "Lists"
+msgstr ""
+
+msgctxt "#32502"
+msgid "Liked Lists"
+msgstr ""
+
+msgctxt "#32503"
+msgid "Recommended"
+msgstr ""
+
+msgctxt "#32504"
+msgid "Random"
+msgstr ""
+
+msgctxt "#32505"
+msgid "Recently Aired"
+msgstr ""
+
+msgctxt "#32506"
+msgid "Episodes"
+msgstr ""
+
+msgctxt "#32507"
+msgid "People"
+msgstr ""
+
+msgctxt "#32508"
+msgid "Changelog"
+msgstr ""
+
+msgctxt "#32509"
+msgid "Log Viewer"
+msgstr ""
+
+msgctxt "#32510"
+msgid "Set Views"
+msgstr ""
+
+msgctxt "#32512"
+msgid "Clean Settings Files and Clear Caches"
+msgstr ""
+
+msgctxt "#32513"
+msgid "Manager"
+msgstr ""
+
+msgctxt "#32514"
+msgid "Menu Folders"
+msgstr ""
+
+msgctxt "#32515"
+msgid "Sources Folders"
+msgstr ""
+
+msgctxt "#32524"
+msgid "Cache"
+msgstr ""
+
+msgctxt "#32525"
+msgid "All"
+msgstr ""
+
+msgctxt "#32526"
+msgid "Clean"
+msgstr ""
+
+msgctxt "#32527"
+msgid "Meta"
+msgstr ""
+
+msgctxt "#32529"
+msgid "Start Full Scrape"
+msgstr ""
+
+msgctxt "#32531"
+msgid "Videos"
+msgstr ""
+
+msgctxt "#32532"
+msgid "Hoster"
+msgstr ""
+
+msgctxt "#32533"
+msgid "Sources"
+msgstr "Sources"
+
+msgctxt "#32535"
+msgid "Torrent"
+msgstr ""
+
+msgctxt "#32536"
+msgid "Specific"
+msgstr ""
+
+msgctxt "#32537"
+msgid "Season"
+msgstr ""
+
+msgctxt "#32538"
+msgid "Kodi"
+msgstr ""
+
+msgctxt "#32541"
+msgid "Single Random Play"
+msgstr ""
+
+msgctxt "#32542"
+msgid "Continual Random Play"
+msgstr ""
+
+msgctxt "#32543"
+msgid "Year"
+msgstr ""
+
+msgctxt "#32544"
+msgid "Browse Season..."
+msgstr ""
+
+msgctxt "#32547"
+msgid "Set view and then click here"
+msgstr ""
+
+msgctxt "#32574"
+msgid "Error"
+msgstr ""
+
+msgctxt "#32575"
+msgid "Failed"
+msgstr ""
+
+msgctxt "#32576"
+msgid "Success"
+msgstr ""
+
+msgctxt "#32577"
+msgid "[B]Please Wait..[/B]"
+msgstr ""
+
+msgctxt "#32578"
+msgid "[B]Checking Debrid Providers[/B]"
+msgstr ""
+
+msgctxt "#32579"
+msgid "[B]Remaining Debrid Checks:[/B] %s"
+msgstr ""
+
+msgctxt "#32580"
+msgid "Are you sure?"
+msgstr ""
+
+msgctxt "#32583"
+msgid "Provider"
+msgstr ""
+
+msgctxt "#32584"
+msgid "Size"
+msgstr ""
+
+msgctxt "#32592"
+msgid "Similar"
+msgstr ""
+
+msgctxt "#32593"
+msgid "Recommended"
+msgstr ""
+
+msgctxt "#32598"
+msgid "Currently"
+msgstr ""
+
+msgctxt "#32602"
+msgid "Add To"
+msgstr ""
+
+msgctxt "#32603"
+msgid "Remove From"
+msgstr ""
+
+msgctxt "#32604"
+msgid "RE-CACHE %s INFO"
+msgstr ""
+
+msgctxt "#32605"
+msgid "Extra Info"
+msgstr ""
+
+msgctxt "#32606"
+msgid "Trailer"
+msgstr ""
+
+msgctxt "#32607"
+msgid "Reviews"
+msgstr ""
+
+msgctxt "#32611"
+msgid "Play Random"
+msgstr ""
+
+msgctxt "#32612"
+msgid "More from"
+msgstr ""
+
+msgctxt "#32615"
+msgid "Studio"
+msgstr ""
+
+msgctxt "#32616"
+msgid "Posters"
+msgstr ""
+
+msgctxt "#32617"
+msgid "Fanart"
+msgstr ""
+
+msgctxt "#32619"
+msgid "Tagline"
+msgstr ""
+
+msgctxt "#32620"
+msgid "Premiered"
+msgstr ""
+
+msgctxt "#32621"
+msgid "Rating"
+msgstr ""
+
+msgctxt "#32622"
+msgid "Runtime"
+msgstr ""
+
+msgctxt "#32623"
+msgid "Votes"
+msgstr ""
+
+msgctxt "#32624"
+msgid "Genre/s"
+msgstr ""
+
+msgctxt "#32625"
+msgid "Budget"
+msgstr ""
+
+msgctxt "#32626"
+msgid "Revenue"
+msgstr ""
+
+msgctxt "#32627"
+msgid "Director"
+msgstr ""
+
+msgctxt "#32628"
+msgid "Writer/s"
+msgstr ""
+
+msgctxt "#32629"
+msgid "Homepage"
+msgstr ""
+
+msgctxt "#32630"
+msgid "Status"
+msgstr ""
+
+msgctxt "#32631"
+msgid "Type"
+msgstr ""
+
+msgctxt "#32632"
+msgid "Classification"
+msgstr ""
+
+msgctxt "#32633"
+msgid "Created By"
+msgstr ""
+
+msgctxt "#32634"
+msgid "Last"
+msgstr ""
+
+msgctxt "#32635"
+msgid "Next"
+msgstr ""
+
+msgctxt "#32636"
+msgid "Seasons"
+msgstr ""
+
+msgctxt "#32637"
+msgid "Clear Sources Cache"
+msgstr "Clear sources cache"
+
+msgctxt "#32641"
+msgid "Open"
+msgstr ""
+
+msgctxt "#32642"
+msgid "Mark Watched %s"
+msgstr ""
+
+msgctxt "#32643"
+msgid "Mark Unwatched %s"
+msgstr ""
+
+msgctxt "#32645"
+msgid "Extras..."
+msgstr ""
+
+msgctxt "#32646"
+msgid "Options..."
+msgstr ""
+
+msgctxt "#32648"
+msgid "Hide from Recommendations"
+msgstr ""
+
+msgctxt "#32649"
+msgid "Exit Movie List"
+msgstr ""
+
+msgctxt "#32650"
+msgid "Exit TV Show List"
+msgstr ""
+
+msgctxt "#32651"
+msgid "Clear Progress"
+msgstr ""
+
+msgctxt "#32652"
+msgid "Browse..."
+msgstr ""
+
+msgctxt "#32654"
+msgid "Start"
+msgstr ""
+
+msgctxt "#32655"
+msgid "End"
+msgstr ""
+
+msgctxt "#32656"
+msgid "Clear All Filters"
+msgstr ""
+
+msgctxt "#32657"
+msgid "Keywords"
+msgstr ""
+
+msgctxt "#32658"
+msgid "Language"
+msgstr "Include language(s)"
+
+msgctxt "#32659"
+msgid "Region"
+msgstr ""
+
+msgctxt "#32660"
+msgid "Companies"
+msgstr ""
+
+msgctxt "#32661"
+msgid "Minimum"
+msgstr ""
+
+msgctxt "#32663"
+msgid "Number of Votes"
+msgstr ""
+
+msgctxt "#32664"
+msgid "Cast"
+msgstr ""
+
+msgctxt "#32665"
+msgid "Adult"
+msgstr ""
+
+msgctxt "#32666"
+msgid "[B]SAVE & BROWSE RESULTS FOR:[/B]  %s"
+msgstr ""
+
+msgctxt "#32668"
+msgid "Change"
+msgstr ""
+
+msgctxt "#32669"
+msgid "Optional"
+msgstr ""
+
+msgctxt "#32670"
+msgid "Filter"
+msgstr ""
+
+msgctxt "#32671"
+msgid "Clear"
+msgstr ""
+
+msgctxt "#32672"
+msgid "Similar to"
+msgstr ""
+
+msgctxt "#32673"
+msgid "Recommended based on"
+msgstr ""
+
+msgctxt "#32676"
+msgid "[B]Remaining providers:[/B] %s"
+msgstr ""
+
+msgctxt "#32677"
+msgid "Total"
+msgstr ""
+
+msgctxt "#32679"
+msgid "Filter Title"
+msgstr ""
+
+msgctxt "#32682"
+msgid "Clear Current Folder"
+msgstr ""
+
+msgctxt "#32683"
+msgid "Choose New Folder"
+msgstr ""
+
+msgctxt "#32686"
+msgid "Filters Ignored"
+msgstr ""
+
+msgctxt "#32688"
+msgid "Complete file is [B]%dMB[/B]"
+msgstr ""
+
+msgctxt "#32689"
+msgid "Continue with download?"
+msgstr ""
+
+msgctxt "#32691"
+msgid "Download Progress: "
+msgstr ""
+
+msgctxt "#32692"
+msgid "No URL found for Download. Pick another Source: "
+msgstr ""
+
+msgctxt "#32697"
+msgid "Export List"
+msgstr ""
+
+msgctxt "#32698"
+msgid "Remove From History"
+msgstr ""
+
+msgctxt "#32699"
+msgid "Clear All History"
+msgstr ""
+
+msgctxt "#32700"
+msgid "Navigate to: [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32701"
+msgid "Enter the following code: [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32702"
+msgid "Make New Shortcut Folder"
+msgstr ""
+
+msgctxt "#32703"
+msgid "Delete Shortcut Folder"
+msgstr ""
+
+msgctxt "#32705"
+msgid "Edit Menu"
+msgstr ""
+
+msgctxt "#32706"
+msgid "Browse Removed item"
+msgstr ""
+
+msgctxt "#32707"
+msgid "Place [B]%s[/B] below [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32708"
+msgid "Place [B]%s[/B] at Top of List"
+msgstr ""
+
+msgctxt "#32709"
+msgid "Top Position"
+msgstr ""
+
+msgctxt "#32712"
+msgid "Move"
+msgstr ""
+
+msgctxt "#32713"
+msgid "Remove"
+msgstr ""
+
+msgctxt "#32716"
+msgid "Move [B]'%s'[/B] to a different position in the list"
+msgstr ""
+
+msgctxt "#32717"
+msgid "Remove [B]'%s'[/B] from the list"
+msgstr ""
+
+msgctxt "#32718"
+msgid "Add [B]'%s'[/B] to a different Menu list"
+msgstr ""
+
+msgctxt "#32719"
+msgid "Add [B]'%s'[/B] to a [B]Shortcut Folder[/B]"
+msgstr ""
+
+msgctxt "#32720"
+msgid "Add a Trakt list to [B]'%s'[/B] Menu"
+msgstr ""
+
+msgctxt "#32721"
+msgid "Re-add a removed item from [B]'%s'[/B] Menu"
+msgstr ""
+
+msgctxt "#32722"
+msgid "Restore [B]'%s'[/B] Menu to default"
+msgstr ""
+
+msgctxt "#32723"
+msgid "Check if [B]'%s'[/B] Menu has New Menu items"
+msgstr ""
+
+msgctxt "#32724"
+msgid "Reload [B]'%s'[/B]"
+msgstr ""
+
+msgctxt "#32725"
+msgid "Add a [B]Shortcut Folder[/B] to [B]'%s'[/B] Menu"
+msgstr ""
+
+msgctxt "#32727"
+msgid "New item %s Exists"
+msgstr ""
+
+msgctxt "#32728"
+msgid "Would you like to add this to the Menu?"
+msgstr ""
+
+msgctxt "#32730"
+msgid "Add to a Menu"
+msgstr ""
+
+msgctxt "#32731"
+msgid "Add to a Shortcut Folder"
+msgstr ""
+
+msgctxt "#32733"
+msgid "alkoFlix Cloud Transfer"
+msgstr ""
+
+msgctxt "#32736"
+msgid "Cancelled"
+msgstr ""
+
+msgctxt "#32740"
+msgid "Subtitles Rate Limited. Retrying in 10 secs..."
+msgstr ""
+
+msgctxt "#32742"
+msgid "folder"
+msgstr ""
+
+msgctxt "#32743"
+msgid "file"
+msgstr ""
+
+msgctxt "#32746"
+msgid "Browse Pack"
+msgstr ""
+
+msgctxt "#32747"
+msgid "Download File"
+msgstr ""
+
+msgctxt "#32748"
+msgid "Rename %s"
+msgstr ""
+
+msgctxt "#32749"
+msgid "[B]Customer ID:[/B] %s"
+msgstr ""
+
+msgctxt "#32750"
+msgid "[B]Expires:[/B] %s"
+msgstr ""
+
+msgctxt "#32751"
+msgid "[B]Days Remaining:[/B] %s"
+msgstr ""
+
+msgctxt "#32752"
+msgid "[B]Points Used:[/B] %.f"
+msgstr ""
+
+msgctxt "#32753"
+msgid "[B]Space Used:[/B] %.2f"
+msgstr ""
+
+msgctxt "#32754"
+msgid "[B]Fair Use (Percentage Used):[/B] %s"
+msgstr ""
+
+msgctxt "#32755"
+msgid "[B]Username:[/B] %s"
+msgstr ""
+
+msgctxt "#32756"
+msgid "[B]Email:[/B] %s"
+msgstr ""
+
+msgctxt "#32757"
+msgid "[B]Status:[/B] %s"
+msgstr ""
+
+msgctxt "#32758"
+msgid "[B]Account:[/B] %s"
+msgstr ""
+
+msgctxt "#32759"
+msgid "[B]Fidelity Points:[/B] %s"
+msgstr ""
+
+msgctxt "#32760"
+msgid "No Results"
+msgstr ""
+
+msgctxt "#32761"
+msgid "[B]Data Used:[/B] %s"
+msgstr ""
+
+msgctxt "#32762"
+msgid "[B]Data Remaining:[/B] %s"
+msgstr ""
+
+msgctxt "#32772"
+msgid "[B]Current Subscription:[/B]"
+msgstr ""
+
+msgctxt "#32776"
+msgid "Like List"
+msgstr ""
+
+msgctxt "#32777"
+msgid "Log Utils"
+msgstr ""
+
+msgctxt "#32778"
+msgid "[B]PERSONAL:[/B] %s"
+msgstr ""
+
+msgctxt "#32779"
+msgid "[B]LIKED:[/B] %s"
+msgstr ""
+
+msgctxt "#32780"
+msgid "Make a new Trakt list"
+msgstr ""
+
+msgctxt "#32781"
+msgid "Delete list"
+msgstr ""
+
+msgctxt "#32783"
+msgid "Unlike List"
+msgstr ""
+
+msgctxt "#32784"
+msgid "Switch Jump To Action"
+msgstr ""
+
+msgctxt "#32785"
+msgid "Delete"
+msgstr ""
+
+msgctxt "#32786"
+msgid "Remove from history"
+msgstr ""
+
+msgctxt "#32787"
+msgid "Kodi Library Sync Complete"
+msgstr ""
+
+msgctxt "#32788"
+msgid "%smins"
+msgstr ""
+
+msgctxt "#32789"
+msgid "Multiselect..."
+msgstr ""
+
+msgctxt "#32790"
+msgid "Resume Point: [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32791"
+msgid "Finish Watching"
+msgstr ""
+
+msgctxt "#32792"
+msgid "Downloaded Subtitles Found"
+msgstr ""
+
+msgctxt "#32793"
+msgid "No Subtitles Found"
+msgstr ""
+
+msgctxt "#32798"
+msgid "Images"
+msgstr ""
+
+msgctxt "#32799"
+msgid "Next Page"
+msgstr ""
+
+msgctxt "#32801"
+msgid "[B]Next Up:[/B]"
+msgstr ""
+
+msgctxt "#32807"
+msgid "Search with all filters ignored"
+msgstr "Search with all filters ignored"
+
+msgctxt "#32808"
+msgid "Disable All Filters for Search?"
+msgstr ""
+
+msgctxt "#32812"
+msgid "Cleaned Addon: [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32813"
+msgid "Removed Settings: [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32815"
+msgid "List Data"
+msgstr ""
+
+msgctxt "#32816"
+msgid "Clearing"
+msgstr ""
+
+msgctxt "#32821"
+msgid "Jump to %s Starting with '%s'"
+msgstr ""
+
+msgctxt "#32822"
+msgid "Jump to Page %s"
+msgstr ""
+
+msgctxt "#32824"
+msgid "Yes"
+msgstr ""
+
+msgctxt "#32828"
+msgid "No"
+msgstr ""
+
+msgctxt "#32829"
+msgid "Pre-Scrape"
+msgstr ""
+
+msgctxt "#32830"
+msgid "Sources"
+msgstr ""
+
+msgctxt "#32831"
+msgid "Download this Torrent to your [B]%s[/B] Cloud?"
+msgstr ""
+
+msgctxt "#32832"
+msgid "Resume"
+msgstr ""
+
+msgctxt "#32833"
+msgid "Start Over"
+msgstr ""
+
+msgctxt "#32839"
+msgid "OK"
+msgstr ""
+
+msgctxt "#32840"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#32841"
+msgid "Options"
+msgstr ""
+
+msgctxt "#32843"
+msgid "Male"
+msgstr ""
+
+msgctxt "#32844"
+msgid "Female"
+msgstr ""
+
+msgctxt "#32847"
+msgid "Select Genres to Include in Search"
+msgstr ""
+
+msgctxt "#32848"
+msgid "Yesterday"
+msgstr ""
+
+msgctxt "#32849"
+msgid "Today"
+msgstr ""
+
+msgctxt "#32850"
+msgid "Tomorrow"
+msgstr ""
+
+msgctxt "#32851"
+msgid "Jump To Action Switched to [B]%s[/B]"
+msgstr ""
+
+msgctxt "#32852"
+msgid "Local Subtitles Found"
+msgstr ""
+
+msgctxt "#32853"
+msgid "Upload Kodi Log to alkoPastes"
+msgstr ""
+
+msgctxt "#32854"
+msgid "No sources enabled"
+msgstr "No sources enabled"
+
+msgctxt "#32855"
+msgid "Show Log Errors Only?"
+msgstr ""
+
+msgctxt "#32856"
+msgid "Syncing Kodi Library Watched Status"
+msgstr ""
+
+msgctxt "#32857"
+msgid "New"
+msgstr ""
+
+msgctxt "#32859"
+msgid "True"
+msgstr ""
+
+msgctxt "#32860"
+msgid "False"
+msgstr ""
+
+msgctxt "#32964"
+msgid "Jump To..."
+msgstr ""
+
+msgctxt "#32971"
+msgid "MONDAY"
+msgstr ""
+
+msgctxt "#32972"
+msgid "TUESDAY"
+msgstr ""
+
+msgctxt "#32973"
+msgid "WEDNESDAY"
+msgstr ""
+
+msgctxt "#32974"
+msgid "THURSDAY"
+msgstr ""
+
+msgctxt "#32975"
+msgid "FRIDAY"
+msgstr ""
+
+msgctxt "#32976"
+msgid "SATURDAY"
+msgstr ""
+
+msgctxt "#32977"
+msgid "SUNDAY"
+msgstr ""
+
+msgctxt "#32978"
+msgid "Set Language Invoker (ADVANCED!!)"
+msgstr ""
+
+msgctxt "#32979"
+msgid "[B]Reuse Langauage Invoker[/B] is currently set to %s.[CR][CR]Do you wish to change this setting to %s?"
+msgstr ""
+
+msgctxt "#32980"
+msgid "Changing this setting can create problems within alkoFlix. Continue?"
+msgstr ""
+
+msgctxt "#32981"
+msgid "alkoFlix will reload your profile to refresh the addon.xml"
+msgstr ""
+
+msgctxt "#32982"
+msgid "Download Archive"
+msgstr ""
+
+msgctxt "#32983"
+msgid "No New Items"
+msgstr ""
+
+msgctxt "#32984"
+msgid "Trivia"
+msgstr ""
+
+msgctxt "#32985"
+msgid "Contains Spoilers"
+msgstr ""
+
+msgctxt "#32986"
+msgid "Blunders"
+msgstr ""
+
+msgctxt "#32989"
+msgid "Parental Guide"
+msgstr ""
+
+msgctxt "#32990"
+msgid "Sex & Nudity"
+msgstr ""
+
+msgctxt "#32991"
+msgid "Violence & Gore"
+msgstr ""
+
+msgctxt "#32992"
+msgid "Profanity"
+msgstr ""
+
+msgctxt "#32993"
+msgid "Alcohol, Drugs & Smoking"
+msgstr ""
+
+msgctxt "#32994"
+msgid "Frightening & Intense Scenes"
+msgstr ""
+
+msgctxt "#32996"
+msgid "Mild"
+msgstr ""
+
+msgctxt "#32997"
+msgid "Moderate"
+msgstr ""
+
+msgctxt "#32998"
+msgid "Severe"
+msgstr ""
+
+msgctxt "#32999"
+msgid "Next Episode"
+msgstr ""
+
+msgctxt "#33000"
+msgid "animetosho"
+msgstr ""
+
+msgctxt "#33001"
+msgid "aiostreams (comet)"
+msgstr ""
+
+msgctxt "#33002"
+msgid "aiostreams instance"
+msgstr ""
+
+msgctxt "#33003"
+msgid "aiostreams custom (AIO)"
+msgstr ""
+
+msgctxt "#33004"
+msgid "aiostreams custom url"
+msgstr ""
+
+msgctxt "#33005"
+msgid "aiostreams custom manifest url"
+msgstr ""
+
+msgctxt "#33006"
+msgid "Use Stremio API"
+msgstr ""
+
+msgctxt "#33007"
+msgid "Prefer debrid over direct URL"
+msgstr ""
+
+msgctxt "#33008"
+msgid "usenetstreams"
+msgstr ""
+
+msgctxt "#33009"
+msgid "usenetstreams manifest url"
+msgstr ""
+
+msgctxt "#33010"
+msgid "custom stremio addon 1"
+msgstr ""
+
+msgctxt "#33011"
+msgid "Name"
+msgstr ""
+
+msgctxt "#33012"
+msgid "Manifest URL"
+msgstr ""
+
+msgctxt "#33013"
+msgid "custom stremio addon 2"
+msgstr ""
+
+msgctxt "#33014"
+msgid "prowlarr"
+msgstr ""
+
+msgctxt "#33015"
+msgid "x-api-key"
+msgstr ""
+
+msgctxt "#33016"
+msgid "url"
+msgstr ""
+
+msgctxt "#33017"
+msgid "Manage Folder Sources"
+msgstr "Manage folder sources"
+
+msgctxt "#33018"
+msgid "EasyDebrid"
+msgstr ""
+
+msgctxt "#33019"
+msgid "ed token"
+msgstr ""
+
+msgctxt "#33020"
+msgid "Filter User Search Services Only"
+msgstr ""
+
+msgctxt "#33021"
+msgid "List Default"
+msgstr ""
+
+msgctxt "#33022"
+msgid "Alphabetical"
+msgstr ""
+
+msgctxt "#33023"
+msgid "IMDb Rating"
+msgstr ""
+
+msgctxt "#33024"
+msgid "Your Rating"
+msgstr ""
+
+msgctxt "#33025"
+msgid "Number Of Ratings"
+msgstr ""
+
+msgctxt "#33026"
+msgid "Set Watched in Kodi Library when Watched in alkoFlix"
+msgstr ""
+
+msgctxt "#33027"
+msgid "EasyDebrid Color"
+msgstr ""
+
+msgctxt "#33028"
+msgid "AIOStreams Color"
+msgstr ""
+
+msgctxt "#33029"
+msgid "AIOStreams Custom Color"
+msgstr ""
+
+msgctxt "#33030"
+msgid "UsenetStreams Color"
+msgstr ""
+
+msgctxt "#33031"
+msgid "Custom Stremio Addon 1 Color"
+msgstr ""
+
+msgctxt "#33032"
+msgid "Custom Stremio Addon 2 Color"
+msgstr ""
+
+msgctxt "#33033"
+msgid "Folders 1-5 Color"
+msgstr ""
+
+msgctxt "#33034"
+msgid "Extra Art (Powered by Fanart.tv)"
+msgstr ""
+
+msgctxt "#33035"
+msgid "Include Extra Art"
+msgstr ""
+
+msgctxt "#33036"
+msgid "Use as Default Provider (Slow)"
+msgstr ""
+
+msgctxt "#33037"
+msgid "Fanart.tv"
+msgstr ""
+
+msgctxt "#33038"
+msgid "Become a VIP member at fanart.tv for many benefits"
+msgstr ""
+
+msgctxt "#33039"
+msgid "Use your own API key"
+msgstr "Use your own API key"
+
+msgctxt "#33100"
+msgid "Log Files"
+msgstr "Log Files"
+
+msgctxt "#33101"
+msgid "alkoPastes API"
+msgstr "alkoPastes API"
+
+msgctxt "#33102"
+msgid "Use default API"
+msgstr "Use default API"
+
+msgctxt "#33103"
+msgid "Use my own API"
+msgstr "Use my own API"
+
+msgctxt "#33104"
+msgid "alkoPastes API key"
+msgstr "alkoPastes API key"
+
+msgctxt "#33105"
+msgid "API paste.lesalkodiques.com"
+msgstr "API paste.lesalkodiques.com"
+
+msgctxt "#33106"
+msgid "Wyzie API Key"
+msgstr "Wyzie API key (optional)"
+
+msgctxt "#33107"
+msgid "Kodi subtitles first"
+msgstr "Kodi local/embedded subtitle settings always take priority"
+
+msgctxt "#33108"
+msgid "No Wyzie key: Kodi only"
+msgstr "No Wyzie key: alkoFlix lets Kodi handle subtitles"
+
+msgctxt "#33110"
+msgid "Wyzie fallback if Kodi finds nothing"
+msgstr "Wyzie fallback if Kodi finds no local subtitle"
+
+msgctxt "#33112"
+msgid "Wyzie subtitle language"
+msgstr "Wyzie subtitle language"
+
+msgctxt "#33114"
+msgid "Apply automatically"
+msgstr "Apply automatically"
+
+msgctxt "#33115"
+msgid "Show a choice list"
+msgstr "Show a choice list"
+
+msgctxt "#33116"
+msgid "Disabled: Kodi only"
+msgstr "Disabled: Kodi only"
+
+msgctxt "#33117"
+msgid "alkoFlix Sources"
+msgstr "alkoFlix sources"
+
+msgctxt "#33118"
+msgid "Fallback mode"
+msgstr "Fallback"
+
+msgctxt "#33119"
+msgid "Default behaviour"
+msgstr "Default behaviour"
+
+msgctxt "#33120"
+msgid "alkoFlix sources mode"
+msgstr "alkoFlix sources mode"
+
+msgctxt "#33121"
+msgid "Next episode with Up Next"
+msgstr "Next episode with Up Next"
+
+
+msgctxt "#33122"
+msgid "Your in-progress viewing"
+msgstr "Your playback tracking"
+
+msgctxt "#33123"
+msgid "Favorites Sort Type"
+msgstr "Favorites Sort Type"
+
+msgctxt "#33124"
+msgid "Root Favorites Source"
+msgstr "Root Favorites Source"
+
+msgctxt "#33125"
+msgid "Local alkoFlix favorites"
+msgstr "alkoFlix Favorites"
+
+msgctxt "#33126"
+msgid "Trakt favorites"
+msgstr "Trakt Favorites"
+
+msgctxt "#33127"
+msgid "MDBList favorites"
+msgstr "MDBList Favorites"
+
+msgctxt "#33128"
+msgid "TMDb favorites"
+msgstr "TMDb Favorites"
+
+msgctxt "#33129"
+msgid "Favorites Management"
+msgstr "Favorites Management"
+
+msgctxt "#33130"
+msgid "Ratings Manager"
+msgstr "Ratings Manager"
+
+msgctxt "#33131"
+msgid "Ratings Provider"
+msgstr "Ratings Provider"
+
+msgctxt "#33132"
+msgid "Trakt ratings"
+msgstr "Trakt Ratings"
+
+msgctxt "#33133"
+msgid "MDBList ratings"
+msgstr "MDBList Ratings"
+
+msgctxt "#33134"
+msgid "TMDb ratings"
+msgstr "TMDb Ratings"
+
+msgctxt "#33135"
+msgid "Rate this movie"
+msgstr "Rate this movie"
+
+msgctxt "#33136"
+msgid "Rate this show"
+msgstr "Rate this show"
+
+msgctxt "#33137"
+msgid "Rate this episode"
+msgstr "Rate this episode"
+
+msgctxt "#33138"
+msgid "Edit rating"
+msgstr "Edit rating"
+
+msgctxt "#33139"
+msgid "Delete rating"
+msgstr "Delete rating"
+
+msgctxt "#33140"
+msgid "Current rating: %s/10"
+msgstr "Current rating: %s/10"
+
+msgctxt "#33141"
+msgid "Rate this season"
+msgstr "Rate this season"
+
+msgctxt "#33142"
+msgid "Sync existing ratings to alkoFlix"
+msgstr "Sync existing ratings to alkoFlix"
+
+
+msgctxt "#33143"
+msgid "Info & Extra window"
+msgstr "Info & Extra window"
+
+
+msgctxt "#33144"
+msgid "Info & Extra window"
+msgstr "Use alkoFlix information window"
+
+
+msgctxt "#33145"
+msgid "Use skin information window"
+msgstr "Use skin information window"
+
+
+msgctxt "#33146"
+msgid "Use alkoFlix information window"
+msgstr "Use alkoFlix information window"
+
+
+msgctxt "#33147"
+msgid "Export to TMDb"
+msgstr "Export to TMDb"
+
+
+msgctxt "#33148"
+msgid "Anime Calendar"
+msgstr "Anime Calendar"
+
+
+msgctxt "#33149"
+msgid "Dropped TV Shows"
+msgstr "Dropped TV Shows"
+
+
+msgctxt "#33150"
+msgid "Web Download"
+msgstr "Web Download"
+
+
+msgctxt "#33151"
+msgid "Clear Cloud Storage"
+msgstr "Clear Cloud Storage"
+
+
+msgctxt "#33152"
+msgid "Sending items to TMDb watchlist..."
+msgstr "Sending items to TMDb watchlist..."
+
+
+msgctxt "#33153"
+msgid "List sent to TMDb"
+msgstr "List sent to TMDb"
+
+
+msgctxt "#33154"
+msgid "Sending list to TMDb..."
+msgstr "Sending list to TMDb..."
+
+
+msgctxt "#33155"
+msgid "Anime series calendar"
+msgstr "Calendar"
+
+
+msgctxt "#33156"
+msgid "Trending anime series"
+msgstr "Trending"
+
+
+msgctxt "#33157"
+msgid "Most watched anime series"
+msgstr "Most watched"
+
+
+msgctxt "#33158"
+msgid "Popular anime series"
+msgstr "Popular"
+
+
+msgctxt "#33159"
+msgid "Recently released anime series"
+msgstr "New releases"
+
+
+msgctxt "#33160"
+msgid "Anime series genres"
+msgstr "Genres"
+
+
+msgctxt "#33161"
+msgid "Anime series years"
+msgstr "Years"
+
+
+msgctxt "#33162"
+msgid "Trending anime movies"
+msgstr "Trending"
+
+
+msgctxt "#33163"
+msgid "Most watched anime movies"
+msgstr "Most watched"
+
+
+msgctxt "#33164"
+msgid "Popular anime movies"
+msgstr "Popular"
+
+
+msgctxt "#33165"
+msgid "Recently released anime movies"
+msgstr "New releases"
+
+
+msgctxt "#33166"
+msgid "Anime movie genres"
+msgstr "Genres"
+
+
+msgctxt "#33167"
+msgid "Anime movie years"
+msgstr "Years"
+
+
+msgctxt "#33168"
+msgid "Plot"
+msgstr "Plot"
+
+
+msgctxt "#33169"
+msgid "Aliases"
+msgstr "Aliases"
+
+
+msgctxt "#33170"
+msgid "mins"
+msgstr "mins"
+
+
+msgctxt "#33171"
+msgid "Released"
+msgstr "Released"
+
+
+msgctxt "#33172"
+msgid "Returning"
+msgstr "Returning"
+
+
+msgctxt "#33173"
+msgid "Ended"
+msgstr "Ended"
+
+
+msgctxt "#33174"
+msgid "Canceled"
+msgstr "Canceled"
+
+
+msgctxt "#33175"
+msgid "In Production"
+msgstr "In Production"
+
+
+msgctxt "#33176"
+msgid "During Credit Scene"
+msgstr "During Credit Scene"
+
+
+msgctxt "#33177"
+msgid "After Credit Scene"
+msgstr "After Credit Scene"
+
+
+msgctxt "#33178"
+msgid "Dual Credit Scenes"
+msgstr "Dual Credit Scenes"
+
+
+msgctxt "#33179"
+msgid "TMDb Lists"
+msgstr "TMDb Lists"
+
+
+msgctxt "#33180"
+msgid "Planned"
+msgstr "Planned"
+
+
+msgctxt "#33181"
+msgid "Pilot"
+msgstr "Pilot"
+
+
+msgctxt "#33182"
+msgid "Save and Exit"
+msgstr "Save and Exit"
+
+
+msgctxt "#33183"
+msgid "Authorize MDBList for Ratings & Reviews."
+msgstr "Authorize MDBList for Ratings & Reviews."
+
+
+msgctxt "#33184"
+msgid "Enter Keyword (Comma Separated for Multiple)"
+msgstr "Enter Keyword (Comma Separated for Multiple)"
+
+
+msgctxt "#33185"
+msgid "No User Undesirables Set"
+msgstr "No User Undesirables Set"
+
+
+msgctxt "#33186"
+msgid "Define Extra Undesirables (Comma Separated)"
+msgstr "Define Extra Undesirables (Comma Separated)"
+
+
+msgctxt "#33187"
+msgid "Copy url To Clipboard"
+msgstr "Copy url To Clipboard"
+
+
+msgctxt "#33188"
+msgid "Remove Thumbs Older Than (Days)..."
+msgstr "Remove Thumbs Older Than (Days)..."
+
+
+msgctxt "#33189"
+msgid "No Days Set"
+msgstr "No Days Set"
+
+
+msgctxt "#33190"
+msgid "No Thumbnails to Clear"
+msgstr "No Thumbnails to Clear"
+
+
+msgctxt "#33191"
+msgid "Thumbnails Remover"
+msgstr "Thumbnails Remover"
+
+
+msgctxt "#33192"
+msgid "Gathering Thumbnail Info..."
+msgstr "Gathering Thumbnail Info..."
+
+
+msgctxt "#33193"
+msgid "Removing Database Entries..."
+msgstr "Removing Database Entries..."
+
+
+msgctxt "#33194"
+msgid "Removing Sizes IDs..."
+msgstr "Removing Sizes IDs..."
+
+
+msgctxt "#33195"
+msgid "Cleaning Database..."
+msgstr "Cleaning Database..."
+
+
+msgctxt "#33196"
+msgid "Removing texture IDs..."
+msgstr "Removing texture IDs..."
+
+
+msgctxt "#33197"
+msgid "Total to remove"
+msgstr "Total to remove"
+
+
+msgctxt "#33198"
+msgid "Removing"
+msgstr "Removing"
+
+
+msgctxt "#33199"
+msgid "Path"
+msgstr "Path"
+
+
+msgctxt "#33200"
+msgid "Success"
+msgstr "Success"
+
+
+msgctxt "#33201"
+msgid "Select to Remove From List"
+msgstr "Select to Remove From List"
+
+msgctxt "#33202"
+msgid "Certification country"
+msgstr "Certification country"
+
+
+msgctxt "#33203"
+msgid "United States (MPAA)"
+msgstr "United States (MPAA)"
+
+
+msgctxt "#33204"
+msgid "Canada"
+msgstr "Canada"
+
+
+msgctxt "#33205"
+msgid "France"
+msgstr "France"
+
+
+msgctxt "#33206"
+msgid "United Kingdom"
+msgstr "United Kingdom"
+
+
+msgctxt "#33207"
+msgid "Germany"
+msgstr "Germany"
+
+
+msgctxt "#33208"
+msgid "Spain"
+msgstr "Spain"
+
+
+msgctxt "#33209"
+msgid "Italy"
+msgstr "Italy"
+
+
+msgctxt "#33210"
+msgid "Australia"
+msgstr "Australia"
+
+
+msgctxt "#33211"
+msgid "Brazil"
+msgstr "Brazil"
+
+
+msgctxt "#33212"
+msgid "Age ratings"
+msgstr "Age ratings"
+
+
+msgctxt "#33213"
+msgid "My rating"
+msgstr "My rating"
+
+msgctxt "#33214"
+msgid "Media click action"
+msgstr "Open information window on media click"
+
+
+msgctxt "#33215"
+msgid "Show links"
+msgstr "Show links"
+
+
+msgctxt "#33216"
+msgid "Open information window"
+msgstr "Open information window"
+
+msgctxt "#33217"
+msgid "Remove custom catalogue URL"
+msgstr "Remove custom catalogue URL"
+
+msgctxt "#33218"
+msgid "Custom catalogue URL removed"
+msgstr "Custom catalogue URL removed"
+
+msgctxt "#33219"
+msgid "Parental control"
+msgstr "Parental control"
+
+msgctxt "#33220"
+msgid "Apply an age barrier?"
+msgstr "Apply an age barrier?"
+
+msgctxt "#33221"
+msgid "Maximum allowed rating"
+msgstr "Maximum allowed rating"
+
+msgctxt "#33222"
+msgid "Apply to all filterable alkoFlix menus"
+msgstr "Apply to all filterable alkoFlix menus"
+
+msgctxt "#33223"
+msgid "Apply to the Movies menu"
+msgstr "Apply to the Movies menu"
+
+msgctxt "#33224"
+msgid "Apply to the TV Shows menu"
+msgstr "Apply to the TV Shows menu"
+
+msgctxt "#33225"
+msgid "Apply to the Family menu"
+msgstr "Apply to the Family menu"
+
+msgctxt "#33226"
+msgid "Hide Japanese Anime menu"
+msgstr "Hide Japanese Anime menu"
+
+msgctxt "#33227"
+msgid "Apply to lists"
+msgstr "Apply to lists"
+
+
+msgctxt "#33229"
+msgid "Apply to the Cartoons menu"
+msgstr "Apply to the Cartoons menu"
+
+msgctxt "#33228"
+msgid "Allow unrated items"
+msgstr "Allow unrated items?"
+
+msgctxt "#33230"
+msgid "Favorites Sort Order"
+msgstr "Favorites Sort Order"
+
+msgctxt "#33231"
+msgid "alkoPastes favorites backup"
+msgstr "alkoPastes favorites backup"
+
+msgctxt "#33232"
+msgid "Backup Service"
+msgstr "Backup Service"
+
+msgctxt "#33233"
+msgid "Import my favorites"
+msgstr "Import my favorites"
+
+msgctxt "#33234"
+msgid "Sync Service"
+msgstr "Sync Service"
+
+msgctxt "#33235"
+msgid "Edit paste codes"
+msgstr "Edit paste codes"
+
+msgctxt "#33236"
+msgid "Movies:"
+msgstr "Movies:"
+
+msgctxt "#33237"
+msgid "Shows:"
+msgstr "Shows:"
+
+msgctxt "#33238"
+msgid "Seasons:"
+msgstr "Seasons:"
+
+msgctxt "#33239"
+msgid "Episodes:"
+msgstr "Episodes:"
+
+msgctxt "#33240"
+msgid "alkoPastes"
+msgstr "alkoPastes"
+
+msgctxt "#33241"
+msgid "Trakt"
+msgstr "Trakt"
+
+
+msgctxt "#33243"
+msgid "TMDb"
+msgstr "TMDb"
+
+msgctxt "#33244"
+msgid "People:"
+msgstr "People:"
+
+msgctxt "#33245"
+msgid "Collections:"
+msgstr "Collections:"
+
+msgctxt "#33246"
+msgid "Create or change parental PIN"
+msgstr "Create or change parental PIN"
+
+msgctxt "#33247"
+msgid "Unlock parental settings"
+msgstr "Unlock parental settings"
+
+msgctxt "#33248"
+msgid "Remove manifest URL"
+msgstr "Remove manifest URL"
+
+msgctxt "#33249"
+msgid "Manifest URL removed"
+msgstr "Manifest URL removed"
+
+msgctxt "#33250"
+msgid "Apply certification country"
+msgstr "Apply certification country"
+
+
+msgctxt "#33251"
+msgid "Applicable certification"
+msgstr "Applicable certification"
+
+msgctxt "#33252"
+msgid "Settings"
+msgstr "Settings"
+
+msgctxt "#33253"
+msgid "Sort direction"
+msgstr "Sort direction"
+
+msgctxt "#33254"
+msgid "Ascending"
+msgstr "Ascending"
+
+msgctxt "#33255"
+msgid "Descending"
+msgstr "Descending"
+
+
+msgctxt "#33256"
+msgid "Favourites alkoPastes restore frequency"
+msgstr "Frequency"
+
+
+msgctxt "#33257"
+msgid "Startup only"
+msgstr "Startup"
+
+
+msgctxt "#33258"
+msgid "Every 6 hours"
+msgstr "6 hours"
+
+
+msgctxt "#33259"
+msgid "Every 12 hours"
+msgstr "12 hours"
+
+
+msgctxt "#33260"
+msgid "Once a day"
+msgstr "Daily"
+
+msgctxt "#33261"
+msgid "Lock parental settings"
+msgstr "Lock settings"
+
+msgctxt "#33262"
+msgid "Hide watched items in menus"
+msgstr "Hide watched items in menus"
+
+msgctxt "#33263"
+msgid "Internal TMDb full page handling"
+msgstr "Internal TMDb full page handling"
+
+msgctxt "#33264"
+msgid "Hide watched items"
+msgstr "Hide watched items"
+
+msgctxt "#33266"
+msgid "Title A-Z"
+msgstr "Title A-Z"
+
+msgctxt "#33267"
+msgid "Title Z-A"
+msgstr "Title Z-A"
+
+msgctxt "#33268"
+msgid "Newest first"
+msgstr "Newest first"
+
+msgctxt "#33269"
+msgid "Oldest first"
+msgstr "Oldest first"
+
+msgctxt "#33270"
+msgid "Recently added first"
+msgstr "Recently added first"
+
+msgctxt "#33271"
+msgid "Oldest added first"
+msgstr "Oldest added first"
+
+msgctxt "#33272"
+msgid "No user ratings"
+msgstr "No user ratings"
+
+msgctxt "#33273"
+msgid "REMUX Files Filter"
+msgstr "REMUX Files Filter"
+
+msgctxt "#33274"
+msgid "BluRay Files Filter"
+msgstr "BluRay Files Filter"
+
+msgctxt "#33275"
+msgid "MDBList List"
+msgstr "MDBList List"
+
+
+msgctxt "#33276"
+msgid "Calendar service"
+msgstr "Calendar service"
+
+msgctxt "#33277"
+msgid "Calendar"
+msgstr "Calendar"
+
+msgctxt "#33278"
+msgid "Rate movie after watching"
+msgstr "Rate movie after watching"
+
+msgctxt "#33279"
+msgid "Rate episode after watching"
+msgstr "Rate episode after watching"
+
+msgctxt "#33280"
+msgid "Recommendations"
+msgstr "Recommendations"
+
+msgctxt "#33281"
+msgid "No watched media in this section."
+msgstr "No watched media in this section."
+
+msgctxt "#33282"
+msgid "Monday"
+msgstr "Monday"
+
+msgctxt "#33283"
+msgid "Tuesday"
+msgstr "Tuesday"
+
+msgctxt "#33284"
+msgid "Wednesday"
+msgstr "Wednesday"
+
+msgctxt "#33285"
+msgid "Thursday"
+msgstr "Thursday"
+
+msgctxt "#33286"
+msgid "Friday"
+msgstr "Friday"
+
+msgctxt "#33287"
+msgid "Saturday"
+msgstr "Saturday"
+
+msgctxt "#33288"
+msgid "Sunday"
+msgstr "Sunday"
+
+msgctxt "#33289"
+msgid "Day before yesterday"
+msgstr "Day before yesterday"
+
+msgctxt "#33290"
+msgid "In %d days"
+msgstr "In %d days"
+
+msgctxt "#33291"
+msgid "%d days ago"
+msgstr "%d days ago"
+
+msgctxt "#33292"
+msgid "Trakt and MDbList account calendars"
+msgstr "Trakt and MDbList account calendars"
+
+msgctxt "#33293"
+msgid "Flatten the calendar"
+msgstr "Flatten the calendar"
+
+msgctxt "#30000"
+msgid "Presets"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Quick presets"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Optimised 1080p settings"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Optimised 4K settings"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Trakt catalogue"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Only show titles available in alkoPaste"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Metadata"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Metadata language"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Set metadata language"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Set artwork language"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Additional ratings"
+msgstr ""
+
+msgctxt "#30011"
+msgid "RPDb API key (optional)"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Navigation"
+msgstr ""
+
+msgctxt "#30013"
+msgid "ALKOFLIX MENUS"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Hide unreleased films"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Hide series that have not premiered"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Open information when selecting a title"
+msgstr ""
+
+msgctxt "#30017"
+msgid "Use the alkoFlix information window"
+msgstr ""
+
+msgctxt "#30018"
+msgid "TRAKT / MDBLIST / TMDB / FAVOURITES"
+msgstr ""
+
+msgctxt "#30019"
+msgid "Default watchlist sort"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Default favourites sort"
+msgstr ""
+
+msgctxt "#30021"
+msgid "LINK DISPLAY"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Preferred quality"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Sorting priority"
+msgstr ""
+
+msgctxt "#30024"
+msgid "4K colour"
+msgstr ""
+
+msgctxt "#30025"
+msgid "1080p colour"
+msgstr ""
+
+msgctxt "#30026"
+msgid "720p colour"
+msgstr ""
+
+msgctxt "#30027"
+msgid "SD colour"
+msgstr ""
+
+msgctxt "#30028"
+msgid "Built-in alkoFlix sources"
+msgstr ""
+
+msgctxt "#30029"
+msgid "alkoPaste (AllDebrid only)"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Comet"
+msgstr ""
+
+msgctxt "#30031"
+msgid "NYAA (Japanese anime)"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Private trackers"
+msgstr ""
+
+msgctxt "#30033"
+msgid "C411"
+msgstr ""
+
+msgctxt "#30034"
+msgid "C411 API key"
+msgstr ""
+
+msgctxt "#30035"
+msgid "TR4KER"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Personal TR4KER API key"
+msgstr ""
+
+msgctxt "#30037"
+msgid "V3X"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Personal V3X API key"
+msgstr ""
+
+msgctxt "#30039"
+msgid "DRAUPNIRR"
+msgstr ""
+
+msgctxt "#30040"
+msgid "Personal DRAUPNIRR passkey"
+msgstr ""
+
+msgctxt "#30041"
+msgid "YGGReborn"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Personal YGGReborn API key"
+msgstr ""
+
+msgctxt "#30043"
+msgid "External catalogue and sources"
+msgstr ""
+
+msgctxt "#30044"
+msgid "AIOStreams"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Lumio"
+msgstr ""
+
+msgctxt "#30046"
+msgid "Configured Lumio manifest"
+msgstr ""
+
+msgctxt "#30047"
+msgid "Custom 1"
+msgstr ""
+
+msgctxt "#30048"
+msgid "Custom 2"
+msgstr ""
+
+msgctxt "#30049"
+msgid "Apply alkoFlix sorting and filters to external sources"
+msgstr ""
+
+msgctxt "#30050"
+msgid "Search built-in alkoFlix sources"
+msgstr ""
+
+msgctxt "#30051"
+msgid "Sort and filter built-in alkoFlix results"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Only show French or French-subtitled results"
+msgstr ""
+
+msgctxt "#30053"
+msgid "Exclude VFQ-only results"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Exclude VOSTFR-only results"
+msgstr ""
+
+msgctxt "#30055"
+msgid "Prioritise private trackers"
+msgstr ""
+
+msgctxt "#30056"
+msgid "Fallback sources"
+msgstr ""
+
+msgctxt "#30057"
+msgid "alkoPaste as a fallback source"
+msgstr ""
+
+msgctxt "#30058"
+msgid "Comet as a fallback source"
+msgstr ""
+
+msgctxt "#30059"
+msgid "NYAA (Japanese anime) as a fallback source"
+msgstr ""
+
+msgctxt "#30060"
+msgid "C411 as a fallback source"
+msgstr ""
+
+msgctxt "#30061"
+msgid "TR4KER as a fallback source"
+msgstr ""
+
+msgctxt "#30062"
+msgid "V3X as a fallback source"
+msgstr ""
+
+msgctxt "#30063"
+msgid "DRAUPNIRR as a fallback source"
+msgstr ""
+
+msgctxt "#30064"
+msgid "YGGReborn as a fallback source"
+msgstr ""
+
+msgctxt "#30065"
+msgid "Maximum results per resolution"
+msgstr ""
+
+msgctxt "#30066"
+msgid "Maximum total links"
+msgstr ""
+
+msgctxt "#30067"
+msgid "Debrid services"
+msgstr ""
+
+msgctxt "#30068"
+msgid "AllDebrid"
+msgstr ""
+
+msgctxt "#30069"
+msgid "AllDebrid enabled"
+msgstr ""
+
+msgctxt "#30070"
+msgid "Torrent services enabled"
+msgstr ""
+
+msgctxt "#30071"
+msgid "AllDebrid settings"
+msgstr ""
+
+msgctxt "#30072"
+msgid "Real-Debrid"
+msgstr ""
+
+msgctxt "#30073"
+msgid "Real-Debrid enabled"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Real-Debrid settings"
+msgstr ""
+
+msgctxt "#30075"
+msgid "TorBox"
+msgstr ""
+
+msgctxt "#30076"
+msgid "TorBox enabled"
+msgstr ""
+
+msgctxt "#30077"
+msgid "TorBox settings"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Accounts"
+msgstr ""
+
+msgctxt "#30079"
+msgid "Sync viewing progress with alkoPaste"
+msgstr ""
+
+msgctxt "#30080"
+msgid "Sync viewing history"
+msgstr ""
+
+msgctxt "#30081"
+msgid "Sync Trakt to local alkoFlix"
+msgstr ""
+
+msgctxt "#30082"
+msgid "Sync local alkoFlix to Trakt"
+msgstr ""
+
+msgctxt "#30083"
+msgid "Sync MDBList to local alkoFlix"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Sync local alkoFlix to MDBList"
+msgstr ""
+
+msgctxt "#30085"
+msgid "Favourites"
+msgstr ""
+
+msgctxt "#30086"
+msgid "Sync favourites with alkoPastes"
+msgstr ""
+
+msgctxt "#30087"
+msgid "Sync across devices"
+msgstr ""
+
+msgctxt "#30088"
+msgid "Send automatically"
+msgstr ""
+
+msgctxt "#30089"
+msgid "Send now"
+msgstr ""
+
+msgctxt "#30090"
+msgid "Retrieve automatically"
+msgstr ""
+
+msgctxt "#30091"
+msgid "Retrieve now"
+msgstr ""
+
+msgctxt "#30092"
+msgid "Sync my favourites with Trakt"
+msgstr ""
+
+msgctxt "#30093"
+msgid "Import from Trakt"
+msgstr ""
+
+msgctxt "#30094"
+msgid "Export to Trakt"
+msgstr ""
+
+msgctxt "#30095"
+msgid "Delete my Trakt favourites"
+msgstr ""
+
+msgctxt "#30096"
+msgid "Sync my favourites with TMDb"
+msgstr ""
+
+msgctxt "#30097"
+msgid "Import from TMDb"
+msgstr ""
+
+msgctxt "#30098"
+msgid "Export to TMDb"
+msgstr ""
+
+msgctxt "#30099"
+msgid "Delete my TMDb favourites"
+msgstr ""
+
+msgctxt "#30100"
+msgid "alkoFlix backup"
+msgstr ""
+
+msgctxt "#30101"
+msgid "This is my main device"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Main installation"
+msgstr ""
+
+msgctxt "#30103"
+msgid "This is a secondary device"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Secondary installation"
+msgstr ""
+
+msgctxt "#30105"
+msgid "Backup code"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Back up now"
+msgstr ""
+
+msgctxt "#30107"
+msgid "Restore now"
+msgstr ""
+
+msgctxt "#30108"
+msgid "Change code"
+msgstr ""
+
+msgctxt "#30109"
+msgid "Automatic backup"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Save code"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Automatic restore"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Up Next (collections) — minutes before the end if the credits time is unknown"
+msgstr ""
+
+msgctxt "#30113"
+msgid "TMDb Helper players"
+msgstr ""
+
+msgctxt "#30114"
+msgid "Use TMDb Helper players"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Install alkoFlix players"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Maintenance"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Routine cleanup"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Clean expired caches and old alkoFlix ZIPs"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Clear all browsing and search caches"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Clear connected service caches"
+msgstr ""
+
+msgctxt "#30121"
+msgid "ALKO and the alkoPaste catalogue"
+msgstr ""
+
+msgctxt "#30122"
+msgid "Download the ALKO links database again"
+msgstr ""
+
+msgctxt "#30123"
+msgid "Download the alkoPaste catalogue again"
+msgstr ""
+
+msgctxt "#30124"
+msgid "Show hidden alkoPaste catalogue items again"
+msgstr ""
+
+msgctxt "#30125"
+msgid "Browsing and search caches by category"
+msgstr ""
+
+msgctxt "#30126"
+msgid "Film, series and episode metadata"
+msgstr ""
+
+msgctxt "#30127"
+msgid "Public IMDb artwork and information"
+msgstr ""
+
+msgctxt "#30128"
+msgid "API responses and temporary lists"
+msgstr ""
+
+msgctxt "#30129"
+msgid "Generated menus (keep customisations)"
+msgstr ""
+
+msgctxt "#30130"
+msgid "TMDb searches with no results"
+msgstr ""
+
+msgctxt "#30131"
+msgid "Source results and debrid availability"
+msgstr ""
+
+msgctxt "#30132"
+msgid "Connected service caches by service"
+msgstr ""
+
+msgctxt "#30133"
+msgid "Trakt — cached data and lists"
+msgstr ""
+
+msgctxt "#30134"
+msgid "MDBList — cached data and lists"
+msgstr ""
+
+msgctxt "#30135"
+msgid "TMDb — cached account lists"
+msgstr ""
+
+msgctxt "#30136"
+msgid "Wyzie — searches and temporary subtitles"
+msgstr ""
+
+msgctxt "#30137"
+msgid "AllDebrid — cached cloud contents"
+msgstr ""
+
+msgctxt "#30138"
+msgid "Real-Debrid — cached cloud contents"
+msgstr ""
+
+msgctxt "#30139"
+msgid "TorBox — cached cloud contents"
+msgstr ""
+
+msgctxt "#30140"
+msgid "Kodi artwork and temporary files"
+msgstr ""
+
+msgctxt "#30141"
+msgid "Clean Kodi thumbnails (choose an age threshold)"
+msgstr ""
+
+msgctxt "#30142"
+msgid "Automatically clean old Kodi thumbnails"
+msgstr ""
+
+msgctxt "#30143"
+msgid "Age of thumbnails to remove"
+msgstr ""
+
+msgctxt "#30144"
+msgid "30 days"
+msgstr ""
+
+msgctxt "#30145"
+msgid "15 days"
+msgstr ""
+
+msgctxt "#30146"
+msgid "7 days"
+msgstr ""
+
+msgctxt "#30147"
+msgid "Settings and local database repair"
+msgstr ""
+
+msgctxt "#30148"
+msgid "Remove obsolete settings"
+msgstr ""
+
+msgctxt "#30149"
+msgid "Reload alkoFlix settings"
+msgstr ""
+
+msgctxt "#30150"
+msgid "Remove the ALKO database for a fresh download"
+msgstr ""
+
+msgctxt "#30151"
+msgid "Remove the alkoPaste catalogue for a fresh download"
+msgstr ""
+
+msgctxt "#30152"
+msgid "Reset local viewing history"
+msgstr ""
+
+msgctxt "#30153"
+msgid "Erase local watched status, resume points and dropped series"
+msgstr ""
+
+msgctxt "#30154"
+msgid "Performance and diagnostics"
+msgstr ""
+
+msgctxt "#30155"
+msgid "Maximum concurrent tasks"
+msgstr ""
+
+msgctxt "#30156"
+msgid "Write diagnostic details to the Kodi log"
+msgstr ""
+
+msgctxt "#30500"
+msgid "Choose a main backup from your alkoPaste account and adjust playback and age rating presets."
+msgstr ""
+
+msgctxt "#30501"
+msgid "Apply the 1080p preset to sources, filters and playback after confirmation. Your accounts and keys are kept."
+msgstr ""
+
+msgctxt "#30502"
+msgid "Apply the preset that gives 4K priority after confirmation. Your accounts and personal source addresses are kept."
+msgstr ""
+
+msgctxt "#30503"
+msgid "Pick a link automatically for both films and episodes. Turn this off to choose the link yourself."
+msgstr ""
+
+msgctxt "#30504"
+msgid "Use French or Canadian age ratings for title information and parental controls."
+msgstr ""
+
+msgctxt "#30505"
+msgid "Only show titles in the Trakt catalogue if they also appear in the alkoPaste catalogue."
+msgstr ""
+
+msgctxt "#30506"
+msgid "Choose languages, age ratings and artwork for title pages."
+msgstr ""
+
+msgctxt "#30507"
+msgid "Choose French (France), French (Canada) or English (US) for titles and summaries. Canadian French falls back to French from France, then English. Contenu QC always prefers Canadian French."
+msgstr ""
+
+msgctxt "#30508"
+msgid "French (FR) tries France, English, the original language, then French with no country. French (CA) tries Canada, English, France, French with no country, then the original language. Both use textless images as a final fallback. In Contenu QC, posters tagged French with no country come immediately after Canadian French posters."
+msgstr ""
+
+msgctxt "#30509"
+msgid "Choose the country used for age ratings on title pages. Parental controls also use this country."
+msgstr ""
+
+msgctxt "#30510"
+msgid "Fetch additional film and series artwork from Fanart.tv."
+msgstr ""
+
+msgctxt "#30511"
+msgid "Use a personal key for Fanart.tv artwork requests. Enter it in the field below."
+msgstr ""
+
+msgctxt "#30512"
+msgid "Enter your Fanart.tv client key to request artwork with your account."
+msgstr ""
+
+msgctxt "#30513"
+msgid "Prefer Fanart.tv artwork when available. Fetching it can make title pages take longer to load."
+msgstr ""
+
+msgctxt "#30514"
+msgid "Choose the size of TMDb artwork. Smaller images download faster. Larger images show more detail."
+msgstr ""
+
+msgctxt "#30515"
+msgid "Use your personal TMDb API key for title searches and details."
+msgstr ""
+
+msgctxt "#30516"
+msgid "Enter your TMDb API key for metadata requests. Connect your personal lists separately under Tools → My Services."
+msgstr ""
+
+msgctxt "#30517"
+msgid "Enter a Rating Poster Database key to show scores on posters. Then choose whether to use them for films, series or both."
+msgstr ""
+
+msgctxt "#30518"
+msgid "Use the RPDb poster with ratings when one is available for a film. In Contenu QC, a selected French poster takes priority."
+msgstr ""
+
+msgctxt "#30519"
+msgid "Use the RPDb poster with ratings when one is available for a series. In Contenu QC, a selected French poster takes priority."
+msgstr ""
+
+msgctxt "#30520"
+msgid "Choose what appears in menus, widgets and the link selection window."
+msgstr ""
+
+msgctxt "#30521"
+msgid "Hide titles marked as watched by your tracking provider in supported widgets."
+msgstr ""
+
+msgctxt "#30522"
+msgid "Hide watched titles in supported alkoFlix menus. Widgets have their own setting."
+msgstr ""
+
+msgctxt "#30523"
+msgid "Hide films with a future release date in supported lists."
+msgstr ""
+
+msgctxt "#30524"
+msgid "Hide series whose first episode has yet to air in supported lists."
+msgstr ""
+
+msgctxt "#30525"
+msgid "Open the information page when selecting a title. You can start playback from that page."
+msgstr ""
+
+msgctxt "#30526"
+msgid "Use the alkoFlix information window. Turn this off to use your Kodi skin’s information window."
+msgstr ""
+
+msgctxt "#30527"
+msgid "Skip the season menu and open the episodes directly, either for all series or only for single-season series."
+msgstr ""
+
+msgctxt "#30528"
+msgid "Include episodes filed under season 0, such as specials and bonus episodes."
+msgstr ""
+
+msgctxt "#30529"
+msgid "Show upcoming episodes in supported episode lists."
+msgstr ""
+
+msgctxt "#30530"
+msgid "Split long lists into pages where the service supports it. Open the next page to continue browsing."
+msgstr ""
+
+msgctxt "#30531"
+msgid "Choose how many titles to show at once in lists with an adjustable page size."
+msgstr ""
+
+msgctxt "#30532"
+msgid "Choose the starting order for watchlists, such as newest additions first or title A to Z."
+msgstr ""
+
+msgctxt "#30533"
+msgid "Choose the starting order for favourites by title, release date, date added or shuffle."
+msgstr ""
+
+msgctxt "#30534"
+msgid "Keep titles with an upcoming release or premiere date visible in watchlists."
+msgstr ""
+
+msgctxt "#30535"
+msgid "Ignore leading English articles when sorting by title. For example, The Batman is filed under B."
+msgstr ""
+
+msgctxt "#30536"
+msgid "Choose the layout of the window used to compare links before playback."
+msgstr ""
+
+msgctxt "#30537"
+msgid "Choose the resolution to favour when ranking links and looking for additional results."
+msgstr ""
+
+msgctxt "#30538"
+msgid "Choose whether language or resolution takes precedence when ranking links."
+msgstr ""
+
+msgctxt "#30539"
+msgid "Choose the colour used to identify 4K links in the results window."
+msgstr ""
+
+msgctxt "#30540"
+msgid "Choose the colour used to identify 1080p links in the results window."
+msgstr ""
+
+msgctxt "#30541"
+msgid "Choose the colour used to identify 720p links in the results window."
+msgstr ""
+
+msgctxt "#30542"
+msgid "Choose the colour used to identify SD links in the results window."
+msgstr ""
+
+msgctxt "#30543"
+msgid "Choose where to search for links, how to filter them and when to use fallback sources."
+msgstr ""
+
+msgctxt "#30544"
+msgid "Test sources on a title and see the response time and number of links found at each resolution."
+msgstr ""
+
+msgctxt "#30545"
+msgid "Look up the title in the ALKO link database. Playing these links requires an AllDebrid account."
+msgstr ""
+
+msgctxt "#30546"
+msgid "Query Comet during the regular link search for the selected film or episode."
+msgstr ""
+
+msgctxt "#30547"
+msgid "Include NYAA in regular link searches for Japanese anime."
+msgstr ""
+
+msgctxt "#30548"
+msgid "Include the C411 private tracker in link searches using your account’s API key."
+msgstr ""
+
+msgctxt "#30549"
+msgid "Enter your personal C411 API key to authorise searches with your account."
+msgstr ""
+
+msgctxt "#30550"
+msgid "Include the TR4KER private tracker in link searches using your account’s API key."
+msgstr ""
+
+msgctxt "#30551"
+msgid "Enter your personal TR4KER API key to authorise searches with your account."
+msgstr ""
+
+msgctxt "#30552"
+msgid "Include the V3X private tracker in link searches using your account’s API key."
+msgstr ""
+
+msgctxt "#30553"
+msgid "Enter your personal V3X API key to authorise searches with your account."
+msgstr ""
+
+msgctxt "#30554"
+msgid "Include the DRAUPNIRR private tracker in link searches using your account’s passkey."
+msgstr ""
+
+msgctxt "#30555"
+msgid "Enter your personal DRAUPNIRR passkey to authorise searches with your account."
+msgstr ""
+
+msgctxt "#30556"
+msgid "Include the YGGReborn private tracker in link searches using your account’s API key."
+msgstr ""
+
+msgctxt "#30557"
+msgid "Enter your personal YGGReborn API key to authorise searches with your account."
+msgstr ""
+
+msgctxt "#30558"
+msgid "Enter the manifest address of the catalogue you want to browse. Playback sources have their own fields below."
+msgstr ""
+
+msgctxt "#30559"
+msgid "Clear the saved address for the custom catalogue. You can enter another address later."
+msgstr ""
+
+msgctxt "#30560"
+msgid "Include AIOStreams when looking for playback links."
+msgstr ""
+
+msgctxt "#30561"
+msgid "Enter the manifest URL for your AIOStreams configuration to use the sources and preferences defined there."
+msgstr ""
+
+msgctxt "#30562"
+msgid "Clear the manifest address saved for AIOStreams on this device."
+msgstr ""
+
+msgctxt "#30563"
+msgid "When using AIOStreams without a personal manifest, prefer the debrid service if a direct link is also available."
+msgstr ""
+
+msgctxt "#30564"
+msgid "Query your Lumio configuration to include its playback links."
+msgstr ""
+
+msgctxt "#30565"
+msgid "Enter the manifest URL supplied by your Lumio configuration."
+msgstr ""
+
+msgctxt "#30566"
+msgid "Clear the manifest address saved for Lumio on this device."
+msgstr ""
+
+msgctxt "#30567"
+msgid "Enable custom source 1 to include links from its manifest in searches."
+msgstr ""
+
+msgctxt "#30568"
+msgid "Give custom source 1 a name you will recognise in the results."
+msgstr ""
+
+msgctxt "#30569"
+msgid "Enter the full manifest URL that supplies playback links for custom source 1."
+msgstr ""
+
+msgctxt "#30570"
+msgid "Clear the manifest address saved for Custom 1 on this device."
+msgstr ""
+
+msgctxt "#30571"
+msgid "Enable custom source 2 to include links from its manifest in searches."
+msgstr ""
+
+msgctxt "#30572"
+msgid "Give custom source 2 a name you will recognise in the results."
+msgstr ""
+
+msgctxt "#30573"
+msgid "Enter the full manifest URL that supplies playback links for custom source 2."
+msgstr ""
+
+msgctxt "#30574"
+msgid "Clear the manifest address saved for Custom 2 on this device."
+msgstr ""
+
+msgctxt "#30575"
+msgid "Apply alkoFlix sorting and filtering to external manifest links too. Turn this off to favour their own presentation."
+msgstr ""
+
+msgctxt "#30576"
+msgid "Default checks built-in sources first. Fallback starts with external sources and adds built-in results when needed."
+msgstr ""
+
+msgctxt "#30577"
+msgid "Check the film’s year before searching for links to help distinguish films with the same title."
+msgstr ""
+
+msgctxt "#30578"
+msgid "Allow a search to finish after most sources have replied. Results from slower sources may be missing."
+msgstr ""
+
+msgctxt "#30579"
+msgid "Set the time in seconds to wait for sources. Increase it if a source frequently responds too late."
+msgstr ""
+
+msgctxt "#30580"
+msgid "Include torrents the debrid service has not cached yet. They may need to download before playback."
+msgstr ""
+
+msgctxt "#30581"
+msgid "If links were found but filtering removed them all, allow filtered results to be offered again."
+msgstr ""
+
+msgctxt "#30582"
+msgid "Keep links recognised as French, multilingual or original audio with French subtitles."
+msgstr ""
+
+msgctxt "#30583"
+msgid "Exclude links marked VFQ without a MULTI tag. A link marked VFQ MULTI is still eligible."
+msgstr ""
+
+msgctxt "#30584"
+msgid "Exclude original-language links with French subtitles unless they also indicate French audio or carry a MULTI tag."
+msgstr ""
+
+msgctxt "#30585"
+msgid "Give enabled private trackers priority over other built-in sources."
+msgstr ""
+
+msgctxt "#30586"
+msgid "Check alkoPaste if the initial searches return two usable links or fewer. Requires AllDebrid."
+msgstr ""
+
+msgctxt "#30587"
+msgid "Check Comet if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30588"
+msgid "Check NYAA if the initial searches return two usable links or fewer. This fallback is for Japanese anime."
+msgstr ""
+
+msgctxt "#30589"
+msgid "Check C411 if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30590"
+msgid "Check TR4KER if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30591"
+msgid "Check V3X if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30592"
+msgid "Check DRAUPNIRR if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30593"
+msgid "Check YGGReborn if the initial searches return two usable links or fewer."
+msgstr ""
+
+msgctxt "#30594"
+msgid "Limit the number of links shown for each resolution. Set to 0 for no limit per resolution."
+msgstr ""
+
+msgctxt "#30595"
+msgid "Limit the total number of links shown for a title across all resolutions. Set to 0 for no overall limit."
+msgstr ""
+
+msgctxt "#30596"
+msgid "Choose how to limit file size, using your connection speed or a maximum size in GB."
+msgstr ""
+
+msgctxt "#30597"
+msgid "Enter your speed in Mbit/s. alkoFlix uses it with the running time to estimate a suitable file size."
+msgstr ""
+
+msgctxt "#30598"
+msgid "Enter the maximum file size in GB. Files with a known size above this value are excluded."
+msgstr ""
+
+msgctxt "#30599"
+msgid "Keep links whose size is unavailable, including when a size limit is in use."
+msgstr ""
+
+msgctxt "#30600"
+msgid "Allow copies marked CAM, SCR or TELE, which may have lower picture or sound quality."
+msgstr ""
+
+msgctxt "#30601"
+msgid "Exclude 3D files by default, include them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30602"
+msgid "Choose how to handle REMUX copies that retain the disc streams. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30603"
+msgid "Choose how to handle Blu-ray releases. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30604"
+msgid "Choose how to handle HEVC (H.265) videos. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30605"
+msgid "Choose how to handle HDR videos. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30606"
+msgid "Choose how to handle Dolby Vision videos. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30607"
+msgid "Choose how to handle AV1 videos. Include them, exclude them, or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30608"
+msgid "Configure searches in your personal clouds and set the priority of connected debrid services."
+msgstr ""
+
+msgctxt "#30609"
+msgid "Shows whether AllDebrid is enabled on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30610"
+msgid "Shows the identifier of the AllDebrid account connected to this device."
+msgstr ""
+
+msgctxt "#30611"
+msgid "Shows whether alkoFlix can use AllDebrid to open torrents."
+msgstr ""
+
+msgctxt "#30612"
+msgid "Keep torrents opened through AllDebrid in your cloud on that service."
+msgstr ""
+
+msgctxt "#30613"
+msgid "Also search files already in your AllDebrid cloud for the selected film or episode."
+msgstr ""
+
+msgctxt "#30614"
+msgid "Filter your AllDebrid cloud results by comparing file names with the requested title."
+msgstr ""
+
+msgctxt "#30615"
+msgid "Check your AllDebrid cloud before running the full search across other sources."
+msgstr ""
+
+msgctxt "#30616"
+msgid "Move files found in your AllDebrid cloud to the top of the link list."
+msgstr ""
+
+msgctxt "#30617"
+msgid "Set the priority of AllDebrid among your debrid services. Number 1 is the highest priority."
+msgstr ""
+
+msgctxt "#30618"
+msgid "Choose how many days before your AllDebrid subscription ends to show a reminder. Set to 0 to disable reminders."
+msgstr ""
+
+msgctxt "#30619"
+msgid "Shows whether Real-Debrid is enabled on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30620"
+msgid "Shows the identifier of the Real-Debrid account connected to this device."
+msgstr ""
+
+msgctxt "#30621"
+msgid "Shows whether alkoFlix can use Real-Debrid to open torrents."
+msgstr ""
+
+msgctxt "#30622"
+msgid "Keep torrents opened through Real-Debrid in your cloud on that service."
+msgstr ""
+
+msgctxt "#30623"
+msgid "Also search files already in your Real-Debrid cloud for the selected film or episode."
+msgstr ""
+
+msgctxt "#30624"
+msgid "Filter your Real-Debrid cloud results by comparing file names with the requested title."
+msgstr ""
+
+msgctxt "#30625"
+msgid "Check your Real-Debrid cloud before running the full search across other sources."
+msgstr ""
+
+msgctxt "#30626"
+msgid "Move files found in your Real-Debrid cloud to the top of the link list."
+msgstr ""
+
+msgctxt "#30627"
+msgid "Set the priority of Real-Debrid among your debrid services. Number 1 is the highest priority."
+msgstr ""
+
+msgctxt "#30628"
+msgid "Choose how many days before your Real-Debrid subscription ends to show a reminder. Set to 0 to disable reminders."
+msgstr ""
+
+msgctxt "#30629"
+msgid "Shows whether TorBox is enabled on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30630"
+msgid "Shows the identifier of the TorBox account connected to this device."
+msgstr ""
+
+msgctxt "#30631"
+msgid "Shows whether alkoFlix can use TorBox to open torrents."
+msgstr ""
+
+msgctxt "#30632"
+msgid "Keep torrents opened through TorBox in your cloud on that service."
+msgstr ""
+
+msgctxt "#30633"
+msgid "Include Usenet results available through your TorBox account in link searches."
+msgstr ""
+
+msgctxt "#30634"
+msgid "Keep Usenet items you open through TorBox in your TorBox cloud."
+msgstr ""
+
+msgctxt "#30635"
+msgid "Limit Usenet searches to the search engines configured in your TorBox account."
+msgstr ""
+
+msgctxt "#30636"
+msgid "Also search files already in your TorBox cloud for the selected film or episode."
+msgstr ""
+
+msgctxt "#30637"
+msgid "Filter your TorBox cloud results by comparing file names with the requested title."
+msgstr ""
+
+msgctxt "#30638"
+msgid "Check your TorBox cloud before running the full search across other sources."
+msgstr ""
+
+msgctxt "#30639"
+msgid "Move files found in your TorBox cloud to the top of the link list."
+msgstr ""
+
+msgctxt "#30640"
+msgid "Set the priority of TorBox among your debrid services. Number 1 is the highest priority."
+msgstr ""
+
+msgctxt "#30641"
+msgid "Choose how many days before your TorBox subscription ends to show a reminder. Set to 0 to disable reminders."
+msgstr ""
+
+msgctxt "#30642"
+msgid "Choose tracking and rating services and configure your account calendars."
+msgstr ""
+
+msgctxt "#30643"
+msgid "Choose where alkoFlix reads and records watched status. Connect Trakt or MDbList under Tools → My Services to use its tracking."
+msgstr ""
+
+msgctxt "#30644"
+msgid "With local alkoFlix tracking, share viewing progress across devices linked to the same alkoPaste account."
+msgstr ""
+
+msgctxt "#30645"
+msgid "Connect Trakt or MDbList under Tools → My Services to select that account for watched status."
+msgstr ""
+
+msgctxt "#30646"
+msgid "Choose the account that receives your ratings, or None to turn ratings off. This is separate from your tracking provider."
+msgstr ""
+
+msgctxt "#30647"
+msgid "Offer to rate a film after watching it and send the rating to your selected service."
+msgstr ""
+
+msgctxt "#30648"
+msgid "Offer to rate an episode after watching it. The rating is for that specific episode."
+msgstr ""
+
+msgctxt "#30649"
+msgid "Import ratings you have already recorded with the selected service into alkoFlix."
+msgstr ""
+
+msgctxt "#30650"
+msgid "Show one episode list in your Trakt and MDbList account calendars. Turn this off to browse folders by day."
+msgstr ""
+
+msgctxt "#30651"
+msgid "When the flat calendar opens, select an episode airing today if one is listed."
+msgstr ""
+
+msgctxt "#30652"
+msgid "Choose whether the flat calendar lists the newest or oldest episodes first."
+msgstr ""
+
+msgctxt "#30653"
+msgid "Set how many days before today to include in the flat account calendar."
+msgstr ""
+
+msgctxt "#30654"
+msgid "Set how many days after today to include in the flat account calendar."
+msgstr ""
+
+msgctxt "#30655"
+msgid "Set the interval in minutes between background refreshes of connected tracking accounts."
+msgstr ""
+
+msgctxt "#30656"
+msgid "Shows the Trakt account used on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30657"
+msgid "Shows the MDbList account used on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30658"
+msgid "Shows the TMDb account used on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30659"
+msgid "Sort your TMDb lists by name, number of items or last update. This orders the lists themselves."
+msgstr ""
+
+msgctxt "#30660"
+msgid "On refresh, remove watched films and watched or started series from your TMDb watchlist using your Trakt history."
+msgstr ""
+
+msgctxt "#30661"
+msgid "Shows the alkoPastes account used on this device. Manage the connection under Tools → My Services."
+msgstr ""
+
+msgctxt "#30662"
+msgid "After confirmation, replace local watched status and your local watchlist with the ones from Trakt."
+msgstr ""
+
+msgctxt "#30663"
+msgid "Merge local watched status and your local watchlist into Trakt, keeping existing account entries."
+msgstr ""
+
+msgctxt "#30664"
+msgid "After confirmation, replace local watched status and your local watchlist with the ones from MDbList."
+msgstr ""
+
+msgctxt "#30665"
+msgid "Merge local watched status and your local watchlist into MDbList, keeping existing account entries."
+msgstr ""
+
+msgctxt "#30666"
+msgid "Share favourites across devices and manage backups of your alkoFlix settings."
+msgstr ""
+
+msgctxt "#30667"
+msgid "Share favourites across devices linked to the same alkoPastes account, then choose which devices send or receive changes."
+msgstr ""
+
+msgctxt "#30668"
+msgid "Automatically send this device’s additions and removals of favourites to alkoPastes."
+msgstr ""
+
+msgctxt "#30669"
+msgid "Merge this device’s favourites with alkoPastes now, taking recent additions and removals into account."
+msgstr ""
+
+msgctxt "#30670"
+msgid "Automatically apply favourite additions and removals sent by your other devices to this one."
+msgstr ""
+
+msgctxt "#30671"
+msgid "Choose when to check alkoPastes for favourite changes, at startup or at the selected interval."
+msgstr ""
+
+msgctxt "#30672"
+msgid "Apply favourite additions and removals from alkoPastes to this device now."
+msgstr ""
+
+msgctxt "#30673"
+msgid "Send film and series favourite additions and removals from alkoFlix to Trakt."
+msgstr ""
+
+msgctxt "#30674"
+msgid "Merge your Trakt favourites into the favourites already saved in alkoFlix on this device."
+msgstr ""
+
+msgctxt "#30675"
+msgid "Export local favourite films and series to the favourites on your Trakt account."
+msgstr ""
+
+msgctxt "#30676"
+msgid "Remove favourites from your Trakt account after confirmation. Local alkoFlix favourites are kept."
+msgstr ""
+
+msgctxt "#30677"
+msgid "Send film and series favourite additions and removals from alkoFlix to TMDb."
+msgstr ""
+
+msgctxt "#30678"
+msgid "Merge your TMDb favourites into the favourites already saved in alkoFlix on this device."
+msgstr ""
+
+msgctxt "#30679"
+msgid "Export local favourite films and series to the favourites on your TMDb account."
+msgstr ""
+
+msgctxt "#30680"
+msgid "Remove favourites from your TMDb account after confirmation. Local alkoFlix favourites are kept."
+msgstr ""
+
+msgctxt "#30681"
+msgid "Choose the backup this device can replace, or create one with its own name. After a reinstall, the most recent backup is preselected."
+msgstr ""
+
+msgctxt "#30682"
+msgid "This device can publish a backup of its alkoFlix settings and data and restore it when needed."
+msgstr ""
+
+msgctxt "#30683"
+msgid "Choose the backup to restore on this device. Its name, date and code identify it. A secondary device has read-only access."
+msgstr ""
+
+msgctxt "#30684"
+msgid "This device can restore the backup created on the main installation using the shared code."
+msgstr ""
+
+msgctxt "#30685"
+msgid "alkoPaste code for the selected backup. It stays the same when the main device renames or replaces it."
+msgstr ""
+
+msgctxt "#30686"
+msgid "After confirmation, replace the selected backup with the settings and menus on this device. Other backups in this account are kept."
+msgstr ""
+
+msgctxt "#30687"
+msgid "After confirmation, apply the settings and menus from the selected backup to this device."
+msgstr ""
+
+msgctxt "#30688"
+msgid "Change the code this main installation uses to identify its backup on alkoPastes."
+msgstr ""
+
+msgctxt "#30689"
+msgid "Enter the code for the main installation’s backup on this device."
+msgstr ""
+
+msgctxt "#30690"
+msgid "After confirmation, restore the settings and menus from the selected backup to this secondary device. Select the secondary role again to choose another backup."
+msgstr ""
+
+msgctxt "#30691"
+msgid "Configure film and episode playback, Up Next, volume and subtitles."
+msgstr ""
+
+msgctxt "#30692"
+msgid "Play a film link automatically using your filters. Turn this off to choose a link from the list."
+msgstr ""
+
+msgctxt "#30693"
+msgid "Select the resolutions alkoFlix may use when starting a film automatically."
+msgstr ""
+
+msgctxt "#30694"
+msgid "Select which resolutions to include when choosing a film link manually."
+msgstr ""
+
+msgctxt "#30695"
+msgid "When the credits start time is unknown, choose how many minutes before the end Up Next offers the next film in the collection."
+msgstr ""
+
+msgctxt "#30696"
+msgid "Show a notification when a scene is known to play during or after the film’s credits."
+msgstr ""
+
+msgctxt "#30697"
+msgid "Set how many seconds after the film starts to show the credits-scene notification, if a scene is known."
+msgstr ""
+
+msgctxt "#30698"
+msgid "Let Up Next offer the next episode as the current episode approaches its end."
+msgstr ""
+
+msgctxt "#30699"
+msgid "Automatically pick a link when playing an episode. Turn this off to select the link yourself."
+msgstr ""
+
+msgctxt "#30700"
+msgid "Select the resolutions allowed for automatic episode playback."
+msgstr ""
+
+msgctxt "#30701"
+msgid "Sort the Next episode menu by last watched, air date or title."
+msgstr ""
+
+msgctxt "#30702"
+msgid "Choose the direction of the Next episode sort, for example from oldest air date to newest."
+msgstr ""
+
+msgctxt "#30703"
+msgid "Move episodes airing today to the top of the Next episode menu."
+msgstr ""
+
+msgctxt "#30704"
+msgid "Include the next episode even if it has yet to air, so you can see it before it is available."
+msgstr ""
+
+msgctxt "#30705"
+msgid "Before playback, lower Kodi’s volume if it exceeds your chosen maximum."
+msgstr ""
+
+msgctxt "#30706"
+msgid "Set Kodi’s maximum starting volume from 0 to 100%. A lower volume is left as it is."
+msgstr ""
+
+msgctxt "#30707"
+msgid "Enter a Wyzie key to search for external subtitles. Without a key, Kodi handles subtitles. Embedded tracks take priority."
+msgstr ""
+
+msgctxt "#30708"
+msgid "Choose whether to apply a Wyzie subtitle, offer it to you, or turn external subtitle searches off."
+msgstr ""
+
+msgctxt "#30709"
+msgid "Choose French or English for subtitles requested from Wyzie."
+msgstr ""
+
+msgctxt "#30710"
+msgid "Show the command that installs alkoFlix players for starting titles from TMDb Helper."
+msgstr ""
+
+msgctxt "#30711"
+msgid "Copy the players bundled with alkoFlix to the TMDb Helper folder you select."
+msgstr ""
+
+msgctxt "#30712"
+msgid "Protect these settings with a PIN and choose which age ratings are allowed in your menus."
+msgstr ""
+
+msgctxt "#30713"
+msgid "Shows the country used to interpret age ratings. Change it under Metadata."
+msgstr ""
+
+msgctxt "#30714"
+msgid "Create or change the four-digit PIN that protects access to parental settings."
+msgstr ""
+
+msgctxt "#30715"
+msgid "Enter your PIN to edit age limits and the affected menus. The controls lock again when you leave the settings window."
+msgstr ""
+
+msgctxt "#30716"
+msgid "Hide protected settings immediately. The PIN is required to edit them again."
+msgstr ""
+
+msgctxt "#30717"
+msgid "Hide titles above the chosen age rating in the menus you select."
+msgstr ""
+
+msgctxt "#30718"
+msgid "Choose the highest age rating that may appear in filtered menus."
+msgstr ""
+
+msgctxt "#30719"
+msgid "Choose whether a title may appear when it has no usable age rating."
+msgstr ""
+
+msgctxt "#30720"
+msgid "Apply the age limit to all supported menus. Turn this off to choose individual sections."
+msgstr ""
+
+msgctxt "#30721"
+msgid "Apply the age limit within the Films section when selecting individual sections to filter."
+msgstr ""
+
+msgctxt "#30722"
+msgid "Apply the age limit within the Series section when selecting individual sections to filter."
+msgstr ""
+
+msgctxt "#30723"
+msgid "Apply the age limit within the Family section when selecting individual sections to filter."
+msgstr ""
+
+msgctxt "#30724"
+msgid "Apply the age limit within the Cartoons section when selecting individual sections to filter."
+msgstr ""
+
+msgctxt "#30725"
+msgid "Hide the entire Japanese anime section while parental controls are active."
+msgstr ""
+
+msgctxt "#30726"
+msgid "Apply the age limit within supported lists when selecting individual sections to filter."
+msgstr ""
+
+msgctxt "#30727"
+msgid "Clean caches, reload alkoPaste databases or access diagnostic options."
+msgstr ""
+
+msgctxt "#30728"
+msgid "Remove expired cache entries and old alkoFlix installation ZIPs."
+msgstr ""
+
+msgctxt "#30729"
+msgid "Clear temporary browsing and search data. Menus may take longer to open while the cache is rebuilt."
+msgstr ""
+
+msgctxt "#30730"
+msgid "Clear local cached data for connected services. It will be retrieved again on the next access."
+msgstr ""
+
+msgctxt "#30731"
+msgid "Download a fresh copy of the database that matches films and episodes with ALKO links."
+msgstr ""
+
+msgctxt "#30732"
+msgid "Download a fresh copy of the database used for alkoPaste catalogue menus and titles."
+msgstr ""
+
+msgctxt "#30733"
+msgid "Show the items you previously hid in alkoPaste catalogue menus."
+msgstr ""
+
+msgctxt "#30734"
+msgid "Clear cached title details so that names, summaries and other metadata are fetched again."
+msgstr ""
+
+msgctxt "#30735"
+msgid "Clear cached public IMDb information and artwork so they can be refreshed."
+msgstr ""
+
+msgctxt "#30736"
+msgid "Clear service responses and temporary lists cached while browsing."
+msgstr ""
+
+msgctxt "#30737"
+msgid "Rebuild generated menus while preserving your folders, shortcuts and customisations."
+msgstr ""
+
+msgctxt "#30738"
+msgid "Allow another attempt for titles that were previously missing from TMDb search results."
+msgstr ""
+
+msgctxt "#30739"
+msgid "Clear cached link results and debrid availability so the next search can check the sources again."
+msgstr ""
+
+msgctxt "#30740"
+msgid "Clear local copies of Trakt data and lists so they can be fetched again from your account."
+msgstr ""
+
+msgctxt "#30741"
+msgid "Clear local copies of MDbList data and lists so they can be fetched again from your account."
+msgstr ""
+
+msgctxt "#30742"
+msgid "Clear local copies of your TMDb account lists so they are fetched again."
+msgstr ""
+
+msgctxt "#30743"
+msgid "Clear cached subtitle searches and temporary files created by Wyzie."
+msgstr ""
+
+msgctxt "#30744"
+msgid "Discard the cached listing of your AllDebrid cloud so it refreshes on the next visit. The files stay in your account."
+msgstr ""
+
+msgctxt "#30745"
+msgid "Discard the cached listing of your Real-Debrid cloud so it refreshes on the next visit. The files stay in your account."
+msgstr ""
+
+msgctxt "#30746"
+msgid "Discard the cached listing of your TorBox cloud so it refreshes on the next visit. The files stay in your account."
+msgstr ""
+
+msgctxt "#30747"
+msgid "Choose an age threshold and clean Kodi thumbnails that have not been used since then."
+msgstr ""
+
+msgctxt "#30748"
+msgid "Automatically remove thumbnails from Kodi’s image cache after the selected period of disuse."
+msgstr ""
+
+msgctxt "#30749"
+msgid "Choose how many days a thumbnail can go unused before automatic cleanup removes it from the cache."
+msgstr ""
+
+msgctxt "#30750"
+msgid "Clean up old profile entries that no longer correspond to settings in the installed version."
+msgstr ""
+
+msgctxt "#30751"
+msgid "Discard the in-memory settings cache so alkoFlix reads the values saved by Kodi again."
+msgstr ""
+
+msgctxt "#30752"
+msgid "Remove the local ALKO links database. It must be downloaded again before it can be used."
+msgstr ""
+
+msgctxt "#30753"
+msgid "Remove the local alkoPaste catalogue database. It must be downloaded again before you can browse it."
+msgstr ""
+
+msgctxt "#30754"
+msgid "Erase watched status, resume points and dropped series on this device. The local watchlist and favourites are kept."
+msgstr ""
+
+msgctxt "#30755"
+msgid "Limit how many tasks alkoFlix can run at the same time. Lower values reduce the load on the device."
+msgstr ""
+
+msgctxt "#30756"
+msgid "Write extra alkoFlix details to the Kodi log to help diagnose a problem."
+msgstr ""
+
+msgctxt "#30900"
+msgid "Restore from a backup"
+msgstr ""
+
+msgctxt "#30901"
+msgid "Replace the main backup"
+msgstr ""
+
+msgctxt "#30902"
+msgid "Backup name"
+msgstr ""
+
+msgctxt "#30903"
+msgid "Name of the backup linked to this device, such as “Living room Shield”. The main device can rename it."
+msgstr ""
+
+msgctxt "#30904"
+msgid "Rename this backup"
+msgstr ""
+
+msgctxt "#30905"
+msgid "Change the name shown for this backup in your alkoPaste account. Its contents, backup date and code are kept."
+msgstr ""
+
+msgctxt "#30906"
+msgid "If you do not have an API key yet, create one in your account on the alkoPaste website. Enter your key under [B]Tools → My Services → ALKOPASTE[/B]."
+msgstr ""
+
+msgctxt "#30800"
+msgid "IMAX Files Filter"
+msgstr ""
+
+msgctxt "#30801"
+msgid "Files tagged IMAX or IMAX Enhanced are included by default. You can exclude them or prefer them for autoplay."
+msgstr ""
+
+msgctxt "#30802"
+msgid "Sort to Top"
+msgstr ""
+
+msgctxt "#30803"
+msgid "Tick the formats to prioritise. With two or more formats, choose their positions and save the order. Untick every format to turn this priority off. Excluded formats stay out of filtered results."
+msgstr ""
+
+msgctxt "#30804"
+msgid "Save order"
+msgstr ""
+
+msgctxt "#30805"
+msgid "New position for %s"
+msgstr ""
+
+msgctxt "#30806"
+msgid "Sort to Top — select formats"
+msgstr ""
+
+msgctxt "#30807"
+msgid "Change selected formats"
+msgstr ""
+
+msgctxt "#30808"
+msgid "%s (excluded from results)"
+msgstr ""
+
+msgctxt "#33041"
+msgid "Prefer Fanart.tv (selected language, then English)"
+msgstr "Prefer Fanart.tv (selected language, then English)"
+
+msgctxt "#33042"
+msgid "When Fanart.tv is preferred, select its artwork regardless of language, with TMDb as fallback."
+msgstr "When Fanart.tv is preferred, select its posters and landscapes in the configured language, then English. If neither is available, fall back to TMDb instead of choosing an unrelated language. Matching season artwork stays first. Neutral background fanarts remain unchanged."
+
+msgctxt "#30907"
+msgid "Delete all customized artwork"
+msgstr ""
+
+msgctxt "#30908"
+msgid "Permanently erase your manually selected posters, fanarts, clearlogos and landscapes, after confirmation. Ordinary cache cleaning never deletes these choices."
+msgstr ""
+
+msgctxt "#30909"
+msgid "Customized artwork (permanent personal data)"
+msgstr ""

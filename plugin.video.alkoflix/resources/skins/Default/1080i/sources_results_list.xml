@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<!-- Background -->
+		<control type="group">
+			<animation effect="zoom" start="0" end="100" time="200" center="auto" tween="quadratic" easing="out">WindowOpen</animation>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>black.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>$INFO[Window.Property(alkoskins.fanart)]</texture>
+				<animation effect="fade" start="0" end="25" time="0" tween="sine">WindowOpen</animation>
+				<visible>!String.StartsWith(Window.Property(alkoskins.window_style),infolist)</visible>
+			</control>
+			<control type="image">
+				<left>0</left>
+				<top>0</top>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>modern_scrim.png</texture>
+				<visible>String.StartsWith(Window.Property(alkoskins.window_style),widelist)</visible>
+			</control>
+		</control>
+		<!-- alkoFlix Logo and Total Results -->
+		<control type="group">
+			<animation effect="fade" start="0" end="100" delay="400" time="500">WindowOpen</animation>
+			<control type="image">
+				<left>35</left>
+				<top>20</top>
+				<width>60</width>
+				<height>60</height>
+				<aspectratio aligny="top">keep</aspectratio>
+				<texture>$INFO[Window.Property(alkoskins.icon)]</texture>
+			</control>
+			<control type="label">
+				<left>100</left>
+				<top>30</top>
+				<width max="710">auto</width> <!-- <width max="355">auto</width> -->
+				<height>40</height>
+				<font>font10</font>
+				<textcolor>FFFFFFFF</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<label>[UPPERCASE]$INFO[Window.Property(alkoskins.scrape_time),[B],[/B]] Secondes[CR]$INFO[Window.Property(alkoskins.total_results),[B],[/B]] Resultats $INFO[Window.Property(alkoskins.filters_ignored)][/UPPERCASE]</label>
+			</control>
+		</control>
+		<!-- List -->
+		<control type="group">
+			<visible>String.StartsWith(Window.Property(alkoskins.window_style),list)</visible>
+			<control type="group">
+				<animation type="WindowOpen" reversible="false">
+					<effect type="fade" start="0" end="100" time="250" tween="sine" delay="350" easing="in" />
+					<effect type="slide" start="500" end="0" time="250" center="auto" delay="350" tween="quadratic" easing="out" />
+				</animation>
+					<control type="image">
+							<left>1252</left>
+							<top>92</top>
+							<width>642</width>
+							<height>956</height>
+							<texture>modern_list_poster_frame.png</texture>
+						</control>
+						<control type="image">
+							<left>1282</left>
+							<top>132</top>
+							<width>582</width>
+							<height>876</height>
+							<aspectratio aligny="center">keep</aspectratio>
+							<texture background="true">$INFO[Window.Property(alkoskins.poster)]</texture>
+						</control>
+							<control type="image">
+								<left>1282</left>
+								<top>132</top>
+								<width>582</width>
+								<height>876</height>
+								<texture>modern_list_poster_corners.png</texture>
+							</control>
+			</control>
+			<control type="group">
+				<animation type="WindowOpen" reversible="false">
+					<effect type="fade" start="0" end="100" time="400" tween="sine" delay="200" easing="in" />
+					<effect type="slide" start="-1300" end="0" time="400" center="auto" tween="quadratic" delay="200" easing="out" />
+				</animation>
+				<control type="fixedlist" id="2000">
+					<pagecontrol>2060</pagecontrol>
+					<left>35</left>
+					<top>85</top>
+					<width>1180</width>
+					<height>960</height>
+					<onup>2000</onup>
+					<ondown>2000</ondown>
+					<onright>2060</onright>
+					<scrolltime tween="sine">350</scrolltime>
+					<orientation>Vertical</orientation>
+					<focusposition>3</focusposition>
+					<movement>4</movement>
+					<itemlayout condition="String.IsEqual(Window.Property(alkoskins.window_style),list default)" height="130" width="1180">
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture>modern_source_row.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    
+    <control type="image"><left>12</left><top>16</top><width>150</width><height>100</height><texture colordiffuse="A0465360">modern_quality_badge.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>23</top><width>134</width><height>42</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>70</top><width>134</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality_sub)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>172</left><top>51</top><width>58</width><height>34</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.count)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>250</left><top>28</top><width>665</width><height>38</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.name)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>248</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_badge_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>300</left><top>78</top><width>70</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_type)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>300</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>336</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.cache_status_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.cache_status_icon))</visible></control>
+    <control type="label"><left>390</left><top>78</top><width>112</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_site)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>390</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_site_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>520</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_info.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>574</left><top>78</top><width>340</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>$INFO[ListItem.Property(alkoskins.extra_info)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>925</left><top>78</top><width>130</width><height>30</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.size_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+					<control type="label"><left>925</left><top>36</top><width>130</width><height>32</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.language_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.language_label))</visible></control>
+    <control type="image"><left>1060</left><top>42</top><width>52</width><height>52</height><texture colordiffuse="A0465360">modern_play_circle_outline.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>240</left><top>46</top><width>840</width><height>44</height><font>font14</font><textcolor>FFf4f4f8</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.start_full_scrape)]</label><visible>!String.IsEmpty(ListItem.Property(alkoskins.perform_full_search))</visible></control>
+</itemlayout>
+					<focusedlayout condition="String.IsEqual(Window.Property(alkoskins.window_style),list default)" height="130" width="1180">
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture>modern_source_row.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.highlight)]">modern_source_row_focus.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>12</left><top>16</top><width>150</width><height>100</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.quality_highlight)]">modern_quality_badge_focus.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>23</top><width>134</width><height>42</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>70</top><width>134</width><height>30</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality_sub)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>172</left><top>51</top><width>58</width><height>34</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.count)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>250</left><top>28</top><width>665</width><height>38</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.name)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>248</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_badge_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>300</left><top>78</top><width>70</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_type)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>300</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>336</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.cache_status_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.cache_status_icon))</visible></control>
+    <control type="label"><left>390</left><top>78</top><width>112</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_site)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>390</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_site_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>520</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_info.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>574</left><top>78</top><width>340</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>$INFO[ListItem.Property(alkoskins.extra_info)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>925</left><top>78</top><width>130</width><height>30</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.size_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+					<control type="label"><left>925</left><top>36</top><width>130</width><height>32</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.language_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.language_label))</visible></control>
+    <control type="image"><left>1060</left><top>42</top><width>52</width><height>52</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.highlight)]">modern_play_circle_outline.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>240</left><top>46</top><width>840</width><height>44</height><font>font14</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.start_full_scrape)]</label><visible>!String.IsEmpty(ListItem.Property(alkoskins.perform_full_search))</visible></control>
+</focusedlayout>
+					<itemlayout condition="String.IsEqual(Window.Property(alkoskins.window_style),list contrast default)" height="130" width="1180">
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture>modern_source_row.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    
+    <control type="image"><left>12</left><top>16</top><width>150</width><height>100</height><texture colordiffuse="A0465360">modern_quality_badge.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>23</top><width>134</width><height>42</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>70</top><width>134</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality_sub)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>172</left><top>51</top><width>58</width><height>34</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.count)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>250</left><top>28</top><width>665</width><height>38</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.name)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>248</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_badge_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>300</left><top>78</top><width>70</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_type)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>300</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>336</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.cache_status_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.cache_status_icon))</visible></control>
+    <control type="label"><left>390</left><top>78</top><width>112</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_site)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>390</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_site_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>520</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_info.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>574</left><top>78</top><width>340</width><height>30</height><font>font10</font><textcolor>FFcfd5df</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>$INFO[ListItem.Property(alkoskins.extra_info)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>925</left><top>78</top><width>130</width><height>30</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.size_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+					<control type="label"><left>925</left><top>36</top><width>130</width><height>32</height><font>font12</font><textcolor>FFf4f4f8</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.language_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.language_label))</visible></control>
+    <control type="image"><left>1060</left><top>42</top><width>52</width><height>52</height><texture colordiffuse="A0465360">modern_play_circle_outline.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>240</left><top>46</top><width>840</width><height>44</height><font>font14</font><textcolor>FFf4f4f8</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.start_full_scrape)]</label><visible>!String.IsEmpty(ListItem.Property(alkoskins.perform_full_search))</visible></control>
+</itemlayout>
+					<focusedlayout condition="String.IsEqual(Window.Property(alkoskins.window_style),list contrast default)" height="130" width="1180">
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture>modern_source_row.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>0</left><top>0</top><width>1140</width><height>130</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.highlight)]">modern_source_row_focus.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>12</left><top>16</top><width>150</width><height>100</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.quality_highlight)]">modern_quality_badge_focus.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>23</top><width>134</width><height>42</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>20</left><top>70</top><width>134</width><height>30</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>[B]$INFO[ListItem.Property(alkoskins.quality_sub)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>172</left><top>51</top><width>58</width><height>34</height><font>font12</font><textcolor>FFd8d8dc</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.count)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>250</left><top>28</top><width>665</width><height>38</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.name)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="image"><left>248</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_badge_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>300</left><top>78</top><width>70</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_type)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>300</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_type_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_type_icon))</visible></control>
+    <control type="image"><left>336</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.cache_status_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.cache_status_icon))</visible></control>
+    <control type="label"><left>390</left><top>78</top><width>112</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.source_site)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>390</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">$INFO[ListItem.Property(alkoskins.source_site_icon)]</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.source_site_icon))</visible></control>
+    <control type="image"><left>520</left><top>70</top><width>34</width><height>34</height><aspectratio>keep</aspectratio><texture colordiffuse="FFFFFFFF">selector_info.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>574</left><top>78</top><width>340</width><height>30</height><font>font10</font><textcolor>FFd8d8dc</textcolor><align>left</align><aligny>center</aligny><scroll>false</scroll><label>$INFO[ListItem.Property(alkoskins.extra_info)]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>925</left><top>78</top><width>130</width><height>30</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.size_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+					<control type="label"><left>925</left><top>36</top><width>130</width><height>32</height><font>font12</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny><scroll>false</scroll><label>[B]$INFO[ListItem.Property(alkoskins.language_label)][/B]</label><visible>String.IsEmpty(ListItem.Property(alkoskins.perform_full_search)) + String.IsEmpty(ListItem.Property(alkoskins.spacer)) + !String.IsEmpty(ListItem.Property(alkoskins.language_label))</visible></control>
+    <control type="image"><left>1060</left><top>42</top><width>52</width><height>52</height><texture colordiffuse="$INFO[ListItem.Property(alkoskins.highlight)]">modern_play_circle_outline.png</texture><visible>String.IsEmpty(ListItem.Property(alkoskins.spacer))</visible></control>
+    <control type="label"><left>240</left><top>46</top><width>840</width><height>44</height><font>font14</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>center</aligny><label>$INFO[ListItem.Property(alkoskins.start_full_scrape)]</label><visible>!String.IsEmpty(ListItem.Property(alkoskins.perform_full_search))</visible></control>
+</focusedlayout>
+				</control>
+				<control type="image">
+					<left>1110</left>
+					<top>515</top>
+					<width>120</width>
+					<height>120</height>
+					<align>center</align>
+					<aligny>center</aligny>
+					<aspectratio>keep</aspectratio>
+					<texture colordiffuse="$INFO[Container(2000).ListItem.Property(alkoskins.quality_highlight)]">$INFO[Container(2000).ListItem.Property(alkoskins.quality_icon)]</texture>
+					<visible>Control.HasFocus(2060)</visible>
+					<animation effect="slide" start="20,0" end="0,0" time="250">Visible</animation>
+				</control>
+				<control type="scrollbar" id="2060">
+					<top>100</top>
+					<left>1215</left>
+					<width>15</width>
+					<height>945</height>
+					<onleft>2000</onleft>
+					<onright>2000</onright>
+					<texturesliderbackground colordiffuse="00FFFFFF">white.png</texturesliderbackground>
+					<texturesliderbar colordiffuse="00FFFFFF">white.png</texturesliderbar>
+					<texturesliderbarfocus colordiffuse="$INFO[Container(2000).ListItem.Property(alkoskins.highlight)]">white.png</texturesliderbarfocus>
+					<showonepage>false</showonepage>
+					<orientation>vertical</orientation>
+					<visible>Control.IsVisible(2000)</visible>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>
+

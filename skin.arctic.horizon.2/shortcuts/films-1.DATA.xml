@@ -1,0 +1,66 @@
+<shortcuts>
+	<shortcut>
+		<defaultID />
+		<label>Les mieux notés</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fmost_voted.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=rated&amp;fav_type=movie&amp;name=Les+mieux+not%C3%A9s&amp;iconImage=most_voted.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Films du moment</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fannounce.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=date&amp;fav_type=movie&amp;name=Films+du+moment&amp;iconImage=announce.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Derniers ajouts</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2frecent.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=recent&amp;fav_type=movie&amp;name=Derniers+ajouts&amp;iconImage=recent.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Sagas de films</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fsets.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?name=Sagas+de+films&amp;iconImage=sets.png&amp;mode=build_movie_list&amp;action=tmdb_movies_curated_collections&amp;saga_type=movie&amp;fav_type=collection",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Tendances de la semaine</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ftrending.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=tmdb_trending&amp;fav_type=movie&amp;name=Tendances+de+la+semaine&amp;iconImage=trending.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Populaires</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fpopular.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=popular&amp;fav_type=movie&amp;name=Populaires&amp;iconImage=popular.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Films A-Z</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ffilm.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=az&amp;fav_type=movie&amp;name=Films+A-Z&amp;iconImage=film.png",return)</action>
+		</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Au hasard</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fshuffle.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=random&amp;fav_type=movie&amp;name=Au+hasard&amp;iconImage=shuffle.png",return)</action>
+		</shortcut>
+	</shortcuts>

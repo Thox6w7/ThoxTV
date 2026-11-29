@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+		<!-- Fond sombre moderne -->
+		<control type="image">
+			<left>0</left><top>0</top><width>1920</width><height>1080</height>
+			<texture background="true">$INFO[Window.Property(alkoskins.thumbviewer.fanart)]</texture>
+			<aspectratio>scale</aspectratio>
+			<animation type="WindowOpen" reversible="false"><effect type="fade" start="0" end="70" time="250" tween="sine" easing="in" /></animation>
+		</control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture>modern_scrim.png</texture></control>
+		<control type="image"><left>0</left><top>0</top><width>1920</width><height>1080</height><texture colordiffuse="D8000000">black.png</texture></control>
+
+		<!-- Conteneur principal -->
+		<control type="group">
+			<animation type="WindowOpen" reversible="false"><effect type="zoom" start="96" end="100" time="180" center="auto" tween="quadratic" easing="out" /></animation>
+			<centerleft>50%</centerleft>
+			<centertop>50%</centertop>
+			<width>1780</width>
+			<height>960</height>
+
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28">modern_info_panel_bg.png</texture></control>
+			<control type="image"><left>0</left><top>0</top><width>1780</width><height>960</height><texture border="28" colordiffuse="A0465360">modern_info_panel_outline.png</texture></control>
+			<control type="image"><left>0</left><top>104</top><width>1780</width><height>2</height><texture colordiffuse="80465360">white.png</texture></control>
+
+			<!-- En-tête -->
+			<control type="image"><left>30</left><top>22</top><width>62</width><height>62</height><aspectratio>keep</aspectratio><texture>$INFO[Window.Property(alkoskins.icon)]</texture></control>
+			<control type="label"><left>112</left><top>20</top><width>1180</width><height>34</height><font>font13</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny><label>[UPPERCASE][B]$INFO[Window.Property(alkoskins.thumbviewer.title)][/B][/UPPERCASE]</label></control>
+			<control type="label"><left>112</left><top>55</top><width>1180</width><height>30</height><font>font11</font><textcolor>FFB8BBC2</textcolor><aligny>center</aligny><label>$INFO[Window.Property(alkoskins.thumbviewer.subtitle)]</label></control>
+			<control type="label"><left>1410</left><top>28</top><width>300</width><height>46</height><font>font12</font><textcolor>FFB8BBC2</textcolor><align>right</align><aligny>center</aligny><label>Page $INFO[Window.Property(alkoskins.page_no)]</label></control>
+
+			<!-- Grille images -->
+			<control type="group">
+				<left>34</left><top>128</top><width>1712</width><height>790</height>
+				<control type="image"><left>0</left><top>0</top><width>1712</width><height>790</height><texture border="20">modern_info_card.png</texture></control>
+
+				<control type="panel" id="2000">
+					<pagecontrol>2060</pagecontrol>
+					<left>34</left><top>36</top><width>1644</width><height>690</height>
+					<onup>2000</onup>
+					<ondown>2000</ondown>
+					<onleft>2000</onleft>
+					<onright>2000</onright>
+					<scrolltime tween="sine">160</scrolltime>
+
+					<itemlayout width="274" height="342">
+						<control type="image"><left>8</left><top>4</top><width>246</width><height>286</height><texture border="14" colordiffuse="70465360">modern_quality_badge.png</texture></control>
+						<control type="image"><left>16</left><top>12</top><width>230</width><height>270</height><aspectratio>keep</aspectratio><texture background="true" fallback="people.png">$INFO[ListItem.Property(alkoskins.thumb)]</texture></control>
+						<control type="label"><left>0</left><top>294</top><width>262</width><height>34</height><font>font10</font><textcolor>FFE8E8EA</textcolor><align>center</align><aligny>top</aligny><label>$INFO[ListItem.Property(alkoskins.name)]</label></control>
+					</itemlayout>
+
+					<focusedlayout width="274" height="342">
+						<control type="group">
+							<animation effect="zoom" start="100" end="104" time="120" center="auto" tween="quadratic" easing="out">Focus</animation>
+							<control type="image"><left>2</left><top>0</top><width>258</width><height>302</height><texture border="14" colordiffuse="FF6EA8FE">modern_quality_badge_focus.png</texture></control>
+							<control type="image"><left>13</left><top>11</top><width>236</width><height>280</height><aspectratio>keep</aspectratio><texture background="true" fallback="people.png">$INFO[ListItem.Property(alkoskins.thumb)]</texture></control>
+							<control type="image"><left>9</left><top>7</top><width>244</width><height>5</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>9</left><top>290</top><width>244</width><height>5</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>9</left><top>7</top><width>5</width><height>288</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="image"><left>248</left><top>7</top><width>5</width><height>288</height><texture colordiffuse="FF6EA8FE">white.png</texture></control>
+							<control type="label"><left>0</left><top>306</top><width>262</width><height>34</height><font>font10</font><textcolor>FFFFFFFF</textcolor><align>center</align><aligny>top</aligny><label>$INFO[ListItem.Property(alkoskins.name)]</label></control>
+						</control>
+					</focusedlayout>
+				</control>
+
+				<!-- Info sélection -->
+				<control type="label"><left>34</left><top>738</top><width>1450</width><height>34</height><font>font11</font><textcolor>FFB8BBC2</textcolor><aligny>center</aligny><label>$INFO[Container(2000).ListItem.Property(alkoskins.name)]</label></control>
+
+				<control type="scrollbar" id="2060">
+					<top>38</top><left>1682</left><width>12</width><height>686</height>
+					<texturesliderbackground colordiffuse="30465360">white.png</texturesliderbackground>
+					<texturesliderbar colordiffuse="80465360">white.png</texturesliderbar>
+					<texturesliderbarfocus colordiffuse="FF6EA8FE">white.png</texturesliderbarfocus>
+					<showonepage>false</showonepage>
+					<orientation>vertical</orientation>
+					<visible>Control.IsVisible(2000)</visible>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>
