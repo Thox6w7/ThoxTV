@@ -5,9 +5,9 @@
     </requires>
     <extension point="xbmc.addon.repository" name="ThoxTV Repository">
         <dir minversion="21">
-            <info>https://RAW_BASE_URL/ThoxTV/zips/addons.xml</info>
-            <checksum>https://RAW_BASE_URL/ThoxTV/zips/addons.xml.md5</checksum>
-            <datadir zip="true">https://RAW_BASE_URL/ThoxTV/zips/</datadir>
+            <info>https://raw.githubusercontent.com/Thox6w7/ThoxTV/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Thox6w7/ThoxTV/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Thox6w7/ThoxTV/main/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
