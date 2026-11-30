@@ -149,7 +149,7 @@
                     </control>
                     <control type="image">
                         <aspectratio>scale</aspectratio>
-                        <fadetime>300</fadetime>
+                        <fadetime>0</fadetime>
                         <texture background="true">$INFO[Container(6).ListITem.Icon]</texture>
                     </control>
                     <control type="image">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
     <defaultcontrol>300</defaultcontrol>
-    <include>Action_Blur_Onload</include>
+
     <onload condition="Skin.HasSetting(Ratings.HideAll)">Skin.SetBool(TMDbHelper.DisableRatings)</onload>
     <onload condition="!Skin.HasSetting(Ratings.HideAll)">Skin.Reset(TMDbHelper.DisableRatings)</onload>
 
@@ -35,9 +35,7 @@
             <content><include>skinshortcuts-template-fullscreen-fallback</include></content>
         </include>
 
-
-        <include>Background_ExtraFanart</include>
-        <include>Background_Main</include>
+        <include content="Background_Main"><param name="plain_background">true</param></include>
 
         <!-- Fullscreen Widget -->
         <control type="group">
@@ -45,13 +43,13 @@
             <visible>$EXP[Exp_FullscreenWidgetStandard]</visible>
             <visible>!$EXP[Exp_InfoDialogs]</visible>
             <visible>!$EXP[Exp_RecommendationDialogs]</visible>
-            <animation effect="fade" start="0" end="100" time="400" reversible="false">Visible</animation>
-            <animation effect="fade" start="100" end="0" time="400" reversible="false">Hidden</animation>
+
+
             <include>Animation_Foreground_FadeInOut</include>
             <include>Background_NotVideo</include>
             <control type="group">
-                <animation condition="!Container(301).OnNext" effect="slide" start="0" end="-1920" delay="0" time="400" tween="quadratic" easing="out" reversible="false">Conditional</animation>
-                <animation condition="!Container(301).OnPrevious" effect="slide" start="0" end="1920" delay="0" time="400" tween="quadratic" easing="out" reversible="false">Conditional</animation>
+                <animation condition="!Container(301).OnNext" effect="slide" start="0" end="-1920" delay="0" time="0" tween="quadratic" easing="out" reversible="false">Conditional</animation>
+                <animation condition="!Container(301).OnPrevious" effect="slide" start="0" end="1920" delay="0" time="0" tween="quadratic" easing="out" reversible="false">Conditional</animation>
                 <control type="image">
                     <left>-1920</left>
                     <width>1920</width>
@@ -59,14 +57,14 @@
                     <texture background="true">$VAR[Image_FullscreenWidget_Artwork-1]</texture>
                     <aspectratio>scale</aspectratio>
                     <visible>Container(301).OnNext | Container(301).OnPrevious</visible>
-                    <animation effect="fade" start="100" end="0" delay="400" time="1" reversible="false">Hidden</animation>
+
                 </control>
                 <control type="image">
                     <width>1920</width>
                     <height>1080</height>
                     <texture background="true">$VAR[Image_FullscreenWidget_Artwork]</texture>
                     <aspectratio>scale</aspectratio>
-                    <fadetime>400</fadetime>
+                    <fadetime>0</fadetime>
                 </control>
                 <control type="image">
                     <left>1920</left>
@@ -75,7 +73,7 @@
                     <texture background="true">$VAR[Image_FullscreenWidget_Artwork+1]</texture>
                     <aspectratio>scale</aspectratio>
                     <visible>Container(301).OnNext | Container(301).OnPrevious</visible>
-                    <animation effect="fade" start="100" end="0" delay="400" time="1" reversible="false">Hidden</animation>
+
                 </control>
             </control>
             <control type="image">
@@ -86,17 +84,11 @@
         <!-- All Widgets Group -->
         <control type="group" id="320">
             <animation type="Conditional" condition="Control.IsVisible(330) | !String.IsEmpty(Window(Home).Property(330_FocusBounce))" reversible="false">
-                <effect type="slide" end="0,-30" time="60" tween="sine" />
-                <effect type="slide" end="0,30" time="180" tween="sine" delay="80" />
+                <effect type="slide" end="0,-30" time="0" tween="sine" />
+                <effect type="slide" end="0,30" time="0" tween="sine" delay="0" />
             </animation>
-            <animation type="WindowOpen" reversible="false" condition="Window.Previous(1114)">
-                <effect type="slide" start="320" end="0" time="400" delay="0" tween="cubic" easing="out" />
-                <effect type="fade" start="0" end="100" time="300" delay="0" tween="sine" easing="out"/>
-            </animation>
-            <animation type="WindowClose" reversible="false" condition="Window.Next(1114)">
-                <effect type="slide" start="0" end="320" time="300" delay="0" tween="cubic" easing="out" />
-                <effect type="fade" start="100" end="0" time="300" delay="0" tween="sine" easing="out"/>
-            </animation>
+
+
             <include>skinshortcuts-template-widgets</include>
         </control>
 
@@ -132,7 +124,7 @@
             <visible>!$EXP[Exp_RecommendationDialogs]</visible>
             <visible>[String.IsEqual(Window.Property(Slide.WidgetInfoStyle),Full) + !String.IsEmpty(Window.Property(Slide.WidgetContainer))] | [Integer.IsEqual(Window.Property(TMDBHelper.WidgetContainer),301) + !String.IsEqual(Container(300).ListItem.Property(widgetStyle),Fullscreen) + !String.IsEmpty(Container(300).ListItem.Property(widgetStyle))]</visible>
             <include>Furniture_Bottom</include>
-            <animation effect="fade" start="0" end="100" time="400" delay="200" reversible="false">Visible</animation>
+
         </include>
 
         <!-- Submenu -->
@@ -181,7 +173,7 @@
             <onfocus>SetFocus(320)</onfocus>
             <onclick>SetFocus(320)</onclick>
             <visible allowhiddenfocus="true">Control.HasFocus(330)</visible>
-            <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
         </control>
 
         <include content="Object_Options_Menu">

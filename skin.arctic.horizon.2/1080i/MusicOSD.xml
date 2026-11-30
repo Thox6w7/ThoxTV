@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
     <defaultcontrol always="true">6100</defaultcontrol>
-    <animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
-    <animation effect="fade" end="0" start="100" time="300">WindowClose</animation>
+
+
     <onunload>ClearProperty(OSDArtistDetails,Home)</onunload>
     <onunload>CancelAlarm(osd_timeout,true)</onunload>
     <controls>
@@ -10,8 +10,8 @@
         <control type="group" id="6002">
 
             <visible allowhiddenfocus="true">!Window.IsVisible(1142)</visible>
-            <animation effect="fade" start="0" end="100" time="300" delay="200">Visible</animation>
-            <animation effect="fade" end="0" start="100" time="150">Hidden</animation>
+
+
 
             <!-- Left Side Buttons -->
             <control type="grouplist" id="6000">
@@ -131,9 +131,7 @@
                 <visible>!String.IsEmpty(Window(Home).Property(OSDArtistDetails))</visible>
                 <visible>!Window.IsVisible(1142)</visible>
                 <visible>!Window.IsVisible(script-cu-lrclyrics-main.xml)</visible>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="600" delay="200" />
-                </animation>
+
                 <left>620</left>
                 <height>580</height>
                 <top>view_top</top>

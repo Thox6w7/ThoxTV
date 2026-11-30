@@ -17,10 +17,10 @@
     <!-- Main Group for DialogInfo -->
     <include name="DialogInfo_SlideGroup">
         <control type="group">
-            <animation effect="slide" start="0" end="100" time="400" tween="cubic" easing="out" reversible="false" condition="[ControlGroup(4000).HasFocus() | [Control.HasFocus(7002) + Skin.HasSetting(DialogInfo.FocusButtons)]]">Conditional</animation>
-            <animation effect="slide" end="0" start="100" time="400" tween="cubic" easing="out" reversible="false" condition="![ControlGroup(4000).HasFocus() | [Control.HasFocus(7002) + Skin.HasSetting(DialogInfo.FocusButtons)]]">Conditional</animation>
-            <animation effect="slide" start="0" end="-540" time="400" tween="cubic" easing="out" reversible="false" condition="[Control.HasFocus(9801) | Control.HasFocus(9802)]">Conditional</animation>
-            <animation effect="slide" end="0" start="-540" time="400" tween="cubic" easing="out" reversible="false" condition="![Control.HasFocus(9801) | Control.HasFocus(9802)]">Conditional</animation>
+            <animation effect="slide" start="0" end="100" time="0" tween="cubic" easing="out" reversible="false" condition="[ControlGroup(4000).HasFocus() | [Control.HasFocus(7002) + Skin.HasSetting(DialogInfo.FocusButtons)]]">Conditional</animation>
+            <animation effect="slide" end="0" start="100" time="0" tween="cubic" easing="out" reversible="false" condition="![ControlGroup(4000).HasFocus() | [Control.HasFocus(7002) + Skin.HasSetting(DialogInfo.FocusButtons)]]">Conditional</animation>
+            <animation effect="slide" start="0" end="-540" time="0" tween="cubic" easing="out" reversible="false" condition="[Control.HasFocus(9801) | Control.HasFocus(9802)]">Conditional</animation>
+            <animation effect="slide" end="0" start="-540" time="0" tween="cubic" easing="out" reversible="false" condition="![Control.HasFocus(9801) | Control.HasFocus(9802)]">Conditional</animation>
             <nested />
         </control>
     </include>
@@ -75,10 +75,10 @@
             <width>60</width>
             <left>view_pad</left>
             <visible allowhiddenfocus="true">ControlGroup(4000).HasFocus()</visible>
-            <animation effect="fade" reversible="false" start="0" end="100" time="400" delay="200">Visible</animation>
-            <animation effect="fade" reversible="false" start="100" end="0" time="200" delay="0">Hidden</animation>
-            <animation effect="fade" reversible="false" start="0" end="100" time="400" delay="600">WindowOpen</animation>
-            <animation effect="fade" reversible="false" start="100" end="0" time="100" delay="0">WindowClose</animation>
+
+
+
+
             <onleft condition="!Integer.IsEqual(Container(7003).NumItems,0)">SetFocus(7003)</onleft>
             <onleft condition="!Skin.HasSetting(DialogInfo.FocusButtons) + Integer.IsEqual(Container(7003).NumItems,0)">5000</onleft>
             <onright condition="!Skin.HasSetting(DialogInfo.FocusButtons)">5000</onright>
@@ -156,8 +156,8 @@
         <control type="group">
             <visible>!ControlGroup(6000).HasFocus()</visible>
             <visible>!Window.IsActive(script-tmdbhelper-recommendations.xml)</visible>
-            <animation effect="fade" start="0" end="100" delay="400" time="400">Visible</animation>
-            <animation effect="fade" start="100" end="0" delay="0" time="400">Hidden</animation>
+
+
             <include>Furniture_Bottom</include>
             <include content="DialogInfo_MouseNavArrow">
                 <visible>$PARAM[arrow_visible]</visible>
@@ -409,9 +409,7 @@
                 <left>-80</left>
                 <right>-600</right>
                 <visible>Container(9801).IsUpdating</visible>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400" delay="600"/>
-                </animation>
+
                 <include content="Object_BusySpinner">
                     <param name="colordiffuse">main_fg</param>
                 </include>
@@ -428,7 +426,7 @@
                 <top>220</top>
                 <bottom>-40</bottom>
                 <visible>!Container.IsUpdating(9801) + [Container(9801).ListItem.IsFolder | !String.IsEmpty(Container(9801).ListItem.Property(folderpath))]</visible>
-                <animation effect="fade" start="100" end="20" delay="600" time="200" condition="Container(9802).IsUpdating">Conditional</animation>
+                <animation effect="fade" start="100" end="20" delay="0" time="0" condition="Container(9802).IsUpdating">Conditional</animation>
                 <focusposition>1</focusposition>
                 <movement>1</movement>
                 <onclick>Dialog.Close(12003)</onclick>
@@ -444,9 +442,7 @@
                 <top>200</top>
                 <visible>!Container(9801).IsUpdating</visible>
                 <visible>Container(9802).IsUpdating</visible>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400" delay="600"/>
-                </animation>
+
                 <include content="Object_BusySpinner">
                     <param name="colordiffuse">main_fg</param>
                 </include>
@@ -665,7 +661,7 @@
             </control>
             <control type="wraplist" id="7003">
                 <orientation>vertical</orientation>
-                <scrolltime tween="quadratic">400</scrolltime>
+                <scrolltime tween="quadratic">1</scrolltime>
                 <onright condition="!Skin.HasSetting(DialogInfo.FocusButtons)">5000</onright>
                 <onright condition="Skin.HasSetting(DialogInfo.FocusButtons)">4000</onright>
                 <onleft>4000</onleft>
@@ -787,8 +783,8 @@
         <control type="grouplist" id="6000">
             <nested />
             <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                <effect type="slide" end="0,-20" time="60" tween="sine" />
-                <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                <effect type="slide" end="0,-20" time="0" tween="sine" />
+                <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
             </animation>
             <orientation>vertical</orientation>
             <control type="group" id="6100">
@@ -955,7 +951,7 @@
                 <onfocus>SetFocus(6000)</onfocus>
                 <onclick>SetFocus(6000)</onclick>
                 <visible allowhiddenfocus="true">Control.HasFocus(330)</visible>
-                <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
             </control>
         </control>
     </include>
@@ -971,7 +967,7 @@
             <right>grid_x04</right>
             <align>right</align>
             <visible>ControlGroup(9000).HasFocus()</visible>
-            <animation effect="fade" start="0" end="100" time="300" delay="100">Visible</animation>
+
             <control type="image">
                 <width>56</width>
                 <height>56</height>
@@ -1009,8 +1005,8 @@
                     <aspectratio>keep</aspectratio>
                     <bordersize>40</bordersize>
                     <animation effect="rotate" condition="true" start="0" end="180" center="auto">Conditional</animation>
-                    <!-- <animation effect="rotate" condition="$PARAM[discart_spin]" start="0" end="360" loop="true" time="50000" center="auto">Conditional</animation> -->
-                    <fadetime>300</fadetime>
+                    <!--  -->
+                    <fadetime>0</fadetime>
                 </control>
             </control>
         </definition>

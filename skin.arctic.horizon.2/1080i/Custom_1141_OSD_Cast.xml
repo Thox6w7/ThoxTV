@@ -129,7 +129,7 @@
                     <ondown>SetFocus(6530)</ondown>
                     <left>-40</left>
                     <width>1190</width>
-                    <animation effect="fade" start="100" end="20" time="200" delay="0" condition="Container(6539).IsUpdating">Conditional</animation>
+                    <animation effect="fade" start="100" end="20" time="0" delay="0" condition="Container(6539).IsUpdating">Conditional</animation>
                     <visible>!String.IsEmpty(Window.Property(CastMemberList))</visible>
                     <onclick>SetProperty(OSDExtendedInfo,1,Home)</onclick>
                     <onclick condition="!Player.Paused + !Skin.HasSetting(OSD.DisablePauseOnInfo)">Pause</onclick>

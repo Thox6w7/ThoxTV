@@ -190,7 +190,7 @@
     </default>
 
     <default type="grouplist">
-        <scrolltime tween="quadratic">400</scrolltime>
+        <scrolltime tween="quadratic">1</scrolltime>
         <usecontrolcoords>true</usecontrolcoords>
         <itemgap>0</itemgap>
     </default>

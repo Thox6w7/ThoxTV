@@ -118,7 +118,7 @@
 
             <control type="group">
                 <visible>$EXP[Exp_ShowBigPosterInfo]</visible>
-                <animation effect="fade" start="0" end="100" time="400" delay="400" reversible="false">Visible</animation>
+
                 <top>view_top</top>
                 <width>info_panel_w</width>
                 <left>635</left>
@@ -142,9 +142,7 @@
             <include>Animation_View_Switch</include>
             <control type="group">
                 <visible>Control.IsVisible($PARAM[id])</visible>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="0" delay="50" tween="sine" easing="out"/>
-                </animation>
+
                 <include content="$PARAM[include]">
                     <param name="id">$PARAM[id]</param>
                     <height>divider_bottom</height>

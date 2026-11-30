@@ -116,7 +116,7 @@
                             <top>fullscreenwidget_buttongroup_t</top>
                             <height>fullscreenwidget_buttongroup_h</height>
                             <visible>!Integer.IsEqual(Container(301).NumItems,0) | Container(301).IsUpdating</visible>
-                            <animation effect="fade" start="0" end="100" time="400" delay="400" reversible="false" condition="Integer.IsEqual(Window.Property(TMDBHelper.WidgetContainer),301)">Conditional</animation>
+                            <animation effect="fade" start="0" end="100" time="0" delay="0" reversible="false" condition="Integer.IsEqual(Window.Property(TMDBHelper.WidgetContainer),301)">Conditional</animation>
                             <animation effect="fade" start="100" end="0" time="0" reversible="false" condition="!Integer.IsEqual(Window.Property(TMDBHelper.WidgetContainer),301)">Conditional</animation>
                             <include content="Info_Panel">
                                 <param name="plotheight" value="info_plot_h" />
@@ -144,9 +144,7 @@
                                 <control type="group" id="$PYTHON[int(mainmenuid) * 1000 + 502]">
                                     <height>120</height>
                                     <width>1840</width>
-                                    <animation type="Visible" reversible="false">
-                                        <effect type="fade" start="0" end="100" time="400" delay="600"/>
-                                    </animation>
+
                                     <include content="Object_BusySpinner">
                                         <param name="colordiffuse">main_fg</param>
                                         <param name="label">$LOCALIZE[31023]</param>
@@ -259,9 +257,6 @@
                                 <param name="target">$SKINSHORTCUTS[FullscreenWidgetTarget]</param>
                                 <param name="limit">$SKINSHORTCUTS[FullscreenWidgetAutoLimit]</param>
                                 <param name="content">$SKINSHORTCUTS[FullscreenWidgetPath]</param>
-                            </include>
-                            <include content="Defs_AutoScroll" condition="$SKINSHORTCUTS[isFullscreenAutoScroll]">
-                                <param name="condition" value="!Control.HasFocus(301) + !System.ScreenSaverActive + String.IsEmpty(Window(Home).Property(Widgets.BlockAutoscroll))" />
                             </include>
                             <onfocus>SetProperty(TMDbHelper.WidgetContainer,301,Home)</onfocus>
                             <onfocus>SetProperty(Slide.WidgetInfoStyle,Full,Home)</onfocus>
@@ -376,6 +371,8 @@
             <property name="widgetSortorder" tag="property" attribute="name|widgetSortorder" />
 
             <!-- Widget Limits -->
+            <property name="widgetLimit" tag="property" attribute="name|submenuVisibility" value="films">10</property>
+            <property name="widgetLimit" tag="property" attribute="name|submenuVisibility" value="series">10</property>
             <property name="widgetLimit" tag="property" attribute="name|widgetLimit" value="Auto">99999</property>
             <property name="widgetLimit" tag="property" attribute="name|widgetLimit" />
             <property name="isAutoLimit" tag="property" attribute="name|widgetLimit" value="Auto">true</property>
@@ -547,9 +544,6 @@
                         <param name="autolimit">$SKINSHORTCUTS[widgetAutoLimit]</param>
                         <param name="is_autolimit">$SKINSHORTCUTS[isAutoLimit]</param>
                         <param name="content">$INFO[Container($PYTHON[int(mainmenuid) * 1000 + 600 + int(id) - 1]).ListItem.FolderPath]</param>
-                    </include>
-                    <include content="Defs_AutoScroll" condition="$SKINSHORTCUTS[isAutoScroll] + !$SKINSHORTCUTS[isSubmenu]">
-                        <param name="condition" value="!Control.HasFocus($PYTHON[int(mainmenuid) * 1000 + 600 + int(id)]) + !System.ScreenSaverActive + String.IsEmpty(Window(Home).Property(Widgets.BlockAutoscroll))" />
                     </include>
                     <include content="Object_ContentItem" condition="Skin.HasSetting(Home.EnableShowMoreWidget) + $SKINSHORTCUTS[widgetShowMore] + !$SKINSHORTCUTS[isAutoLimit] + !$SKINSHORTCUTS[isSubmenu]">
                         <param name="label">$LOCALIZE[31253]...</param>
@@ -750,11 +744,8 @@
                 <ondown>SetFocus(300)</ondown>
                 <onback>SetFocus(300)</onback>
                 <orientation>horizontal</orientation>
-                <scrolltime tween="quadratic">400</scrolltime>
+                <scrolltime tween="quadratic">1</scrolltime>
                 <hitrect x="0" y="0" w="0" h="0" />
-                <include content="Defs_AutoScroll" condition="$SKINSHORTCUTS[isFullscreenAutoScroll]">
-                    <param name="condition" value="[Control.HasFocus(300) | Control.HasFocus(399)] + !System.ScreenSaverActive + String.IsEmpty(Window(Home).Property(Widgets.BlockAutoscroll))" />
-                </include>
                 <itemlayout width="1920" height="1080" />
                 <focusedlayout width="1920" height="1080" />
 

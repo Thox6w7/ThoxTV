@@ -333,18 +333,10 @@
                 <top>0</top>
                 <height>200</height>
                 <texture>common/dim-top-bezier.png</texture>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400"/>
-                </animation>
-                <animation type="Hidden" reversible="false">
-                    <effect type="fade" end="0" start="100" time="400"/>
-                </animation>
-                <animation type="WindowOpen" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400"/>
-                </animation>
-                <animation type="WindowClose" reversible="false">
-                    <effect type="fade" end="0" start="100" time="400"/>
-                </animation>
+
+
+
+
                 <visible>$PARAM[visible_top]</visible>
                 <visible>Container($PARAM[id]).HasPrevious | $PARAM[altvisible_top]</visible>
                 <nested />
@@ -353,18 +345,10 @@
                 <height>120</height>
                 <bottom>0</bottom>
                 <texture flipy="true">common/dim-top-bezier.png</texture>
-                <animation type="Visible" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400"/>
-                </animation>
-                <animation type="Hidden" reversible="false">
-                    <effect type="fade" end="0" start="100" time="400"/>
-                </animation>
-                <animation type="WindowOpen" reversible="false">
-                    <effect type="fade" start="0" end="100" time="400"/>
-                </animation>
-                <animation type="WindowClose" reversible="false">
-                    <effect type="fade" end="0" start="100" time="400"/>
-                </animation>
+
+
+
+
                 <visible>$PARAM[visible_bottom]</visible>
                 <visible>Container($PARAM[id]).HasNext | $PARAM[altvisible_bottom]</visible>
                 <nested />
@@ -457,13 +441,13 @@
                     <texture>$PARAM[icon]</texture>
                     <colordiffuse>$PARAM[colordiffuse]_70</colordiffuse>
                     <visible>![Container.Scrolling + $EXP[Exp_AlphabetTypes_Only]]</visible>
-                    <animation effect="fade" start="0" end="100" time="200" delay="1200" reversible="true">Visible</animation>
-                    <animation effect="fade" start="100" end="0" time="200" delay="400" reversible="true">Hidden</animation>
+
+
                 </control>
                 <include content="Object_Control" condition="$PARAM[hasspinner]">
                     <param name="control" value="group" />
                     <description>Busy animation</description>
-                    <animation effect="rotate" condition="$PARAM[spinspinner]" start="0" end="360" loop="true" time="1000" center="auto">Conditional</animation>
+
                     <control type="image">
                         <texture colordiffuse="$VAR[ColorHighlight]">dialog/loading-spinner.png</texture>
                         <aspectratio>keep</aspectratio>
@@ -471,14 +455,14 @@
                     <control type="image">
                         <texture colordiffuse="$VAR[ColorGradient]">dialog/loading-spinner.png</texture>
                         <aspectratio>keep</aspectratio>
-                        <animation effect="fade" condition="$PARAM[spinspinner]" start="0" end="100" pulse="true" time="1000">Conditional</animation>
+
                     </control>
                 </include>
 
                 <include content="Object_Control" condition="$PARAM[hasprogress]">
                     <param name="control" value="group" />
                     <description>Busy animation</description>
-                    <animation effect="rotate" condition="$PARAM[spinprogress]" start="0" end="360" loop="true" time="2000" center="auto">Conditional</animation>
+
                     <control type="image">
                         <texture colordiffuse="$VAR[ColorHighlight]">$INFO[$PARAM[progress],progress/circle/p,.png]</texture>
                         <aspectratio align="center" aligny="center">keep</aspectratio>
@@ -526,7 +510,7 @@
                 <include content="Object_Control">
                     <param name="control">image</param>
                     <aspectratio scalediffuse="false">$PARAM[aspectratio]</aspectratio>
-                    <fadetime>$PARAM[fadetime]</fadetime>
+                    <fadetime>0</fadetime>
                     <texture diffuse="$PARAM[diffuse]">$PARAM[icon]</texture>
                     <visible>$PARAM[icon_visible]</visible>
                 </include>
@@ -699,7 +683,7 @@
             <centerleft>50%</centerleft>
             <width>600</width>
             <visible>Weather.IsFetched</visible>
-            <animation effect="fade" reversible="false" start="0" end="100" time="300" delay="0">Visible</animation>
+
             <control type="grouplist">
                 <orientation>horizontal</orientation>
                 <align>center</align>
@@ -767,8 +751,8 @@
                     <bordersize>$PARAM[bordersize]</bordersize>
                     <texture colordiffuse="dialog_fg_70" flipy="$PARAM[flipy]">$PARAM[icon]</texture>
                     <visible>![Container.Scrolling + $EXP[Exp_AlphabetTypes_Only]]</visible>
-                    <animation effect="fade" start="0" end="100" time="200" delay="1200" reversible="true">Visible</animation>
-                    <animation effect="fade" start="100" end="0" time="200" delay="400" reversible="true">Hidden</animation>
+
+
                 </include>
                 <include content="Object_Control" condition="![$PARAM[profileimage]]">
                     <param name="control" value="label" />
@@ -778,8 +762,8 @@
                     <aligny>center</aligny>
                     <font>font_main_black</font>
                     <visible>Container.Scrolling + $EXP[Exp_AlphabetTypes_Only]</visible>
-                    <animation effect="fade" start="0" end="100" time="200" delay="400" reversible="true">Visible</animation>
-                    <animation effect="fade" start="100" end="0" time="200" delay="1200" reversible="true">Hidden</animation>
+
+
                 </include>
                 <include content="Object_Control" condition="$PARAM[profileimage]">
                     <param name="control" value="image" />
@@ -1426,7 +1410,7 @@
                 <centertop>50%</centertop>
                 <height>160</height>
                 <orientation>horizontal</orientation>
-                <scrolltime tween="quadratic">400</scrolltime>
+                <scrolltime tween="quadratic">1</scrolltime>
                 <itemlayout height="160" width="100">
                     <control type="group">
                         <left>40</left>
@@ -1560,7 +1544,7 @@
                 <height>120</height>
                 <focusposition>1</focusposition>
                 <orientation>horizontal</orientation>
-                <scrolltime tween="quadratic">400</scrolltime>
+                <scrolltime tween="quadratic">1</scrolltime>
                 <itemlayout height="120" width="$PARAM[itemlayout_w]">
                     <control type="group">
                         <left>$PARAM[offset_x]</left>
@@ -2093,7 +2077,7 @@
                 <texture background="true" diffuse="$PARAM[diffuse]">$PARAM[icon]</texture>
                 <aspectratio scalediffuse="false">$PARAM[icon_default_aspectratio]</aspectratio>
                 <bordersize>$PARAM[icon_default_bordersize]</bordersize>
-                <fadetime>$PARAM[fadetime]</fadetime>
+                <fadetime>0</fadetime>
                 <visible>![$PARAM[is_keep]]</visible>
                 <visible>!$PARAM[is_genre]</visible>
                 <visible>!$PARAM[is_other]</visible>
@@ -2102,7 +2086,7 @@
                 <texture background="true">$PARAM[icon_keep]</texture>
                 <aspectratio scalediffuse="true">keep</aspectratio>
                 <bordersize>$PARAM[icon_keep_bordersize]</bordersize>
-                <fadetime>$PARAM[fadetime]</fadetime>
+                <fadetime>0</fadetime>
                 <visible>$PARAM[is_keep]</visible>
                 <visible>!$PARAM[is_genre]</visible>
                 <visible>!$PARAM[is_other]</visible>
@@ -2113,7 +2097,7 @@
                 </include>
                 <colordiffuse>main_fg_90</colordiffuse>
                 <texture background="true" diffuse="$PARAM[diffuse]" fallback="$PARAM[icon_genre_fallback]">$PARAM[icon_genre]</texture>
-                <fadetime>$PARAM[fadetime]</fadetime>
+                <fadetime>0</fadetime>
                 <aspectratio scalediffuse="false">keep</aspectratio>
                 <visible>$PARAM[is_genre]</visible>
                 <bordersize>$PARAM[icon_genre_bordersize]</bordersize>
@@ -2124,7 +2108,7 @@
                 </include>
                 <colordiffuse>main_fg_90</colordiffuse>
                 <texture background="true" diffuse="$PARAM[diffuse]" fallback="$PARAM[icon_other_fallback]">$PARAM[icon_other]</texture>
-                <fadetime>$PARAM[fadetime]</fadetime>
+                <fadetime>0</fadetime>
                 <aspectratio scalediffuse="false">keep</aspectratio>
                 <visible>$PARAM[is_other]</visible>
                 <bordersize>$PARAM[icon_other_bordersize]</bordersize>

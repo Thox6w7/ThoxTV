@@ -12,19 +12,19 @@
         <control type="multiimage">
             <aspectratio>scale</aspectratio>
             <randomize>true</randomize>
-            <fadetime>600</fadetime>
+            <fadetime>0</fadetime>
             <loop>true</loop>
             <imagepath background="true">$VAR[Image_ArtistFanartVis]</imagepath>
             <animation effect="fade" start="100" end="65" condition="Visualisation.Enabled">Conditional</animation>
-            <animation effect="zoom" start="110" end="130" center="auto" time="10000" tween="sine" easing="inout" pulse="true" condition="Skin.HasSetting(Visualisation.AnimateSlideshow)">Conditional</animation>
-            <animation effect="slide" start="-30,-30" end="30,30" time="6000" tween="sine" easing="inout" pulse="true" condition="Skin.HasSetting(Visualisation.AnimateSlideshow)">Conditional</animation>
+
+
             <visible>!Skin.HasSetting(Visualisation.HideSlideshow)</visible>
         </control>
 
         <control type="multiimage">
             <randomize>true</randomize>
             <timeperimage>4000</timeperimage>
-            <fadetime>4000</fadetime>
+            <fadetime>0</fadetime>
             <pauseatend>0</pauseatend>
             <loop>true</loop>
             <imagepath background="true">special://skin/extras/backgrounds/music_colors</imagepath>
@@ -36,8 +36,8 @@
             <top>-70</top>
             <visible>Skin.HasSetting(Visualisation.EnableScrollingText)</visible>
             <visible>!Window.IsVisible(script-cu-lrclyrics-main.xml)</visible>
-            <animation effect="fade" time="600" delay="600">Visible</animation>
-            <animation effect="fade" time="600">Hidden</animation>
+
+
             <control type="label">
                 <description>Now Playing</description>
                 <left>0</left>

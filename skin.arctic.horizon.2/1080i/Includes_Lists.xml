@@ -141,7 +141,7 @@
         <definition>
             <control type="epggrid" id="$PARAM[id]">
                 <nested />
-                <scrolltime tween="quadratic">300</scrolltime>
+                <scrolltime tween="quadratic">1</scrolltime>
                 <timeblocks>28</timeblocks>
                 <rulerunit>6</rulerunit>
                 <rulerlayout height="grid_x08" width="480">
@@ -212,7 +212,7 @@
                 <focusedlayout width="514.28" height="760">
                     <control type="image">
                         <visible>$EXP[Exp_ShowBigPosterInfo]</visible>
-                        <animation effect="fade" start="0" end="100" time="400" delay="400" reversible="false">Visible</animation>
+
                         <texture colordiffuse="panel_bg">$VAR[Image_SimpleBackground]</texture>
                         <left>-1000</left>
                         <right>-2000</right>
@@ -225,13 +225,10 @@
                         <control type="group">
                             <height>info_poster_h</height>
                             <width>info_poster_w</width>
-                            <animation condition="Container($PARAM[id]).OnNext" effect="zoom" start="45.71368,47.0588" end="100" delay="0" time="350" tween="sine" easing="out" center="475,340" reversible="false">Focus</animation>
-                            <animation condition="Container($PARAM[id]).OnNext" effect="zoom" start="100" end="45.71368,47.0588" delay="0" time="250" tween="sine" easing="out" center="0,340" reversible="false">UnFocus</animation>
-                            <animation condition="Container($PARAM[id]).OnPrevious" effect="zoom" start="45.71368,47.0588" end="100" delay="0" time="350" tween="sine" easing="out" center="0,340" reversible="false">Focus</animation>
-                            <animation condition="Container($PARAM[id]).OnPrevious" type="UnFocus" reversible="false">
-                                <effect type="zoom" start="100" end="45.71368,47.0588" delay="0" time="250" tween="sine" easing="out" center="0,340" />
-                                <effect type="slide" start="-257.14" end="0" delay="0" time="250" tween="sine" easing="out" center="0,340" />
-                            </animation>
+
+
+
+
                             <include content="Layout_Poster">
                                 <param name="item_h">info_poster_h</param>
                                 <param name="item_w">info_poster_w</param>
@@ -239,8 +236,8 @@
                                 <param name="diffuse">diffuse/poster_w475_h680.png</param>
                             </include>
                             <control type="group">
-                                <animation effect="zoom" start="0,0,info_poster_w,info_poster_h" end="100" time="250">Focus</animation>
-                                <animation effect="zoom" end="0,0,info_poster_w,info_poster_h" start="100" time="250">UnFocus</animation>
+
+
                                 <height>view_poster_item_h</height>
                                 <bottom>0</bottom>
                                 <right>50</right>
@@ -841,7 +838,7 @@
                 <nested />
                 <orientation>$PARAM[orientation]</orientation>
                 <preloaditems>$PARAM[preloaditems]</preloaditems>
-                <scrolltime tween="$PARAM[tween]">$PARAM[scrolltime]</scrolltime>
+                <scrolltime tween="$PARAM[tween]">1</scrolltime>
                 <itemlayout width="$PARAM[itemlayout_w]" height="$PARAM[itemlayout_h]">
                     <control type="group">
                         <left>$PARAM[offset_x]</left>

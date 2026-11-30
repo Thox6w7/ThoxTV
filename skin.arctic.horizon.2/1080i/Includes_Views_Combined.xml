@@ -77,13 +77,13 @@
             <visible>Control.IsVisible($PARAM[id]2)</visible>
             <onback>SetFocus($PARAM[id]2)</onback>
             <onfocus>SetProperty(TMDbHelper.WidgetContainer,$PARAM[id]3)</onfocus>
-            <animation effect="fade" start="100" end="10" time="200" delay="400" condition="Container($PARAM[id]3).IsUpdating">Conditional</animation>
+            <animation effect="fade" start="100" end="10" time="0" delay="0" condition="Container($PARAM[id]3).IsUpdating">Conditional</animation>
         </include>
         <control type="group">
             <height>divider_bottom</height>
             <bottom>120</bottom>
             <visible>Container($PARAM[id]3).IsUpdating</visible>
-            <animation effect="fade" reversible="false" start="0" end="100" time="200" delay="600">Visible</animation>
+
             <include content="Object_BusySpinner">
                 <param name="colordiffuse" value="main_fg" />
                 <param name="label" value="$LOCALIZE[31023]" />
@@ -195,7 +195,7 @@
             <visible>![String.IsEqual(Container(552).ListItem.DBType,album) | String.IsEmpty(Container(552).ListItem.DBType)]</visible>
             <onback>SetFocus(552)</onback>
             <onfocus>SetProperty(TMDbHelper.WidgetContainer,553)</onfocus>
-            <animation effect="fade" start="100" end="10" time="200" delay="400" condition="Container(553).IsUpdating">Conditional</animation>
+            <animation effect="fade" start="100" end="10" time="0" delay="0" condition="Container(553).IsUpdating">Conditional</animation>
         </include>
         <include content="List_PlayList">
             <param name="id">554</param>
@@ -219,7 +219,7 @@
             <visible>String.IsEqual(Container(552).ListItem.DBType,album) | String.IsEmpty(Container(552).ListItem.DBType)</visible>
             <onback>SetFocus(552)</onback>
             <onfocus>SetProperty(TMDbHelper.WidgetContainer,554)</onfocus>
-            <animation effect="fade" start="100" end="10" time="200" delay="400" condition="Container(554).IsUpdating">Conditional</animation>
+            <animation effect="fade" start="100" end="10" time="0" delay="0" condition="Container(554).IsUpdating">Conditional</animation>
         </include>
     </include>
 </includes>

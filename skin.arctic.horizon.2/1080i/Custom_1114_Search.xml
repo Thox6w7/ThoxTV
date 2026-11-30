@@ -13,14 +13,8 @@
         <control type="group">
             <include condition="!Window.Previous(Home)">Animation_WindowTransition_FadeInOut</include>
             <control type="group">
-                <animation type="WindowOpen" reversible="false" condition="Window.Previous(Home) | Window.Previous(1120)">
-                    <effect type="fade" start="0" end="100" time="300" delay="0" tween="sine" easing="out"/>
-                    <effect type="slide" start="-320" end="0" time="400" delay="0" tween="cubic" easing="out" />
-                </animation>
-                <animation type="WindowClose" reversible="false" condition="Window.Next(Home) | Window.Next(1120)">
-                    <effect type="fade" start="100" end="0" time="300" delay="0" tween="sine" easing="out" />
-                    <effect type="slide" start="0" end="-320" time="300" delay="0" tween="cubic" easing="out" />
-                </animation>
+
+
                 <control type="grouplist" id="6000">
                     <onup>9099</onup>
                     <ondown>330</ondown>
@@ -28,12 +22,12 @@
                     <visible>String.IsEmpty(Window(Home).Property(TMDbHelper.HideView))</visible>
                     <include>Animation_Common</include>
                     <animation type="Conditional" condition="Control.IsVisible(340)" reversible="false">
-                        <effect type="slide" end="0,20" time="60" tween="sine" />
-                        <effect type="slide" end="0,-20" time="180" tween="sine" delay="80" />
+                        <effect type="slide" end="0,20" time="0" tween="sine" />
+                        <effect type="slide" end="0,-20" time="0" tween="sine" delay="0" />
                     </animation>
                     <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                        <effect type="slide" end="0,-20" time="60" tween="sine" />
-                        <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                        <effect type="slide" end="0,-20" time="0" tween="sine" />
+                        <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
                     </animation>
                     <orientation>vertical</orientation>
                     <control type="group" id="6100">
@@ -117,7 +111,7 @@
             <include>Furniture_Bottom</include>
             <visible>String.IsEqual(Window.Property(Slide.WidgetInfoStyle),Full)</visible>
             <visible>!String.IsEmpty(Window.Property(Slide.WidgetContainer))</visible>
-            <animation effect="fade" start="0" end="100" time="400" delay="400" reversible="false">Visible</animation>
+
         </control>
 
         <!-- Keyword Finder -->
@@ -139,7 +133,7 @@
             <onfocus>SetFocus(6000)</onfocus>
             <onclick>SetFocus(6000)</onclick>
             <visible allowhiddenfocus="true">Control.HasFocus(330)</visible>
-            <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
         </control>
         <control type="button" id="340">
             <width>1</width>
@@ -148,7 +142,7 @@
             <onfocus>SetFocus(9099)</onfocus>
             <onclick>SetFocus(9099)</onclick>
             <visible allowhiddenfocus="true">Control.HasFocus(340)</visible>
-            <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
         </control>
     </controls>
 </window>

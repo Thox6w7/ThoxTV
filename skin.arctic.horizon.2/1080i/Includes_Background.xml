@@ -42,15 +42,15 @@
     <include name="Background_BusyLoader">
         <control type="group">
             <visible>Window.IsVisible(DialogBusy.xml) | [[Window.IsVisible(1190) | Window.IsVisible(1191)] + !$EXP[Exp_InfoDialogs]]</visible>
-            <animation effect="fade" start="0" end="100" time="5000" tween="cubic" easing="inout" reversible="true">Visible</animation>
-            <animation effect="fade" start="100" end="0" time="1000" tween="cubic" easing="inout" reversible="true">Hidden</animation>
+
+
             <include content="Background_Image">
                 <param name="texture" value="$VAR[Image_SimpleBackground]" />
             </include>
             <control type="multiimage">
                 <timeperimage>50</timeperimage>
                 <aspectratio align="center" aligny="center">stretch</aspectratio>
-                <fadetime>10</fadetime>
+                <fadetime>0</fadetime>
                 <colordiffuse>55ffffff</colordiffuse>
                 <imagepath>resource://resource.images.arctic.waves/</imagepath>
                 <randomize>false</randomize>
@@ -63,11 +63,11 @@
         <param name="flixart_size_h">flixart_size_h</param>
         <definition>
             <control type="group">
-                <animation effect="fade" start="0" end="100" time="1000">Visible</animation>
-                <animation effect="fade" start="100" end="0" time="150">Hidden</animation>
+
+
                 <include content="Object_Control">
                     <param name="control" value="image" />
-                    <fadetime>400</fadetime>
+                    <fadetime>0</fadetime>
                     <right>0</right>
                     <top>0</top>
                     <height>$PARAM[flixart_size_h]</height>
@@ -95,7 +95,7 @@
             <param name="control" value="image" />
             <right>0</right>
             <width>50%</width>
-            <fadetime>400</fadetime>
+            <fadetime>0</fadetime>
             <aspectratio scalediffuse="false" aligny="top">scale</aspectratio>
 
             <include content="Object_Texture" condition="[Skin.String(BackgroundStyle,Blur) | Skin.String(BackgroundStyle,Image)]">
@@ -122,7 +122,7 @@
                 <!-- Standard Blur -->
                 <include content="Object_Control" condition="!Skin.String(ForegroundStyle,FlixArt) + !Skin.String(ForegroundStyle,KeyArt)">
                     <param name="control" value="image" />
-                    <fadetime>600</fadetime>
+                    <fadetime>0</fadetime>
                     <texture background="true">$INFO[Container(99950).ListItem.Art(blurimage)]</texture>
                 </include>
 
@@ -131,13 +131,13 @@
                     <param name="control" value="group" />
                     <control type="image">
                         <right>75%</right>
-                        <fadetime>600</fadetime>
+                        <fadetime>0</fadetime>
                         <width>100%</width>
                         <texture background="true" flipx="true">$VAR[Image_Background_Blur]</texture>
                     </control>
                     <control type="image">
                         <left>25%</left>
-                        <fadetime>600</fadetime>
+                        <fadetime>0</fadetime>
                         <width>100%</width>
                         <texture background="true">$VAR[Image_Background_Blur]</texture>
                     </control>
@@ -153,13 +153,13 @@
                         <width>150%</width>
                         <!-- Top  -->
                         <control type="image">
-                            <fadetime>600</fadetime>
+                            <fadetime>0</fadetime>
                             <height>$PARAM[flixart_size_h]</height>
                             <texture background="true" flipx="true" flipy="false">$VAR[Image_Background_Blur]</texture>
                         </control>
                         <!-- Bottom -->
                         <control type="image">
-                            <fadetime>600</fadetime>
+                            <fadetime>0</fadetime>
                             <height>$PARAM[flixart_size_h]</height>
                             <top>$PARAM[flixart_size_h]</top>
                             <texture background="true" flipx="true" flipy="true">$VAR[Image_Background_Blur]</texture>
@@ -172,13 +172,13 @@
                         <width>$PARAM[flixart_size_w]</width>
                         <!-- Top  -->
                         <control type="image">
-                            <fadetime>600</fadetime>
+                            <fadetime>0</fadetime>
                             <height>$PARAM[flixart_size_h]</height>
                             <texture background="true" flipx="false" flipy="false">$VAR[Image_Background_Blur]</texture>
                         </control>
                         <!-- Bottom -->
                         <control type="image">
-                            <fadetime>600</fadetime>
+                            <fadetime>0</fadetime>
                             <height>$PARAM[flixart_size_h]</height>
                             <top>$PARAM[flixart_size_h]</top>
                             <texture background="true" flipx="false" flipy="true">$VAR[Image_Background_Blur]</texture>
@@ -198,13 +198,13 @@
             <imagepath colordiffuse="main_back">$VAR[Image_StartUp]</imagepath>
             <randomize>true</randomize>
             <timeperimage>20000</timeperimage>
-            <fadetime>600</fadetime>
+            <fadetime>0</fadetime>
         </include>
     </include>
 
     <include name="Background_Fanart">
         <control type="image">
-            <fadetime>600</fadetime>
+            <fadetime>0</fadetime>
             <aspectratio>scale</aspectratio>
             <texture background="true">$VAR[Image_Background_Fanart]</texture>
             <include>Background_NotVideo</include>
@@ -231,7 +231,7 @@
                 <height>216000</height>
                 <right>-3840</right>
                 <top>-2160</top>
-                <fadetime>600</fadetime>
+                <fadetime>0</fadetime>
                 <texture background="true" flipx="true">$PARAM[texture]</texture>
                 <include>Background_NotVideo</include>
             </control>
@@ -250,8 +250,8 @@
         <param name="fade_end" default="0" />
         <definition>
             <visible>!$EXP[Exp_HasBackgroundVideo]</visible>
-            <animation effect="fade" start="100" end="0" time="400" tween="sine" easing="out" reversible="false">Hidden</animation>
-            <animation effect="fade" start="0" end="100" time="400" tween="sine" easing="out" reversible="false">Visible</animation>
+
+
         </definition>
     </include>
 

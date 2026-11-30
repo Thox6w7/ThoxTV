@@ -997,7 +997,7 @@
             <include content="Object_Control" condition="$PARAM[selected] + !$PARAM[detailed] + !$PARAM[misc]">
                 <param name="control">button</param>
                 <visible allowhiddenfocus="true">false</visible>
-                <animation effect="fade" start="0" end="0" time="500" reversible="false">Focus</animation>
+
                 <onfocus condition="String.IsEmpty(Container($PARAM[id]).ListItem.Property(folderpath))">Container.Update($INFO[Container($PARAM[id]).ListItem.FolderPath],replace)</onfocus>
                 <onfocus condition="!String.IsEmpty(Container($PARAM[id]).ListItem.Property(folderpath))">Container.Update($INFO[Container($PARAM[id]).ListItem.Property(folderpath)],replace)</onfocus>
             </include>
@@ -1291,7 +1291,7 @@
                 </control>
 
                 <control type="group">
-                    <animation effect="fade" start="100" end="0" delay="1200" time="400" reversible="false">Hidden</animation>
+
                     <visible>!Control.Hasfocus($PARAM[id]) | Container($PARAM[id]).OnNext | Container($PARAM[id]).OnPrevious</visible>
                     <left>view_pad</left>
                     <top>120</top>

@@ -238,7 +238,7 @@
                     </control>
                     <control type="image">
                         <aspectratio>scale</aspectratio>
-                        <fadetime>600</fadetime>
+                        <fadetime>0</fadetime>
                         <texture background="true">$INFO[Window.Property(PreviewImage)]</texture>
                     </control>
                     <control type="image">

@@ -399,7 +399,7 @@
                 <control type="image">
                     <height>120</height>
                     <aspectratio align="left">keep</aspectratio>
-                    <fadetime>600</fadetime>
+                    <fadetime>0</fadetime>
                     <texture background="true">$INFO[Window(Home).Property(TMDBHelper.Player.CropImage)]</texture>
                     <visible>!String.IsEmpty(Window(Home).Property(TMDBHelper.Player.CropImage))</visible>
                 </control>
@@ -490,7 +490,7 @@
 
         <control type="progress" id="401">
             <visible>Player.HasMedia</visible>
-            <animation effect="fade" start="100" end="0" condition="!Player.Seeking" reversible="false" delay="300" time="0">Conditional</animation>
+            <animation effect="fade" start="100" end="0" condition="!Player.Seeking" reversible="false" delay="0" time="0">Conditional</animation>
             <animation effect="fade" start="0" end="100" condition="Player.Seeking" reversible="false" time="0">Conditional</animation>
             <left>-40</left>
             <right>-40</right>
@@ -521,7 +521,7 @@
 
         <control type="slider" id="402">
             <visible>Player.HasMedia</visible>
-            <animation effect="fade" start="100" end="0" condition="!Player.Seeking" reversible="false" delay="300" time="0">Conditional</animation>
+            <animation effect="fade" start="100" end="0" condition="!Player.Seeking" reversible="false" delay="0" time="0">Conditional</animation>
             <animation effect="fade" start="0" end="100" condition="Player.Seeking" reversible="false" time="0">Conditional</animation>
             <width>100%</width>
             <height>112</height>
@@ -841,9 +841,7 @@
         <control type="group">
             <visible>Player.ShowInfo | Window.IsVisible(DialogFullScreenInfo.xml)</visible>
             <visible>!Window.IsVisible(videoosd)</visible>
-            <animation type="Visible" reversible="false">
-                <effect type="fade" start="0" end="100" time="300" delay="300"/>
-            </animation>
+
             <control type="image">
                 <width>800</width>
                 <texture colordiffuse="panel_bg">common/dim-side.png</texture>
@@ -944,7 +942,7 @@
                 <include>Animation_OSD_Seekbar_NoCodecs</include>
                 <include>Animation_OSD_ExpandInfo</include>
                 <visible>!$EXP[Exp_OSD_PVRChannelSwitch]</visible>
-                <animation effect="fade" start="0" end="100" delay="300" time="300">VisibleChange</animation>
+
             </control>
 
             <!-- Top Left Label -->
@@ -963,8 +961,8 @@
     <include name="OSD_MusicSeekBar">
         <control type="group">
 
-            <animation effect="slide" start="0" end="0,-400" time="300" tween="sine" easing="out" reversible="false" condition="[$EXP[Exp_OSD_ExpandInfo]]">Conditional</animation>
-            <animation effect="slide" end="0" start="0,-400" time="400" tween="sine" easing="inout" reversible="false" condition="![$EXP[Exp_OSD_ExpandInfo]]">Conditional</animation>
+            <animation effect="slide" start="0" end="0,-400" time="0" tween="sine" easing="out" reversible="false" condition="[$EXP[Exp_OSD_ExpandInfo]]">Conditional</animation>
+            <animation effect="slide" end="0" start="0,-400" time="0" tween="sine" easing="inout" reversible="false" condition="![$EXP[Exp_OSD_ExpandInfo]]">Conditional</animation>
 
             <!-- Progress Bar Group -->
             <control type="group">
@@ -978,8 +976,8 @@
                     <left>view_pad</left>
 
                     <control type="group">
-                        <animation effect="zoom" start="0,0,320,320" end="0,-360,460,460" time="400" tween="cubic" easing="out" reversible="false" condition="[Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
-                        <animation effect="zoom" end="0,0,320,320" start="0,-360,460,460" time="400" tween="cubic" easing="out" reversible="false" condition="![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
+                        <animation effect="zoom" start="0,0,320,320" end="0,-360,460,460" time="0" tween="cubic" easing="out" reversible="false" condition="[Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
+                        <animation effect="zoom" end="0,0,320,320" start="0,-360,460,460" time="0" tween="cubic" easing="out" reversible="false" condition="![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
 
                         <control type="image">
                             <bottom>50%</bottom>
@@ -987,10 +985,10 @@
                             <height>320</height>
                             <bordersize>20</bordersize>
                             <texture background="true">$INFO[Player.Art(album.discart)]</texture>
-                            <animation effect="rotate" condition="!Player.Paused + ![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]" start="0" end="360" loop="true" time="50000" center="auto" reversible="false">Conditional</animation>
+
                             <visible>![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]</visible>
-                            <animation effect="slide" start="0" end="0,160" time="400" tween="cubic" easing="out" reversible="false">Hidden</animation>
-                            <animation effect="slide" end="0" start="0,160" time="400" tween="cubic" easing="out" reversible="false">Visible</animation>
+
+
                         </control>
 
                         <include content="Object_BigPoster">
@@ -1001,8 +999,8 @@
 
                     <control type="group">
                         <left>360</left>
-                        <animation effect="slide" start="0" end="-360" time="400" tween="cubic" easing="out" reversible="false" condition="[Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
-                        <animation effect="slide" end="0" start="-360" time="400" tween="cubic" easing="out" reversible="false" condition="![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
+                        <animation effect="slide" start="0" end="-360" time="0" tween="cubic" easing="out" reversible="false" condition="[Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
+                        <animation effect="slide" end="0" start="-360" time="0" tween="cubic" easing="out" reversible="false" condition="![Window.IsVisible(script-cu-lrclyrics-main.xml) | [!String.IsEmpty(Window(Home).Property(OSDArtistDetails)) + !Window.IsVisible(1142)]]">Conditional</animation>
                         <control type="grouplist">
                             <height>137</height>
                             <bottom>40</bottom>
@@ -1028,9 +1026,7 @@
                 <control type="grouplist">
                     <visible>Window.IsVisible(script-cu-lrclyrics-main.xml)</visible>
                     <visible>!Window.IsActive(musicosd)</visible>
-                    <animation type="Visible" reversible="false">
-                        <effect type="fade" start="0" end="100" time="300" delay="400" tween="sine" easing="out"/>
-                    </animation>
+
                     <centerbottom>70</centerbottom>
                     <height>120</height>
                     <left>view_pad</left>

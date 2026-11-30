@@ -1,6 +1,14 @@
 <shortcuts>
 	<shortcut>
 		<defaultID />
+		<label>Films en cours</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fplayer.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=in_progress_movies&amp;name=Films+en+cours&amp;iconImage=player.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
 		<label>Les mieux notés</label>
 		<label2>Extensions Vidéo</label2>
 		<icon>DefaultShortcut.png</icon>

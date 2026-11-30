@@ -132,12 +132,12 @@
                 <param name="windowclose_left">Window.Next(EventLog.xml)</param>
             </include>
             <animation type="Conditional" reversible="false"  condition="Window.IsVisible(DialogAddonSettings.xml)">
-                <effect type="fade" start="100" end="0" time="300" delay="0" tween="sine" easing="out" />
-                <effect type="slide" start="0" end="-320,0" time="300" delay="0" tween="cubic" easing="out" />
+                <effect type="fade" start="100" end="0" time="0" delay="0" tween="sine" easing="out" />
+                <effect type="slide" start="0" end="-320,0" time="0" delay="0" tween="cubic" easing="out" />
             </animation>
             <animation type="Conditional" reversible="false"  condition="!Window.IsVisible(DialogAddonSettings.xml)">
-                <effect type="fade" start="0" end="100" time="300" delay="400" tween="sine" easing="out"/>
-                <effect type="slide" start="-320,0" end="0" time="400" delay="400" tween="cubic" easing="out" />
+                <effect type="fade" start="0" end="100" time="0" delay="0" tween="sine" easing="out"/>
+                <effect type="slide" start="-320,0" end="0" time="0" delay="0" tween="cubic" easing="out" />
             </animation>
             <include>Dialog_Overlay_Settings</include>
             <nested />
@@ -212,7 +212,7 @@
                     <onleft>$PARAM[scrollbar_onleft]</onleft>
                     <right>0</right>
                     <showonepage>false</showonepage>
-                    <animation effect="fade" condition="!Control.HasFocus(61)" start="100" end="0" time="200">Conditional</animation>
+                    <animation effect="fade" condition="!Control.HasFocus(61)" start="100" end="0" time="0">Conditional</animation>
                 </control>
             </control>
         </definition>
@@ -278,7 +278,7 @@
                     <include content="Dialog_Outline_Box" condition="![$PARAM[islist]]">
                         <control type="image">
                             <width>1493.33</width>
-                            <fadetime>400</fadetime>
+                            <fadetime>0</fadetime>
                             <texture background="true">$INFO[Container($PARAM[id]).ListItem.Icon]</texture>
                         </control>
                     </include>
@@ -718,7 +718,7 @@
                 <nested />
                 <right>-5</right>
                 <width>10</width>
-                <animation effect="fade" condition="!Control.HasFocus($PARAM[id]) + !Skin.HasSetting(TouchMode)" start="100" end="0" time="200">Conditional</animation>
+                <animation effect="fade" condition="!Control.HasFocus($PARAM[id]) + !Skin.HasSetting(TouchMode)" start="100" end="0" time="0">Conditional</animation>
             </control>
         </definition>
     </include>
@@ -749,8 +749,8 @@
                 <include>Object_Overlay</include>
                 <visible>Control.HasFocus($PARAM[buttonid])</visible>
                 <control type="group">
-                    <animation effect="slide" tween="quadratic" end="-1920" start="0" time="400" condition="!Container($PARAM[listid]).OnNext" reversible="false">Conditional</animation>
-                    <animation effect="slide" tween="quadratic" end="1920" start="0" time="400" condition="!Container($PARAM[listid]).OnPrevious" reversible="false">Conditional</animation>
+                    <animation effect="slide" tween="quadratic" end="-1920" start="0" time="0" condition="!Container($PARAM[listid]).OnNext" reversible="false">Conditional</animation>
+                    <animation effect="slide" tween="quadratic" end="1920" start="0" time="0" condition="!Container($PARAM[listid]).OnPrevious" reversible="false">Conditional</animation>
 
                     <control type="image">
                         <left>-1920</left>
@@ -773,7 +773,7 @@
 
                 <control type="group">
                     <visible>System.IdleTime(3)</visible>
-                    <animation effect="fade" start="0" end="100" time="500" reversible="false">Visible</animation>
+
                     <control type="image">
                         <width>120</width>
                         <height>120</height>
@@ -807,8 +807,8 @@
                     <texture background="true">$PARAM[discart_image]</texture>
                     <aspectratio>keep</aspectratio>
                     <bordersize>40</bordersize>
-                    <animation effect="rotate" condition="$PARAM[discart_spin]" start="0" end="360" loop="true" time="50000" center="auto">Conditional</animation>
-                    <fadetime>300</fadetime>
+
+                    <fadetime>0</fadetime>
                 </control>
                 <include content="Object_BigPoster">
                     <param name="diffuse" value="$PARAM[diffuse]" />

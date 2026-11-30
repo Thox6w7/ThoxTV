@@ -34,7 +34,7 @@
             <onfocus>SetFocus(6000)</onfocus>
             <onclick>SetFocus(6000)</onclick>
             <visible allowhiddenfocus="true">Control.HasFocus(330)</visible>
-            <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
         </control>
 
         <include content="Object_Options_Menu">
@@ -152,8 +152,8 @@
             <onup>menu</onup>
             <ondown>330</ondown>
             <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                <effect type="slide" end="0,-20" time="60" tween="sine" />
-                <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                <effect type="slide" end="0,-20" time="0" tween="sine" />
+                <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
             </animation>
             <orientation>vertical</orientation>
             <control type="group" id="6100">
@@ -182,8 +182,8 @@
             <ondown>330</ondown>
             <bottom>1</bottom>
             <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                <effect type="slide" end="0,-20" time="60" tween="sine" />
-                <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                <effect type="slide" end="0,-20" time="0" tween="sine" />
+                <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
             </animation>
             <orientation>horizontal</orientation>
 
@@ -201,23 +201,15 @@
             <bottom>0</bottom>
             <height>view_top</height>
             <texture flipy="true">common/dim-top-bezier.png</texture>
-            <animation type="Visible" reversible="false">
-                <effect type="fade" start="0" end="100" time="400"/>
-            </animation>
-            <animation type="Hidden" reversible="false">
-                <effect type="fade" end="0" start="100" time="400"/>
-            </animation>
+
+
         </control>
         <control type="image">
             <top>0</top>
             <height>280</height>
             <texture flipy="false">common/dim-top-bezier.png</texture>
-            <animation type="Visible" reversible="false">
-                <effect type="fade" start="0" end="100" time="400"/>
-            </animation>
-            <animation type="Hidden" reversible="false">
-                <effect type="fade" end="0" start="100" time="400"/>
-            </animation>
+
+
         </control>
     </include>
 </includes>

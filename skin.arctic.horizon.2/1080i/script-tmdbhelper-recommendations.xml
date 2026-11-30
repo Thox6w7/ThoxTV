@@ -13,8 +13,8 @@
                 <onup>Close</onup>
                 <ondown>330</ondown>
                 <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                    <effect type="slide" end="0,-20" time="60" tween="sine" />
-                    <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                    <effect type="slide" end="0,-20" time="0" tween="sine" />
+                    <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
                 </animation>
                 <orientation>vertical</orientation>
                 <control type="group" id="6100">
@@ -227,8 +227,8 @@
                 <onup>Close</onup>
                 <ondown>330</ondown>
                 <animation type="Conditional" condition="Control.IsVisible(330)" reversible="false">
-                    <effect type="slide" end="0,-20" time="60" tween="sine" />
-                    <effect type="slide" end="0,20" time="180" tween="sine" delay="80" />
+                    <effect type="slide" end="0,-20" time="0" tween="sine" />
+                    <effect type="slide" end="0,20" time="0" tween="sine" delay="0" />
                 </animation>
                 <orientation>vertical</orientation>
                 <control type="group" id="6100">
@@ -336,7 +336,7 @@
             <onfocus>SetFocus(6000)</onfocus>
             <onclick>SetFocus(6000)</onclick>
             <visible allowhiddenfocus="true">Control.HasFocus(330)</visible>
-            <animation effect="fade" time="300" start="0" end="0">Focus</animation>
+
         </control>
 
         <include content="Dialog_ImageViewer">

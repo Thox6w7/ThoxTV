@@ -80,7 +80,7 @@
                     <visible>ListItem.IsPlaying | Window.IsVisible(pvrchannelguide)</visible>
                     <visible>Integer.IsGreater(ListItem.Progress,1) + Integer.IsLess(ListItem.Progress,99)</visible>
                     <texture>indicator/playwhite.png</texture>
-                    <animation effect="fade" start="0" end="100" delay="400" time="200">Visible</animation>
+
                 </control>
                 <include content="Object_Control" condition="!$PARAM[selected] + Skin.HasSetting(Glass.BorderOutline)">
                     <param name="control" value="image" />

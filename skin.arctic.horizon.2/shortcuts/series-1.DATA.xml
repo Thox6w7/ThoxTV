@@ -1,6 +1,14 @@
 <shortcuts>
 	<shortcut>
 		<defaultID />
+		<label>Séries en cours</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fwatched.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=trakt_in_progress_tvshows&amp;name=S%C3%A9ries+en+cours&amp;iconImage=watched.png&amp;hide_watched_items=true",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
 		<label>Séries en diffusion</label>
 		<label2>Extensions Vidéo</label2>
 		<icon>DefaultShortcut.png</icon>

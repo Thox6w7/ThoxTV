@@ -3,10 +3,7 @@
     <controls>
         <include content="Object_Control">
             <param name="control">group</param>
-            <animation type="WindowOpen" reversible="false">
-                <effect type="slide" end="0" start="560" time="400" delay="400" tween="cubic" easing="out" />
-                <effect type="fade" start="0" end="100" time="300" delay="400" tween="sine" easing="out"/>
-            </animation>
+
             <top>view_top</top>
             <height>620</height>
             <left>620</left>
@@ -16,7 +13,7 @@
                 <bottom>10</bottom>
                 <!-- ** Required ** Do not change <id> or <type> (Lyrics, will autoscroll if lrc based lyrics are shown) -->
                 <control type="list" id="110">
-                    <scrolltime>200</scrolltime>
+                    <scrolltime>1</scrolltime>
                     <itemlayout height="grid_x08">
                         <control type="label">
                             <font>font_midi</font>

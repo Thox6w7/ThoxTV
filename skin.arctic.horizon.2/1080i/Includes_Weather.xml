@@ -149,7 +149,7 @@
                                 <include>Items_Weather_Screenshots</include>
                             </control>
                             <control type="image">
-                                <fadetime>1000</fadetime>
+                                <fadetime>0</fadetime>
                                 <texture background="true" diffuse="diffuse/landscape_w440_h240.png">$INFO[Container(8000).ListItem.FileNameAndPath]</texture>
                             </control>
                         </control>
