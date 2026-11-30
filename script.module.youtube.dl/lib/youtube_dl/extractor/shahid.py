@@ -1,7 +1,6 @@
 # coding: utf-8
 from __future__ import unicode_literals
 
-import json
 import math
 import re
 
@@ -12,7 +11,6 @@ from ..utils import (
     int_or_none,
     parse_iso8601,
     str_or_none,
-    urlencode_postdata,
 )
 
 
@@ -55,35 +53,7 @@ class ShahidIE(ShahidBaseIE):
     }]
 
     def _real_initialize(self):
-        email, password = self._get_login_info()
-        if email is None:
-            return
-
-        try:
-            user_data = self._download_json(
-                'https://shahid.mbc.net/wd/service/users/login',
-                None, 'Logging in', data=json.dumps({
-                    'email': email,
-                    'password': password,
-                    'basic': 'false',
-                }).encode('utf-8'), headers={
-                    'Content-Type': 'application/json; charset=UTF-8',
-                })['user']
-        except ExtractorError as e:
-            if isinstance(e.cause, compat_HTTPError):
-                self._handle_error(e)
-            raise
-
-        self._download_webpage(
-            'https://shahid.mbc.net/populateContext',
-            None, 'Populate Context', data=urlencode_postdata({
-                'firstName': user_data['firstName'],
-                'lastName': user_data['lastName'],
-                'userName': user_data['email'],
-                'csg_user_name': user_data['email'],
-                'subscriberId': user_data['id'],
-                'sessionId': user_data['sessionId'],
-            }))
+        raise ExtractorError("Shahid extraction is unavailable in this package.", expected=True)
 
     def _real_extract(self, url):
         page_type, video_id = re.match(self._VALID_URL, url).groups()
