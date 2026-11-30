@@ -1,0 +1,10 @@
+<shortcuts>
+	<shortcut>
+		<defaultID />
+		<label>RTBF Auvio</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://resource%3a%2f%2fresource.images.catchuptvandmore%2fchannels%2fbe%2fauvio.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.catchuptvandmore/resources/lib/channels/be/rtbf/list_lives/?_pickle_=8004953a000000000000007d94288c075f7469746c655f948c0a5254424620417576696f948c08786d6c74765f6964944e8c076974656d5f6964948c05617576696f94752e",return)</action>
+		</shortcut>
+	</shortcuts>

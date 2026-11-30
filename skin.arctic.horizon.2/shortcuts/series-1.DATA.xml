@@ -71,4 +71,140 @@
 		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2frecent.png/</thumb>
 		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=recent&amp;fav_type=tvshow&amp;name=Derniers+ajouts&amp;iconImage=recent.png",return)</action>
 		</shortcut>
-	</shortcuts>
+	<shortcut>
+		<defaultID />
+		<label>Action et aventure</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_action.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10759&amp;fav_type=tvshow&amp;name=Action+et+aventure&amp;iconImage=genre_action.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Animation</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_animation.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=16&amp;fav_type=tvshow&amp;name=Animation&amp;iconImage=genre_animation.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Comédie</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_comedy.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=35&amp;fav_type=tvshow&amp;name=Com%C3%A9die&amp;iconImage=genre_comedy.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Crime</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_crime.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=80&amp;fav_type=tvshow&amp;name=Crime&amp;iconImage=genre_crime.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Drame</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_drama.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=18&amp;fav_type=tvshow&amp;name=Drame&amp;iconImage=genre_drama.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Famille</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_family.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10751&amp;fav_type=tvshow&amp;name=Famille&amp;iconImage=genre_family.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Jeunesse</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_kids.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10762&amp;fav_type=tvshow&amp;name=Jeunesse&amp;iconImage=genre_kids.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Mystère</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_mystery.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=9648&amp;fav_type=tvshow&amp;name=Myst%C3%A8re&amp;iconImage=genre_mystery.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Science-fiction et fantastique</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_scifi.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10765&amp;fav_type=tvshow&amp;name=Science-fiction+et+fantastique&amp;iconImage=genre_scifi.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Soap</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_soap.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10766&amp;fav_type=tvshow&amp;name=Soap&amp;iconImage=genre_soap.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Guerre et politique</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_war.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10768&amp;fav_type=tvshow&amp;name=Guerre+et+politique&amp;iconImage=genre_war.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Western</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_western.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=37&amp;fav_type=tvshow&amp;name=Western&amp;iconImage=genre_western.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Documentaire</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_documentary.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=99&amp;fav_type=tvshow&amp;name=Documentaire&amp;iconImage=genre_documentary.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Actualités</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_news.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10763&amp;fav_type=tvshow&amp;name=Actualit%C3%A9s&amp;iconImage=genre_news.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Téléréalité</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_reality.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10764&amp;fav_type=tvshow&amp;name=T%C3%A9l%C3%A9r%C3%A9alit%C3%A9&amp;iconImage=genre_reality.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Talk-show</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_talk.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10767&amp;fav_type=tvshow&amp;name=Talk-show&amp;iconImage=genre_talk.png",return)</action>
+	</shortcut>
+	<shortcut>
+		<defaultID />
+		<label>Romance</label>
+		<label2>Extensions Vidéo</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.alkoflix%2Fresources%2Fskins%2FDefault%2Fmedia%2Fgenre_romance.png/</thumb>
+		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=random&amp;catalogue_filter_type=genre&amp;catalogue_filter_value=10749&amp;fav_type=tvshow&amp;name=Romance&amp;iconImage=genre_romance.png",return)</action>
+	</shortcut>
+</shortcuts>

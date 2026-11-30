@@ -1,58 +1,35 @@
 <shortcuts>
 	<shortcut>
-		<defaultID />
-		<label>Films</label>
-		<label2>Extensions Vidéo</label2>
-		<icon>DefaultShortcut.png</icon>
-		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2ftrending.png/</thumb>
-		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=tmdb_trending&amp;fav_type=movie&amp;name=Tendances+de+la+semaine&amp;iconImage=trending.png",return)</action>
-		</shortcut>
-	<shortcut>
-		<defaultID />
-		<label>Recherche</label>
-		<label2>Extensions Vidéo</label2>
-		<icon>DefaultShortcut.png</icon>
-		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.alkoflix%2fresources%2fskins%2fDefault%2fmedia%2fsearch.png/</thumb>
-		<action>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?name=Recherche&amp;iconImage=search.png&amp;mode=navigator.search",return)</action>
-		</shortcut>
-	<shortcut>
-		<defaultID>tvshows</defaultID>
-		<label>20343</label>
-		<label2>Common Shortcut</label2>
-		<icon>special://skin/extras/icons/tv.png</icon>
-		<thumb />
-		<action>ActivateWindow(Videos,TVShowTitles,return)</action>
-		</shortcut>
-	<shortcut>
 		<defaultID>livetv</defaultID>
-		<label>$SKIN[31103|skin.arctic.zephyr.mod|None]</label>
+		<label>$SKIN[31085|skin.arctic.horizon.2|None]</label>
 		<label2>Common Shortcut</label2>
 		<icon>special://skin/extras/icons/livetv.png</icon>
 		<thumb />
-		<action>ActivateWindow(Tvchannels)</action>
+		<action>ActivateWindow(TVChannels)</action>
+		<visible>PVR.HasTVChannels</visible>
 		</shortcut>
 	<shortcut>
-		<defaultID>programs</defaultID>
-		<label>0</label>
-		<label2>Common Shortcut</label2>
-		<icon>special://skin/extras/icons/addons.png</icon>
-		<thumb />
-		<action>ActivateWindow(Programs)</action>
+		<defaultID />
+		<label>Films</label>
+		<label2>Elément personnalisé</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>special://skin/extras/icons/video.png</thumb>
+		<action>noop</action>
 		</shortcut>
 	<shortcut>
-		<defaultID>settings</defaultID>
-		<label>10004</label>
-		<label2>Common Shortcut</label2>
-		<icon>special://skin/extras/icons/settings.png</icon>
-		<thumb />
-		<action>ActivateWindow(Settings)</action>
+		<defaultID />
+		<label>Séries</label>
+		<label2>Elément personnalisé</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>special://skin/extras/icons/tv.png</thumb>
+		<action>noop</action>
 		</shortcut>
 	<shortcut>
-		<defaultID>power</defaultID>
-		<label>33060</label>
-		<label2>Common Shortcut</label2>
-		<icon>special://skin/extras/icons/power.png</icon>
-		<thumb />
-		<action>ActivateWindow(shutdownmenu)</action>
+		<defaultID />
+		<label>Live</label>
+		<label2>Elément personnalisé</label2>
+		<icon>DefaultShortcut.png</icon>
+		<thumb>special://skin/extras/icons/rss.png</thumb>
+		<action>noop</action>
 		</shortcut>
 	</shortcuts>
