@@ -670,7 +670,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4199,7 +4199,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4237,7 +4237,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
