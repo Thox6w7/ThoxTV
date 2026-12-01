@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+    <include name="Custom2Widgets">
+        <include content="WidgetListCategory">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=navigator.search"/>
+            <param name="widget_header" value="Recherche Alkoflix"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="24011"/>
+        </include>
+    </include>
+</includes>

@@ -246,7 +246,7 @@
                 </setting>
                 <setting id="preset.autoplay" type="boolean" label="32026" help="30503">
                     <level>0</level>
-                    <default>false</default>
+                    <default>true</default>
                     <control type="toggle" />
                 </setting>
                 <setting id="preset.certification.country_choice" type="integer" label="33202" help="30504">
@@ -262,7 +262,7 @@
                 </setting>
                 <setting id="preset.autoplay_display" type="string">
                     <level>4</level>
-                    <default>Désactivée</default>
+                    <default>Activée</default>
                     <constraints>
                         <allowempty>true</allowempty>
                     </constraints>
@@ -2777,7 +2777,7 @@
             <group id="1" label="32028">
                 <setting id="auto_play_movie" type="boolean" label="32026" help="30692">
                     <level>0</level>
-                    <default>false</default>
+                    <default>true</default>
                     <control type="toggle" />
                 </setting>
                 <setting id="autoplay_quality_movie" type="string" label="32190" help="30693">
@@ -2847,7 +2847,7 @@
                 </setting>
                 <setting id="auto_play_episode" type="boolean" label="32026" help="30699">
                     <level>0</level>
-                    <default>false</default>
+                    <default>true</default>
                     <control type="toggle" />
                 </setting>
                 <setting id="autoplay_quality_episode" type="string" label="32190" help="30700">

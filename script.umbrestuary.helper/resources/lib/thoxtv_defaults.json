@@ -1,0 +1,359 @@
+{
+  "directories": {
+    "films": [
+      [
+        "Films en cours",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=in_progress_movies&name=Films+en+cours&iconImage=player.png"
+      ],
+      [
+        "Les mieux notés",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=rated&fav_type=movie&name=Les+mieux+not%C3%A9s&iconImage=most_voted.png"
+      ],
+      [
+        "Films du moment",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=date&fav_type=movie&name=Films+du+moment&iconImage=announce.png"
+      ],
+      [
+        "Derniers ajouts",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=recent&fav_type=movie&name=Derniers+ajouts&iconImage=recent.png"
+      ],
+      [
+        "Sagas de films",
+        "plugin://plugin.video.alkoflix/?name=Sagas+de+films&iconImage=sets.png&mode=build_movie_list&action=tmdb_movies_curated_collections&saga_type=movie&fav_type=collection"
+      ],
+      [
+        "Tendances de la semaine",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=tmdb_trending&fav_type=movie&name=Tendances+de+la+semaine&iconImage=trending.png"
+      ],
+      [
+        "Populaires",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=popular&fav_type=movie&name=Populaires&iconImage=popular.png"
+      ],
+      [
+        "Films A-Z",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=az&fav_type=movie&name=Films+A-Z&iconImage=film.png"
+      ],
+      [
+        "Au hasard",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&fav_type=movie&name=Au+hasard&iconImage=shuffle.png"
+      ],
+      [
+        "Action",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=28&fav_type=movie&name=Action&iconImage=genre_action.png"
+      ],
+      [
+        "Aventure",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=12&fav_type=movie&name=Aventure&iconImage=genre_adventure.png"
+      ],
+      [
+        "Animation",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=16&fav_type=movie&name=Animation&iconImage=genre_animation.png"
+      ],
+      [
+        "Comédie",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=35&fav_type=movie&name=Com%C3%A9die&iconImage=genre_comedy.png"
+      ],
+      [
+        "Crime",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=80&fav_type=movie&name=Crime&iconImage=genre_crime.png"
+      ],
+      [
+        "Documentaire",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=99&fav_type=movie&name=Documentaire&iconImage=genre_documentary.png"
+      ],
+      [
+        "Drame",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=18&fav_type=movie&name=Drame&iconImage=genre_drama.png"
+      ],
+      [
+        "Famille",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10751&fav_type=movie&name=Famille&iconImage=genre_family.png"
+      ],
+      [
+        "Fantastique",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=14&fav_type=movie&name=Fantastique&iconImage=genre_fantasy.png"
+      ],
+      [
+        "Histoire",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=36&fav_type=movie&name=Histoire&iconImage=genre_history.png"
+      ],
+      [
+        "Horreur",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=27&fav_type=movie&name=Horreur&iconImage=genre_horror.png"
+      ],
+      [
+        "Musique",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10402&fav_type=movie&name=Musique&iconImage=genre_music.png"
+      ],
+      [
+        "Mystère",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=9648&fav_type=movie&name=Myst%C3%A8re&iconImage=genre_mystery.png"
+      ],
+      [
+        "Romance",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10749&fav_type=movie&name=Romance&iconImage=genre_romance.png"
+      ],
+      [
+        "Science-fiction",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=878&fav_type=movie&name=Science-fiction&iconImage=genre_scifi.png"
+      ],
+      [
+        "Téléfilm",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10770&fav_type=movie&name=T%C3%A9l%C3%A9film&iconImage=genre_tv.png"
+      ],
+      [
+        "Thriller",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=53&fav_type=movie&name=Thriller&iconImage=genre_thriller.png"
+      ],
+      [
+        "Guerre",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10752&fav_type=movie&name=Guerre&iconImage=genre_war.png"
+      ],
+      [
+        "Western",
+        "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=37&fav_type=movie&name=Western&iconImage=genre_western.png"
+      ]
+    ],
+    "series": [
+      [
+        "Séries en cours",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=trakt_in_progress_tvshows&name=S%C3%A9ries+en+cours&iconImage=watched.png&hide_watched_items=true"
+      ],
+      [
+        "Séries en diffusion",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=tmdb_order&fav_type=tvshow&name=S%C3%A9ries+en+diffusion&catalogue_group1=__any__&catalogue_group2=S%C3%A9ries+en+diffusion&iconImage=telecommande.png"
+      ],
+      [
+        "Séries tendances cette semaine",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=tmdb_trending&fav_type=tvshow&name=S%C3%A9ries+tendances+cette+semaine&catalogue_group1=Listes+TMDb&catalogue_group2=S%C3%A9ries+tendances+cette+semaine&iconImage=trending.png"
+      ],
+      [
+        "Les mieux notées",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=rated&fav_type=tvshow&name=Les+mieux+not%C3%A9es&iconImage=most_voted.png"
+      ],
+      [
+        "TOP Séries récentes",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=date&fav_type=tvshow&name=TOP+S%C3%A9ries+r%C3%A9centes&catalogue_group1=Listes+Trakt&catalogue_group2=Listes+Trakt%3ATOP+-+S%C3%A9ries+r%C3%A9centes&iconImage=new.png"
+      ],
+      [
+        "Animés populaires",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=anime_series&catalogue_sort=popular&fav_type=anime_tv&name=Populaires&iconImage=popular.png"
+      ],
+      [
+        "Populaires",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=popular&fav_type=tvshow&name=Populaires&iconImage=popular.png"
+      ],
+      [
+        "Séries A-Z",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=az&fav_type=tvshow&name=S%C3%A9ries+A-Z&iconImage=tv.png"
+      ],
+      [
+        "Séries au hasard",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&fav_type=tvshow&name=S%C3%A9ries+au+hasard&iconImage=shuffle.png"
+      ],
+      [
+        "Derniers ajouts",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=recent&fav_type=tvshow&name=Derniers+ajouts&iconImage=recent.png"
+      ],
+      [
+        "Action et aventure",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10759&fav_type=tvshow&name=Action+et+aventure&iconImage=genre_action.png"
+      ],
+      [
+        "Animation",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=16&fav_type=tvshow&name=Animation&iconImage=genre_animation.png"
+      ],
+      [
+        "Comédie",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=35&fav_type=tvshow&name=Com%C3%A9die&iconImage=genre_comedy.png"
+      ],
+      [
+        "Crime",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=80&fav_type=tvshow&name=Crime&iconImage=genre_crime.png"
+      ],
+      [
+        "Drame",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=18&fav_type=tvshow&name=Drame&iconImage=genre_drama.png"
+      ],
+      [
+        "Famille",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10751&fav_type=tvshow&name=Famille&iconImage=genre_family.png"
+      ],
+      [
+        "Jeunesse",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10762&fav_type=tvshow&name=Jeunesse&iconImage=genre_kids.png"
+      ],
+      [
+        "Mystère",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=9648&fav_type=tvshow&name=Myst%C3%A8re&iconImage=genre_mystery.png"
+      ],
+      [
+        "Science-fiction et fantastique",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10765&fav_type=tvshow&name=Science-fiction+et+fantastique&iconImage=genre_scifi.png"
+      ],
+      [
+        "Soap",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10766&fav_type=tvshow&name=Soap&iconImage=genre_soap.png"
+      ],
+      [
+        "Guerre et politique",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10768&fav_type=tvshow&name=Guerre+et+politique&iconImage=genre_war.png"
+      ],
+      [
+        "Western",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=37&fav_type=tvshow&name=Western&iconImage=genre_western.png"
+      ],
+      [
+        "Documentaire",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=99&fav_type=tvshow&name=Documentaire&iconImage=genre_documentary.png"
+      ],
+      [
+        "Actualités",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10763&fav_type=tvshow&name=Actualit%C3%A9s&iconImage=genre_news.png"
+      ],
+      [
+        "Téléréalité",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10764&fav_type=tvshow&name=T%C3%A9l%C3%A9r%C3%A9alit%C3%A9&iconImage=genre_reality.png"
+      ],
+      [
+        "Talk-show",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10767&fav_type=tvshow&name=Talk-show&iconImage=genre_talk.png"
+      ],
+      [
+        "Romance",
+        "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=random&catalogue_filter_type=genre&catalogue_filter_value=10749&fav_type=tvshow&name=Romance&iconImage=genre_romance.png"
+      ]
+    ],
+    "live": [
+      [
+        "RTBF Auvio",
+        "plugin://plugin.video.catchuptvandmore/resources/lib/main/tv_guide_menu/?_pickle_=8004953a000000000000007d94288c075f7469746c655f948c0842656c6769717565948c08786d6c74765f6964944e8c076974656d5f6964948c0762655f6c69766594752e"
+      ],
+      [
+        "Suivis Twitch",
+        "plugin://plugin.video.twitch/?mode=followed&content=live"
+      ]
+    ]
+  },
+  "paths": [
+    [
+      "movie.main_menu",
+      "plugin://script.umbrestuary.helper/?section=films",
+      "Films",
+      "",
+      "Films"
+    ],
+    [
+      "movie.widget.1",
+      "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=in_progress_movies&name=Films+en+cours&iconImage=player.png",
+      "Films en cours",
+      "WidgetListPoster",
+      "Films en cours | Poster"
+    ],
+    [
+      "movie.widget.2",
+      "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=date&fav_type=movie&name=Films+du+moment&iconImage=announce.png",
+      "Films du moment",
+      "WidgetListPoster",
+      "Films du moment | Poster"
+    ],
+    [
+      "movie.widget.3",
+      "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=tmdb_trending&fav_type=movie&name=Tendances+de+la+semaine&iconImage=trending.png",
+      "Tendances de la semaine",
+      "WidgetListPoster",
+      "Tendances de la semaine | Poster"
+    ],
+    [
+      "movie.widget.4",
+      "plugin://plugin.video.alkoflix/?mode=build_movie_list&action=alkopaste_catalogue&catalogue_section=films&catalogue_sort=recent&fav_type=movie&name=Derniers+ajouts&iconImage=recent.png",
+      "Derniers ajouts",
+      "WidgetListPoster",
+      "Derniers ajouts | Poster"
+    ],
+    [
+      "movie.widget.5",
+      "plugin://script.umbrestuary.helper/?section=films",
+      "Explorer les films",
+      "WidgetListCategory",
+      "Explorer les films | Category"
+    ],
+    [
+      "tvshow.main_menu",
+      "plugin://script.umbrestuary.helper/?section=series",
+      "Séries",
+      "",
+      "Séries"
+    ],
+    [
+      "tvshow.widget.1",
+      "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=trakt_in_progress_tvshows&name=S%C3%A9ries+en+cours&iconImage=watched.png&hide_watched_items=true",
+      "Séries en cours",
+      "WidgetListPoster",
+      "Séries en cours | Poster"
+    ],
+    [
+      "tvshow.widget.2",
+      "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=tmdb_order&fav_type=tvshow&name=S%C3%A9ries+en+diffusion&catalogue_group1=__any__&catalogue_group2=S%C3%A9ries+en+diffusion&iconImage=telecommande.png",
+      "Séries en diffusion",
+      "WidgetListPoster",
+      "Séries en diffusion | Poster"
+    ],
+    [
+      "tvshow.widget.3",
+      "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=tmdb_trending&fav_type=tvshow&name=S%C3%A9ries+tendances+cette+semaine&catalogue_group1=Listes+TMDb&catalogue_group2=S%C3%A9ries+tendances+cette+semaine&iconImage=trending.png",
+      "Séries tendances cette semaine",
+      "WidgetListPoster",
+      "Séries tendances cette semaine | Poster"
+    ],
+    [
+      "tvshow.widget.4",
+      "plugin://plugin.video.alkoflix/?mode=build_tvshow_list&action=alkopaste_catalogue&catalogue_section=series&catalogue_sort=recent&fav_type=tvshow&name=Derniers+ajouts&iconImage=recent.png",
+      "Derniers ajouts",
+      "WidgetListPoster",
+      "Derniers ajouts | Poster"
+    ],
+    [
+      "tvshow.widget.5",
+      "plugin://script.umbrestuary.helper/?section=series",
+      "Explorer les séries",
+      "WidgetListCategory",
+      "Explorer les séries | Category"
+    ],
+    [
+      "custom1.main_menu",
+      "plugin://script.umbrestuary.helper/?section=live",
+      "Live",
+      "",
+      "Live"
+    ],
+    [
+      "custom1.widget.1",
+      "plugin://plugin.video.catchuptvandmore/resources/lib/main/tv_guide_menu/?_pickle_=8004953a000000000000007d94288c075f7469746c655f948c0842656c6769717565948c08786d6c74765f6964944e8c076974656d5f6964948c0762655f6c69766594752e",
+      "RTBF Auvio",
+      "WidgetListLandscape",
+      "RTBF Auvio | Landscape"
+    ],
+    [
+      "custom1.widget.2",
+      "plugin://plugin.video.twitch/?mode=followed&content=live",
+      "Suivis Twitch",
+      "WidgetListLandscape",
+      "Suivis Twitch | Landscape"
+    ],
+    [
+      "custom2.main_menu",
+      "plugin://plugin.video.alkoflix/?mode=navigator.search",
+      "Recherche",
+      "",
+      "Recherche"
+    ],
+    [
+      "custom2.widget.1",
+      "plugin://plugin.video.alkoflix/?mode=navigator.search",
+      "Recherche Alkoflix",
+      "WidgetListCategory",
+      "Recherche Alkoflix | Category"
+    ]
+  ]
+}
