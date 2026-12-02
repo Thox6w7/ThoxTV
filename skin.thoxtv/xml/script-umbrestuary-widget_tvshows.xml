@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+    <include name="TVShowWidgets">
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=trakt_in_progress_tvshows&amp;name=S%C3%A9ries+en+cours&amp;iconImage=watched.png&amp;hide_watched_items=true"/>
+            <param name="widget_header" value="Séries en cours"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="22011"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=tmdb_order&amp;fav_type=tvshow&amp;name=S%C3%A9ries+en+diffusion&amp;catalogue_group1=__any__&amp;catalogue_group2=S%C3%A9ries+en+diffusion&amp;iconImage=telecommande.png"/>
+            <param name="widget_header" value="Séries en diffusion"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="22012"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=tmdb_trending&amp;fav_type=tvshow&amp;name=S%C3%A9ries+tendances+cette+semaine&amp;catalogue_group1=Listes+TMDb&amp;catalogue_group2=S%C3%A9ries+tendances+cette+semaine&amp;iconImage=trending.png"/>
+            <param name="widget_header" value="Séries tendances cette semaine"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="22013"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_tvshow_list&amp;action=alkopaste_catalogue&amp;catalogue_section=series&amp;catalogue_sort=recent&amp;fav_type=tvshow&amp;name=Derniers+ajouts&amp;iconImage=recent.png"/>
+            <param name="widget_header" value="Derniers ajouts"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="22014"/>
+        </include>
+        <include content="WidgetListCategory">
+            <param name="content_path" value="plugin://script.thoxtv.helper/?section=series"/>
+            <param name="widget_header" value="Explorer les séries"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="22015"/>
+        </include>
+    </include>
+</includes>
