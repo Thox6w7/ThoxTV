@@ -81,7 +81,6 @@
 			<property name="hasSubmenu">True</property>
 			</item>
 		</include>
-	<include />
 	<include name="skinshortcuts-submenu">
 		<item id="1">
 			<property name="id">$NUMBER[1]</property>
@@ -194,8 +193,8 @@
 			<thumb />
 			<property name="labelID">1036</property>
 			<property name="defaultID">1036</property>
-			<onclick>ActivateWindow(favourites)</onclick>
-			<property name="path">ActivateWindow(favourites)</property>
+			<onclick>ActivateWindow(favouritesbrowser)</onclick>
+			<property name="path">ActivateWindow(favouritesbrowser)</property>
 			<property name="list">favourites</property>
 			<visible>[String.IsEqual(System.ProfileName,Master user)] + String.IsEqual(Container(300).ListItem.Property(submenuVisibility),powermenu)</visible>
 			<property name="group">powermenu</property>
@@ -299,7 +298,6 @@
 			<property name="isSubmenu">True</property>
 			</item>
 		</include>
-	<include />
 	<include name="skinshortcuts-submenu-1">
 		<item id="1">
 			<property name="id">$NUMBER[1]</property>
@@ -670,7 +668,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -683,13 +681,9 @@
 			<property name="isSubmenu">True</property>
 			</item>
 		</include>
-	<include />
 	<include name="skinshortcuts-submenu-2" />
-	<include />
 	<include name="skinshortcuts-submenu-3" />
-	<include />
 	<include name="skinshortcuts-submenu-4" />
-	<include />
 	<include name="skinshortcuts-submenu-5" />
 	<include name="skinshortcuts-group-num-31085">
 		<item id="1">
@@ -4199,7 +4193,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4237,7 +4231,7 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
-			<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4301,8 +4295,8 @@
 			<thumb />
 			<property name="labelID">1036</property>
 			<property name="defaultID">1036</property>
-			<onclick>ActivateWindow(favourites)</onclick>
-			<property name="path">ActivateWindow(favourites)</property>
+			<onclick>ActivateWindow(favouritesbrowser)</onclick>
+			<property name="path">ActivateWindow(favouritesbrowser)</property>
 			<property name="list">favourites</property>
 			<visible>String.IsEqual(System.ProfileName,Master user)</visible>
 			<property name="group">powermenu</property>
@@ -4401,8 +4395,8 @@
 			<thumb />
 			<property name="labelID">1036</property>
 			<property name="defaultID">1036</property>
-			<onclick>ActivateWindow(favourites)</onclick>
-			<property name="path">ActivateWindow(favourites)</property>
+			<onclick>ActivateWindow(favouritesbrowser)</onclick>
+			<property name="path">ActivateWindow(favouritesbrowser)</property>
 			<property name="list">favourites</property>
 			<visible>[String.IsEqual(System.ProfileName,Master user)] + String.IsEqual(Window(10000).Property(submenuVisibility),powermenu)</visible>
 			<property name="group">powermenu</property>
@@ -4498,7 +4492,7 @@
 			<param name="bordersize" value="10" />
 			<label>$LOCALIZE[1036]</label>
 			<onclick condition="Window.IsActive(DialogButtonMenu.xml)">Close</onclick>
-			<onclick>ActivateWindow(favourites)</onclick>
+			<onclick>ActivateWindow(favouritesbrowser)</onclick>
 			<onclick />
 			<visible>String.IsEqual(System.ProfileName,Master user)</visible>
 			</include>

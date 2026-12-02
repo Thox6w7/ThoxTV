@@ -620,7 +620,7 @@
     <include name="Home_Horz_Submenu">
         <!-- Submenu -->
         <include content="Object_Options_Menu">
-            <param name="visible" value="!Window.IsVisible(DialogSelect.xml) + !Window.IsVisible(favourites)" />
+            <param name="visible" value="!Window.IsVisible(DialogSelect.xml) + !Window.IsVisible(favouritesbrowser)" />
             <param name="onback" value="300" />
             <param name="id" value="302" />
             <param name="has_button_overlay" value="false" />

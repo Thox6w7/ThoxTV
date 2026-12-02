@@ -1,5 +1,6 @@
 import os
 import re
+import shutil
 import hashlib
 import zipfile
 import xml.etree.ElementTree as ET
@@ -23,6 +24,26 @@ def zip_addon(addon_dir, addon_id, version):
                 zf.write(full_path, rel_path)
     print(f"[OK] Archive générée : {zip_path}")
 
+def copy_assets(addon_dir, addon_root, addon_id):
+    target_dir = os.path.join(ZIPS_DIR, addon_id)
+    os.makedirs(target_dir, exist_ok=True)
+    assets = addon_root.find("./extension[@point='xbmc.addon.metadata']/assets")
+    if assets is None:
+        return
+    # Kodi resolves artwork as <datadir>/<addon_id>/<asset>, so every asset
+    # declared in addon.xml (icon, fanart, screenshots, ...) must also exist
+    # next to the zip in the repository.
+    for node in assets:
+        rel_path = (node.text or "").strip().replace("\\", "/")
+        if not rel_path:
+            continue
+        source = os.path.join(addon_dir, rel_path)
+        if not os.path.isfile(source):
+            continue
+        target = os.path.join(target_dir, rel_path)
+        os.makedirs(os.path.dirname(target), exist_ok=True)
+        shutil.copy2(source, target)
+
 def build_repo():
     os.makedirs(ZIPS_DIR, exist_ok=True)
     addons_xml_content = ['<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<addons>\n']
@@ -38,6 +59,7 @@ def build_repo():
             version = root.attrib["version"]
 
             zip_addon(item_path, addon_id, version)
+            copy_assets(item_path, root, addon_id)
 
             with open(addon_xml_path, "r", encoding="utf-8") as f:
                 xml_text = f.read()

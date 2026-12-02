@@ -178,7 +178,7 @@
 
         <include content="Object_Options_Menu">
             <param name="grouplist_items" value="skinshortcuts-template-powermenu" />
-            <param name="visible" value="!Window.IsVisible(DialogSelect.xml) + !Window.IsVisible(favourites)" />
+            <param name="visible" value="!Window.IsVisible(DialogSelect.xml) + !Window.IsVisible(favouritesbrowser)" />
             <param name="isfocused" value="!String.IsEmpty(Window(Home).Property(OptionsMenuFocused))" />
             <param name="onback" value="399" />
             <param name="id" value="303" />

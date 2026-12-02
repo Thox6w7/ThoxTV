@@ -60,7 +60,7 @@
     <propertydefault labelID="suivistwitch" group="live.1" property="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</propertydefault>
     <propertydefault labelID="suivistwitch" group="live.1" property="widgetTarget">videos</propertydefault>
     <propertydefault labelID="suivistwitch" group="live.1" property="icon">DefaultShortcut.png</propertydefault>
-    <propertydefault labelID="suivistwitch" group="live.1" property="thumb">image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</propertydefault>
+    <propertydefault labelID="suivistwitch" group="live.1" property="thumb">image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</propertydefault>
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=tmdb_trending&amp;fav_type=movie&amp;name=Tendances+de+la+semaine&amp;iconImage=trending.png",return)</propertydefault>
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="widgetTarget">videos</propertydefault>
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="icon">DefaultShortcut.png</propertydefault>
@@ -501,10 +501,10 @@
         <shortcut label="Tv Shows" type="571" icon="special://skin/extras/icons/tv.png">DefaultSearch-TvShows</shortcut>
         <shortcut label="Episodes" type="571" icon="special://skin/extras/icons/tv.png">DefaultSearch-Episodes</shortcut>
         <shortcut label="Tags" type="571" icon="special://skin/extras/icons/tags.png">DefaultSearch-Tags</shortcut>
-        <shortcut label="Genres" type="571" icon="special://skin/extras/icons/genres.png">DefaultSearch-Genres</shortcut>
+        <shortcut label="Genres" type="571" icon="special://skin/extras/icons/genre.png">DefaultSearch-Genres</shortcut>
         <shortcut label="Year" type="571" icon="special://skin/extras/icons/years.png">DefaultSearch-Year</shortcut>
-        <shortcut label="Studio" type="571" icon="special://skin/extras/icons/studio.png">DefaultSearch-Studio</shortcut>
-        <shortcut label="Country" type="571" icon="special://skin/extras/icons/country.png">DefaultSearch-Country</shortcut>
+        <shortcut label="Studio" type="571" icon="special://skin/media/flags/studio.png">DefaultSearch-Studio</shortcut>
+        <shortcut label="Country" type="571" icon="special://skin/media/flags/country.png">DefaultSearch-Country</shortcut>
         <shortcut label="Actor" type="571" icon="special://skin/extras/icons/person.png">DefaultSearch-Actor</shortcut>
         <shortcut label="Director" type="571" icon="special://skin/extras/icons/person.png">DefaultSearch-Director</shortcut>
         <shortcut label="Albums" type="571" icon="special://skin/extras/icons/songs.png">DefaultSearch-Albums</shortcut>
@@ -526,7 +526,7 @@
         <shortcut label="TMDb Shows" type="571" icon="special://skin/extras/icons/tv.png">DefaultSearch-TMDBShows</shortcut>
         <shortcut label="TMDb Sets" type="571" icon="special://skin/extras/icons/sets.png">DefaultSearch-TMDBSets</shortcut>
         <shortcut label="TMDb People" type="571" icon="special://skin/extras/icons/person3.png">DefaultSearch-TMDBPeople</shortcut>
-        <shortcut label="Trakt Lists" type="571" icon="special://skin/extras/icons/trakt.png">DefaultSearch-TMDBListsTrakt</shortcut>
+        <shortcut label="Trakt Lists" type="571" icon="special://skin/extras/icons/trakttv.png">DefaultSearch-TMDBListsTrakt</shortcut>
         <shortcut label="MDB Lists" type="571" icon="special://skin/extras/icons/list.png">DefaultSearch-TMDBListsMDBList</shortcut>
 
     </customsearchdefaultitems-groupings>

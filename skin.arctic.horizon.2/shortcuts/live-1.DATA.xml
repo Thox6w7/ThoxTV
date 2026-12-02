@@ -12,7 +12,7 @@
 		<label>Suivis Twitch</label>
 		<label2>Extensions Vidéo</label2>
 		<icon>DefaultShortcut.png</icon>
-		<thumb>image://C%3a%5cUsers%5cslong%5cAppData%5cRoaming%5cKodi%5caddons%5cplugin.video.twitch%5cresources%5cmedia%5cthumbnails%5cLive_Channels.png/</thumb>
+		<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
 		<action>ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</action>
 		</shortcut>
 	</shortcuts>
