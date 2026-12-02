@@ -3,8 +3,7 @@
 
     <include name="Animation_Background_FadeInOut">
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
@@ -23,37 +22,32 @@
     </include>
 
     <include name="Animation_Foreground_FadeInOut">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_WindowTransition_FadeInOut">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
     <include name="Animation_VisibleTransition_FadeInOut">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_Foreground_SlideUp">
         <param name="delay">0</param>
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
     <include name="Animation_View_Switch">
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_FocusBounce">
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_Foreground_Visible_FadeInOut">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_LeftRight">
@@ -93,34 +87,27 @@
 
     <!-- Standard Animations -->
     <include name="Animation_FadeIn">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_FadeIn_Delay">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_FadeIn_LongDelay">
-
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_FadeOut">
         <param name="hidden_condition" default="true" />
         <param name="windowclose_condition" default="true" />
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
     <include name="Animation_Fullscreen_Media">
-
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <!-- Dialog Animations -->
@@ -141,8 +128,7 @@
         <param name="windowopen_delay" default="400" />
         <param name="windowopen_condition" default="true" />
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
@@ -152,16 +138,14 @@
         <param name="windowopen_delay" default="400" />
         <param name="windowopen_condition" default="true" />
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
     <include name="Animation_Overlay_FadeIn">
         <param name="delay" default="0" />
         <definition>
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
@@ -175,15 +159,11 @@
     </include>
 
     <include name="Animation_Recommendations_Visible">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_Recommendations_Window">
-
-
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_WindowTransition_Settings">
@@ -196,50 +176,32 @@
         <param name="windowclose_right">false</param>
         <param name="windowopen_delay">400</param>
         <definition>
-
-
-
-
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
     <include name="Animation_Common">
-
-
+        <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
     </include>
 
     <include name="Animation_Left_Delay">
         <param name="windowopen_condition">true</param>
         <definition>
-
-
-
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
     <include name="Animation_Right_Delay">
         <param name="windowopen_condition">true</param>
         <definition>
-
-
-
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 
     <include name="Animation_Up_Delay">
         <param name="windowanimation" default="true" />
         <definition>
-
-
-
-
-
+            <animation effect="fade" start="100" end="100" time="0" condition="false">Conditional</animation>
         </definition>
     </include>
 

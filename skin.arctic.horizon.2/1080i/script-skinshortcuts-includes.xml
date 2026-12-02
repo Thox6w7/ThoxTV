@@ -668,7 +668,11 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
+<<<<<<< HEAD
 			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
+=======
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
+>>>>>>> 22dd9d19b45ed06419e90ee0b94cd649af249671
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4193,7 +4197,11 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
+<<<<<<< HEAD
 			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
+=======
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
+>>>>>>> 22dd9d19b45ed06419e90ee0b94cd649af249671
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>
@@ -4231,7 +4239,11 @@
 			<label>Suivis Twitch</label>
 			<label2>Extensions Vidéo</label2>
 			<icon>special://skin/extras/icons/shortcut.png</icon>
+<<<<<<< HEAD
 			<thumb>image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</thumb>
+=======
+			<thumb>image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</thumb>
+>>>>>>> 22dd9d19b45ed06419e90ee0b94cd649af249671
 			<property name="labelID">suivistwitch</property>
 			<property name="defaultID" />
 			<property name="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</property>

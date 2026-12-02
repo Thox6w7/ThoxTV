@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 <addon id="skin.arctic.horizon.2" name="Arctic Horizon 2" provider-name="jurialmunkey" version="0.8.30~omega.4">
+=======
+<addon id="skin.arctic.horizon.2" name="Arctic Horizon 2" provider-name="jurialmunkey" version="0.8.30~omega.5">
+>>>>>>> 22dd9d19b45ed06419e90ee0b94cd649af249671
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinshortcuts" version="0.4.0" />

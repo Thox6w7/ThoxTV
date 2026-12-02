@@ -46,6 +46,56 @@
 					</include>
 				</control>
 				<!-- TV SHOWS -->
+				<!-- SAGAS WALL 26000 -->
+				<control type="group" id="26000">
+					<visible>String.IsEqual(Container(9000).ListItem.Property(id),sagas)</visible>
+					<include content="Visible_Right_Delayed">
+						<param name="id" value="sagas"/>
+					</include>
+					<include content="BusyListSpinner">
+						<param name="list_id" value="26001"/>
+						<param name="posy" value="460"/>
+					</include>
+					<control type="panel" id="26001">
+						<left>20</left>
+						<top>80</top>
+						<right>20</right>
+						<bottom>20</bottom>
+						<onleft>9000</onleft>
+						<onright>26099</onright>
+						<onup>26001</onup>
+						<ondown>26001</ondown>
+						<orientation>vertical</orientation>
+						<preloaditems>2</preloaditems>
+						<scrolltime tween="cubic" easing="out">500</scrolltime>
+						<pagecontrol>26099</pagecontrol>
+						<itemlayout width="230" height="360">
+							<control type="group">
+								<left>15</left>
+								<top>10</top>
+								<include content="InfoWallMovieLayout">
+									<param name="focused" value="false" />
+									<param name="list_id" value="26001" />
+								</include>
+							</control>
+						</itemlayout>
+						<focusedlayout width="230" height="360">
+							<control type="group">
+								<depth>DepthContentPopout</depth>
+								<left>15</left>
+								<top>10</top>
+								<include content="InfoWallMovieLayout">
+									<param name="focused" value="true" />
+									<param name="list_id" value="26001" />
+								</include>
+							</control>
+						</focusedlayout>
+						<content target="videos">plugin://plugin.video.alkoflix/?name=Sagas+de+films&amp;iconImage=sets.png&amp;mode=build_movie_list&amp;action=tmdb_movies_curated_collections&amp;saga_type=movie&amp;fav_type=collection</content>
+					</control>
+					<include content="WidgetScrollbar" condition="Skin.HasSetting(touchmode)">
+						<param name="scrollbar_id" value="26099"/>
+					</include>
+				</control>
 				<control type="group" id="22000">
 					<visible>String.IsEqual(Container(9000).ListItem.Property(id),tvshows)</visible>
 					<include content="Visible_Right_Delayed">
@@ -855,6 +905,14 @@
 						<content>
 							<!-- MOVIES 19000 -->
 							<include content="MoviesMainMenu" condition="!Skin.HasSetting(HomeMenuNoMoviesButton)" />
+							<!-- SAGAS 26000 -->
+							<item>
+								<label>Sagas</label>
+								<property name="menu_id">$NUMBER[26000]</property>
+								<onclick>ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?name=Sagas+de+films&amp;iconImage=sets.png&amp;mode=build_movie_list&amp;action=tmdb_movies_curated_collections&amp;saga_type=movie&amp;fav_type=collection",return)</onclick>
+								<thumb>icons/sidemenu/movies.png</thumb>
+								<property name="id">sagas</property>
+							</item>
 							<!-- TVSHOWS 22000 -->
 							<include content="TVShowsMainMenu" condition="!Skin.HasSetting(HomeMenuNoTVShowsButton)" />
 							<item>

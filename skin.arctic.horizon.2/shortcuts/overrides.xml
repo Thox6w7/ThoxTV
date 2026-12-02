@@ -60,7 +60,11 @@
     <propertydefault labelID="suivistwitch" group="live.1" property="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.twitch/?mode=followed&amp;content=live",return)</propertydefault>
     <propertydefault labelID="suivistwitch" group="live.1" property="widgetTarget">videos</propertydefault>
     <propertydefault labelID="suivistwitch" group="live.1" property="icon">DefaultShortcut.png</propertydefault>
+<<<<<<< HEAD
     <propertydefault labelID="suivistwitch" group="live.1" property="thumb">image://special%3a%2f%2fhome%2faddons%2fplugin.video.twitch%2fresources%2fmedia%2fthumbnails%2fLive_Channels.png/</propertydefault>
+=======
+    <propertydefault labelID="suivistwitch" group="live.1" property="thumb">image://special%3A%2F%2Fhome%2Faddons%2Fplugin.video.twitch%2Fresources%2Fmedia%2Fthumbnails%2FLive_Channels.png/</propertydefault>
+>>>>>>> 22dd9d19b45ed06419e90ee0b94cd649af249671
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="translatedPath">ActivateWindow(Videos,"plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=tmdb_trending&amp;fav_type=movie&amp;name=Tendances+de+la+semaine&amp;iconImage=trending.png",return)</propertydefault>
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="widgetTarget">videos</propertydefault>
     <propertydefault labelID="tendancesdelasemaine" group="films.1" property="icon">DefaultShortcut.png</propertydefault>

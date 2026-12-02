@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+    <include name="Custom1Widgets">
+        <include content="WidgetListLandscape">
+            <param name="content_path" value="plugin://plugin.video.catchuptvandmore/resources/lib/main/tv_guide_menu/?_pickle_=8004953a000000000000007d94288c075f7469746c655f948c0842656c6769717565948c08786d6c74765f6964944e8c076974656d5f6964948c0762655f6c69766594752e"/>
+            <param name="widget_header" value="RTBF Auvio"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="23011"/>
+        </include>
+        <include content="WidgetListLandscape">
+            <param name="content_path" value="plugin://plugin.video.twitch/?mode=followed&amp;content=live"/>
+            <param name="widget_header" value="Suivis Twitch"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="23012"/>
+        </include>
+    </include>
+</includes>

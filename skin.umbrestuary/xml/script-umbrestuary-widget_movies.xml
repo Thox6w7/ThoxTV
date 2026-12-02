@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+    <include name="MovieWidgets">
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=in_progress_movies&amp;name=Films+en+cours&amp;iconImage=player.png"/>
+            <param name="widget_header" value="Films en cours"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="19011"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=date&amp;fav_type=movie&amp;name=Films+du+moment&amp;iconImage=announce.png"/>
+            <param name="widget_header" value="Films du moment"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="19012"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=tmdb_trending&amp;fav_type=movie&amp;name=Tendances+de+la+semaine&amp;iconImage=trending.png"/>
+            <param name="widget_header" value="Tendances de la semaine"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="19013"/>
+        </include>
+        <include content="WidgetListPoster">
+            <param name="content_path" value="plugin://plugin.video.alkoflix/?mode=build_movie_list&amp;action=alkopaste_catalogue&amp;catalogue_section=films&amp;catalogue_sort=recent&amp;fav_type=movie&amp;name=Derniers+ajouts&amp;iconImage=recent.png"/>
+            <param name="widget_header" value="Derniers ajouts"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="19014"/>
+        </include>
+        <include content="WidgetListCategory">
+            <param name="content_path" value="plugin://script.umbrestuary.helper/?section=films"/>
+            <param name="widget_header" value="Explorer les films"/>
+            <param name="widget_target" value="videos"/>
+            <param name="list_id" value="19015"/>
+        </include>
+    </include>
+</includes>
