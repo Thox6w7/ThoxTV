@@ -197,7 +197,6 @@ provider-name="jurialmunkey">
         <description lang="zh_TW">觀看你最愛的遊戲直播!</description>
     </extension>
 </addon>
-﻿
 <addon id="repository.thoxtv" name="ThoxTV Repository" version="1.0.0" provider-name="Thox6w7">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
@@ -210,9 +209,9 @@ provider-name="jurialmunkey">
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="fr">ThoxTV â€” AH2 custom + dÃ©pendances</summary>
-        <summary lang="en">ThoxTV â€” custom AH2 + dependencies</summary>
-        <description lang="fr">DÃ©pÃ´t personnel regroupant Arctic Horizon 2 (version custom avec menus Films et SÃ©ries 100 % Alkoflix) et toutes ses dÃ©pendances, ainsi que Alkoflix.</description>
+        <summary lang="fr">ThoxTV — AH2 custom + dépendances</summary>
+        <summary lang="en">ThoxTV — custom AH2 + dependencies</summary>
+        <description lang="fr">Dépôt personnel regroupant Arctic Horizon 2 (version custom avec menus Films et Séries 100 % Alkoflix) et toutes ses dépendances, ainsi que Alkoflix.</description>
         <description lang="en">Personal repository with custom Arctic Horizon 2 (Films and Series widgets linked only to Alkoflix) and all its dependencies, including Alkoflix.</description>
         <platform>all</platform>
         <license>CC BY-NC-SA 4.0 (skin) / voir chaque addon</license>
@@ -799,6 +798,23 @@ v0.5.9 (2022-03-22)
     </assets>
   </extension>
 </addon>
+<addon id="script.module.soupsieve" name="soupsieve" version="2.4.1" provider-name="Isaac Muse">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.module" library="lib" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">A modern CSS selector implementation for Beautiful Soup.</summary>
+    <description lang="en_GB">A modern CSS selector implementation for Beautiful Soup.</description>
+    <license>MIT</license>
+    <platform>all</platform>
+    <website>https://facelessuser.github.io/soupsieve/</website>
+    <source>https://github.com/facelessuser/soupsieve</source>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
 <addon id="script.module.tzdata" name="tzdata" version="2023.3.0+matrix.1" provider-name="Python Software Foundation">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
@@ -1087,7 +1103,32 @@ provider-name="jurialmunkey">
         <description lang="zh_CN">自动记录您正在观看的所有电视剧和电影到Trakt.tv！全面记录你看过的一切，成为全球电视和电影爱好者社区的一部分。在http://trakt.tv注册一个免费帐户，即可获得大量功能：[CR]；[CR]；-自动滚动您正在观看的内容[CR]；-iPhone、iPad、Android和Windows phone上的移动应用程序[CR]；-(实时)分享您正在观看的内容，并将其评分到Facebook和Twitter&amp;10；-个性化日历，让您永远不会错过任何电视节目[CR]；-关注您的朋友和您感兴趣的人&amp;使用观看列表，这样您就不会忘记要看什么。-跟踪您的媒体收藏并打动您的朋友[CR]；-围绕您选择的任何主题创建自定义列表[CR]；-轻松跟踪您的电视节目在所有季节和剧集中的进度-对照行业列表(如IMDB排名前250&amp;10；)跟踪您的进度-根据您的观看习惯发现新的剧集和电影[CR]；-用于论坛签名的小工具[CR]；[CR]；[CR]；[CR]；-自动滚动所有电视剧和电影。-将您的电视剧集和电影集同步到Trakt(在库更新后触发)[CR]；-自动清理您的Trakt集，以便它与Kodi&amp;10；匹配-保持在Kodi和Trakt&amp;10；之间同步的观看状态-在观看电影和集之后对它们进行评级[CR]；[CR]；特别感谢所有对此插件做出贡献的人！查看提交历史记录和更改日志，查看这些有才华的开发人员。</description>
     </extension>
 </addon>
-<addon id="skin.arctic.horizon.2" name="Arctic Horizon 2" provider-name="jurialmunkey" version="0.8.30~omega.3">
+<addon id="script.umbrestuary.helper" name="Umbrestuary Helper" version="0.6.16.1" provider-name="Tikipeter, Ivar Brandt">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.19.1"/>
+    </requires>
+    <extension point="xbmc.python.library" library="resources/lib/default.py"/>
+    <extension point="xbmc.service" library="resources/lib/service.py" start="startup" />
+    <extension point="xbmc.python.pluginsource" library="resources/lib/thoxtv_directory.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <news />
+        <platform>all</platform>
+        <license>GPL-2.0-only</license>
+        <forum />
+        <source />
+        <assets>
+            <icon>resources/media/icon.png</icon>
+            <fanart>resources/media/fanart.jpg</fanart>
+        </assets>
+        <description lang="en_GB">Umbrestuary Helper for the Umbrestuary Skin.</description>
+        <description lang="en_NZ">Umbrestuary Helper for the Umbrestuary Skin.</description>
+        <description lang="en_US">Umbrestuary Helper for the Umbrestuary Skin.</description>
+    </extension>
+</addon>
+<addon id="skin.arctic.horizon.2" name="Arctic Horizon 2" provider-name="jurialmunkey" version="0.8.30~omega.4">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="script.skinshortcuts" version="0.4.0" />
@@ -1114,5 +1155,51 @@ provider-name="jurialmunkey">
             <fanart>fanart.jpg</fanart>
         </assets>
     </extension>
+</addon>
+<addon id="skin.umbrestuary" version="1.0.20.1" name="Umbrestuary"
+	provider-name="Ivar Brandt, Umbrella">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0" />
+		<import addon="script.umbrestuary.helper" version="0.6.16.1" />
+		<import addon="plugin.video.alkoflix" version="2.4.0.1" />
+		<import addon="plugin.video.catchuptvandmore" version="0.2.42" />
+		<import addon="plugin.video.twitch" version="3.0.2" />
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false">
+		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
+		<res width="1920" height="1280" aspect="3:2" default="false" folder="xml" />
+		<res width="1920" height="1200" aspect="16:10" default="false" folder="xml" />
+		<res width="2040" height="1080" aspect="17:9" default="false" folder="xml" />
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+		<res width="2560" height="1080" aspect="21:9" default="false" folder="xml" />
+		<res width="2338" height="1080" aspect="19.5:9" default="false" folder="xml" />
+		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+		<forum>http://forum.kodi.tv/</forum>
+		<source>https://github.com/xbmc/skin.estuary/</source>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+			<screenshot>resources/images/customizable_widgets.jpg</screenshot>
+			<screenshot>resources/images/stacked_widgets.jpg</screenshot>
+			<screenshot>resources/images/infopanel.jpg</screenshot>
+			<screenshot>resources/images/search_window.jpg</screenshot>
+			<screenshot>resources/images/viewtypes1.jpg</screenshot>
+			<screenshot>resources/images/viewtypes4.jpg</screenshot>
+			<screenshot>resources/images/viewtypes.jpg</screenshot>
+			<screenshot>resources/images/color_theme3.jpg</screenshot>
+			<screenshot>resources/images/color_theme4.jpg</screenshot>
+			<screenshot>resources/images/color_theme5.jpg</screenshot>
+		</assets>
+		<summary lang="en_GB">Umbrestuary skin by Ivar Brandt (Estuary MOD)</summary>
+		<summary lang="en_NZ">Umbrestuary skin by Ivar Brandt (Estuary MOD)</summary>
+		<summary lang="en_US">Umbrestuary skin by Ivar Brandt (Estuary MOD)</summary>
+		<description lang="en_GB">Umbrestuary is a modified version of the default Estuary skin for Kodi Nexus. It is intended for use only with Umbrella.[CR][CR]See [B]CHANGELOG[/B] located in Skin settings » Extra info for latest changes.</description>
+		<description lang="en_NZ">Umbrestuary is a modified version of the default Estuary skin for Kodi Nexus. It is intended for use only with Umbrella.[CR][CR]See [B]CHANGELOG[/B] located in Skin settings » Extra info for latest changes.</description>
+		<description lang="en_US">Umbrestuary is a modified version of the default Estuary skin for Kodi Nexus. It is intended for use only with Umbrella.[CR][CR]See [B]CHANGELOG[/B] located in Skin settings » Extra info for latest changes.</description>
+	</extension>
 </addon>
 </addons>
