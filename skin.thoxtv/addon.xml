@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.thoxtv" version="1.0.1" name="ThoxTV"
+<addon id="skin.thoxtv" version="1.1.0" name="ThoxTV"
 	provider-name="Thox6w7">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
 		<import addon="script.thoxtv.helper" version="1.0.0" />
 		<import addon="plugin.video.alkoflix" version="2.4.0.1" />
 		<import addon="plugin.video.catchuptvandmore" version="0.2.42" />
-		<import addon="plugin.video.twitch" version="3.0.2" />
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />

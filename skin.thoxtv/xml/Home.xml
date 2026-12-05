@@ -2,6 +2,7 @@
 <window>
 	<defaultcontrol>9000</defaultcontrol>
 	<backgroundcolor>background</backgroundcolor>
+	<onload condition="!Skin.HasSetting(ThoxTV.WizardCompleted)">ActivateWindow(1130)</onload>
 	<onload condition="!Skin.HasSetting(firsttimerun)">ActivateWindow(1112)</onload>
   <onload condition="Skin.HasSetting(firsttimerun)">RunScript(script.thoxtv.helper,mode=check_for_update&amp;skin_id=skin.thoxtv)</onload>
 	<onload>RunScript(script.thoxtv.helper,mode=check_for_profile_change&amp;skin_id=skin.thoxtv)</onload>
@@ -931,6 +932,13 @@
 								<property name="id">games</property>
 								<visible>System.GetBool(gamesgeneral.enable) + !Skin.HasSetting(HomeMenuNoGamesButton)</visible>
 							</item>
+							<item>
+								<label>Configurer mes comptes</label>
+								<property name="menu_id">$NUMBER[9000]</property>
+								<onclick>ActivateWindow(1130)</onclick>
+								<thumb>icons/settings.png</thumb>
+								<property name="id">thoxtv_wizard</property>
+							</item>
 						</content>
 					</control>
 					<control type="grouplist" id="700">
@@ -973,6 +981,12 @@
 							<param name="onclick" value="RunScript(script.thoxtv.helper,mode=search_input)" />
 							<param name="icon" value="icons/search.png" />
 							<param name="label" value="$LOCALIZE[137]" />
+						</include>
+						<include content="IconButton">
+							<param name="control_id" value="807" />
+							<param name="onclick" value="RunScript(script.thoxtv.helper,mode=surprise_me)" />
+							<param name="icon" value="icons/dice.png" />
+							<param name="label" value="Surprends-moi" />
 						</include>
 						<include content="IconButton">
 							<param name="control_id" value="806" />

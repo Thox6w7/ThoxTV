@@ -7,11 +7,5 @@
             <param name="widget_target" value="videos"/>
             <param name="list_id" value="23011"/>
         </include>
-        <include content="WidgetListLandscape">
-            <param name="content_path" value="plugin://plugin.video.twitch/?mode=followed&amp;content=live"/>
-            <param name="widget_header" value="Suivis Twitch"/>
-            <param name="widget_target" value="videos"/>
-            <param name="list_id" value="23012"/>
-        </include>
     </include>
 </includes>

@@ -78,3 +78,28 @@ def routing():
         from modules.OMDb import set_api_key
 
         return set_api_key()
+
+    if mode == "wizard_refresh_status":
+        from modules.thoxtv_wizard import refresh_status
+
+        return refresh_status()
+
+    if mode == "wizard_auth_alldebrid":
+        from modules.thoxtv_wizard import auth_alldebrid
+
+        return auth_alldebrid()
+
+    if mode == "wizard_auth_trakt":
+        from modules.thoxtv_wizard import auth_trakt
+
+        return auth_trakt()
+
+    if mode == "wizard_check_system":
+        from modules.thoxtv_wizard import check_system
+
+        return check_system()
+
+    if mode == "surprise_me":
+        from modules.surprise_me import run_surprise_me
+
+        return run_surprise_me()
