@@ -103,3 +103,28 @@ def routing():
         from modules.surprise_me import run_surprise_me
 
         return run_surprise_me()
+
+    if mode == "open_profiles":
+        from modules.profiles_manager import open_profiles
+
+        return open_profiles()
+
+    if mode == "create_profile":
+        from modules.profiles_manager import create_profile
+
+        return create_profile()
+
+    if mode == "switch_profile":
+        from modules.profiles_manager import switch_profile
+
+        return switch_profile(_get("profile_id"))
+
+    if mode == "sync_profile_trakt":
+        from modules.profiles_manager import sync_profile_trakt
+
+        return sync_profile_trakt()
+
+    if mode == "manage_profiles":
+        from modules.profiles_manager import manage_profiles
+
+        return manage_profiles()
