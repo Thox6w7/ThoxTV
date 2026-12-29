@@ -23,33 +23,6 @@ class RatingsService(xbmc.Monitor):
         self.get_infolabel = xbmc.getInfoLabel
         self.get_visibility = xbmc.getCondVisibility
 
-    def startup_profiles_check(self):
-        """Charge le profil actif au démarrage et ouvre la fenêtre 1135 une fois par session."""
-        if xbmc.getSkinDir() != "skin.thoxtv":
-            return
-        try:
-            # Active ThoxTV.AskProfileOnStartup par défaut à la première exécution
-            if not self.get_visibility("Skin.HasSetting(ThoxTV.AskProfileOnStartupInit)"):
-                xbmc.executebuiltin("Skin.SetBool(ThoxTV.AskProfileOnStartup)")
-                xbmc.executebuiltin("Skin.SetBool(ThoxTV.AskProfileOnStartupInit)")
-
-            from modules.profiles_manager import init_profiles
-
-            init_profiles()
-
-            home_win = self.window(10000)
-            if (
-                self.get_visibility("Skin.HasSetting(ThoxTV.WizardCompleted)")
-                and self.get_visibility("Skin.HasSetting(ThoxTV.AskProfileOnStartup)")
-                and not home_win.getProperty("ThoxTV.StartupProfilePrompted")
-            ):
-                home_win.setProperty("ThoxTV.StartupProfilePrompted", "true")
-                self.waitForAbort(1.0)
-                if not self.abortRequested():
-                    xbmc.executebuiltin("ActivateWindow(1135)")
-        except Exception as exc:
-            logger(f"###ThoxTV: startup_profiles_check error: {exc}", 1)
-
     def onNotification(self, sender, method, data):
         if sender == "xbmc":
             if method in ("GUI.OnScreensaverActivated", "System.OnSleep"):
@@ -113,7 +86,5 @@ class RatingsService(xbmc.Monitor):
 
 
 logger("###Umbrestuary: Ratings Service Started", 1)
-_service = RatingsService()
-_service.startup_profiles_check()
-_service.listitem_monitor()
+RatingsService().listitem_monitor()
 logger("###Umbrestuary: RatingsService Finished", 1)

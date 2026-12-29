@@ -30,12 +30,6 @@
 				<pagecontrol>60</pagecontrol>
 				<ondown>610</ondown>
 				<visible>Container(9000).HasFocus(1)</visible>
-				<control type="radiobutton" id="623">
-					<label>Demander le profil au démarrage de Kodi</label>
-					<include>DefaultSettingButton</include>
-					<selected>Skin.HasSetting(ThoxTV.AskProfileOnStartup)</selected>
-					<onclick>Skin.ToggleSetting(ThoxTV.AskProfileOnStartup)</onclick>
-				</control>
 				<control type="button" id="624">
 					<label>Remake menus and widgets</label>
 					<include>DefaultSettingButton</include>
